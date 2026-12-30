@@ -1,0 +1,101 @@
+name: ala-vc122
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    if: ${{ !contains(github.event.head_commit.message, 'results ') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: tools
+        run: |
+          set +e
+          sudo apt-get update -qq
+          sudo apt-get install -y adb openssl 2>&1 | tail -3
+          adb version | head -1
+          sudo modprobe binder_linux devices="binder,hwbinder,vndbinder"; echo binder_rc=$?
+          lsmod | grep -E 'binder|ashmem'
+
+      - name: decrypt apk
+        env:
+          APK_PASS: ${{ secrets.APK_PASS }}
+        run: |
+          set +e
+          mkdir -p /tmp/apk
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -in ala.enc -out /tmp/apk/ala.apk -pass env:APK_PASS
+          echo decrypt_rc=$?
+          md5sum /tmp/apk/ala.apk
+          ls -l /tmp/apk
+
+      - name: redroid
+        run: |
+          set +e
+          mkdir -p /home/runner/redroid-data
+          sudo docker rm -f redroid >/dev/null 2>&1
+          sudo docker run -d --privileged --name redroid -p 5555:5555 -v /home/runner/redroid-data:/data -m 4096m --memory-swap 6144m redroid/redroid:13.0.0-latest androidboot.redroid_gpu_mode=guest
+          echo run_rc=$?
+          sleep 20
+          sudo docker ps -a
+          sudo docker logs redroid 2>&1 | tail -15
+
+      - name: boot
+        run: |
+          set +e
+          adb start-server
+          for i in $(seq 1 40); do
+            adb connect localhost:5555 >/dev/null 2>&1
+            st=$(adb -s localhost:5555 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+            echo "t=$((i*10))s boot=$st"
+            [ "$st" = "1" ] && break
+            sleep 10
+          done
+          adb devices
+          adb -s localhost:5555 shell getprop ro.build.version.release
+          adb -s localhost:5555 shell getprop ro.product.cpu.abilist
+
+      - name: seed media
+        run: |
+          set +e
+          A="adb -s localhost:5555"
+          $A shell 'svc power stayon true'
+          $A shell 'mkdir -p /sdcard/Pictures /sdcard/Movies /sdcard/DCIM/Camera'
+          for i in 1 2 3 4 5; do
+            $A shell "screencap -p /sdcard/Pictures/seed$i.png"
+            $A shell "am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Pictures/seed$i.png" >/dev/null 2>&1
+          done
+          for i in 1 2; do
+            $A shell "dd if=/dev/urandom of=/sdcard/Movies/vid$i.mp4 bs=1024 count=200" >/dev/null 2>&1
+            $A shell "am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Movies/vid$i.mp4" >/dev/null 2>&1
+          done
+          sleep 3
+          $A shell 'content query --uri content://media/external/images/media --projection _id:_display_name' | head -20
+          $A shell 'content query --uri content://media/external/video/media --projection _id:_display_name' | head -10
+          $A shell 'ls -l /sdcard/Pictures /sdcard/Movies'
+
+      - name: run test
+        run: |
+          set +e
+          ALA_APK=/tmp/apk/ala.apk python3 ala_test.py 2>&1 | tee ala-run.log
+
+      - name: save results
+        if: always()
+        run: |
+          set +e
+          A="adb -s localhost:5555"
+          $A shell ls -l /sdcard/Download > downloads.txt 2>&1
+          $A logcat -d -v time > full-logcat.txt 2>&1
+          $A logcat -d -v time | grep -E 'vaultx-' > vaultx-logcat.txt 2>&1
+          git config user.name "ci"
+          git config user.email "ci@users.noreply.github.com"
+          git add -A
+          git commit -m "results $(date -u +%FT%TZ)" || echo "no changes"
+          for i in 1 2 3; do git push && break; sleep 5; git pull --rebase --autostash || true; done
