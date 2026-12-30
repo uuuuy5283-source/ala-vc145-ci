@@ -1,0 +1,539 @@
+--------- beginning of main
+12-30 23:04:47.922 W/Parcel  ( 2562): Expecting binder but got null!
+12-30 23:04:47.922 D/hwcomposer(   92): VSYNC event status:1
+--------- beginning of system
+12-30 23:04:47.924 D/CoreBackPreview(  237): Window{8807364 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@43654ce, mPriority=0}
+12-30 23:04:47.924 D/vaultx-launch( 2562): launchApk pkg=top.niunaijun.blackboxa32.v2
+12-30 23:04:47.926 W/boxa32.v2:black( 2582): Opening an oat file without a class loader. Are you using the deprecated DexFile APIs?
+12-30 23:04:47.927 D/vaultx-codec( 2582): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+12-30 23:04:47.927 D/vaultx-codec( 2582): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+12-30 23:04:47.927 D/vaultx-launch( 2562): launch intent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=top.niunaijun.blackboxa32.v2 cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity } component=ComponentInfo{top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity} pkg=top.niunaijun.blackboxa32.v2
+12-30 23:04:47.927 E/GraphicBufferAllocator( 2562): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:47.927 E/AHardwareBuffer( 2562): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:47.927 E/GraphicBufferAllocator( 2562): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:47.927 E/AHardwareBuffer( 2562): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:47.927 I/ActivityTaskManager(  237): START u0 {flg=0x10000000 cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.app.LauncherActivity (has extras)} from uid 10077
+12-30 23:04:47.928 E/GraphicBufferAllocator( 2562): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:47.928 E/AHardwareBuffer( 2562): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:47.928 E/GraphicBufferAllocator( 2562): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:47.928 E/AHardwareBuffer( 2562): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:47.928 E/CellBroadcastUtils(  237): getDefaultCellBroadcastReceiverPackageName: no package found
+12-30 23:04:47.929 E/OpenGLRenderer( 2562): Unable to match the desired swap behavior.
+12-30 23:04:47.933 D/CoreBackPreview(  237): Window{8807364 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback null
+12-30 23:04:47.933 W/InputManager-JNI(  237): Input channel object '8807364 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 23:04:47.935 W/ActivityTaskManager(  237): Tried to set launchTime (0) < mLastActivityLaunchTime (211678)
+12-30 23:04:47.937 D/libEGL  ( 2562): dlopen (libGLESv2_angle.so) success at 0xd59b5329
+12-30 23:04:47.940 W/boxa32.v2:black( 2582): Opening an oat file without a class loader. Are you using the deprecated DexFile APIs?
+12-30 23:04:47.940 W/Parcel  ( 2562): Expecting binder but got null!
+12-30 23:04:47.941 D/vaultx-codec( 2582): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+12-30 23:04:47.941 D/vaultx-codec( 2582): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+12-30 23:04:47.941 D/CoreBackPreview(  237): Window{d09b9f5 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.app.LauncherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dc0bdfb, mPriority=0}
+12-30 23:04:47.941 D/ActivityStack( 2582): startActivityLocked : ActivityInfo{1426386 top.niunaijun.blackboxa.view.vault.CalculatorActivity}
+12-30 23:04:47.941 D/ActivityStack( 2582): BBX-TASK: new task for top.niunaijun.blackboxa32.v2 component=top.niunaijun.blackboxa.view.vault.CalculatorActivity process=top.niunaijun.blackboxa32.v2
+12-30 23:04:47.941 D/BProcessManager( 2582): init bUid = 10001, bPid = 0
+12-30 23:04:47.941 D/BProcessManager( 2582): initProcess: top.niunaijun.blackboxa32.v2
+12-30 23:04:47.942 D/CompatibilityChangeReporter(  237): Compat change id reported: 135634846; UID 10077; state: DISABLED
+12-30 23:04:47.942 D/CompatibilityChangeReporter(  237): Compat change id reported: 143937733; UID 10077; state: ENABLED
+12-30 23:04:47.946 D/Zygote  (  160): Forked child process 3236
+12-30 23:04:47.946 I/ActivityManager(  237): Start proc 3236:top.niunaijun.blackboxa32.v2:p0/u0a77 for content provider {top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P0}
+12-30 23:04:47.953 I/Zygote  ( 3236): seccomp disabled by setenforce 0
+12-30 23:04:47.953 W/ackboxa32.v2:p0( 3236): Unexpected CPU variant for x86: x86_64.
+12-30 23:04:47.953 W/ackboxa32.v2:p0( 3236): Known variants: atom, sandybridge, silvermont, kabylake, default
+12-30 23:04:47.955 I/adbd    (  141): jdwp connection from 3236
+12-30 23:04:47.959 D/CompatibilityChangeReporter( 3236): Compat change id reported: 171979766; UID 10077; state: ENABLED
+12-30 23:04:47.959 E/statsd  (  192): Found dropped events: 1 error -19 last atom tag 240 from uid 10077
+12-30 23:04:47.965 V/GraphicsEnvironment( 3236): ANGLE Developer option for 'top.niunaijun.blackboxa32.v2' set to: 'default'
+12-30 23:04:47.965 V/GraphicsEnvironment( 3236): ANGLE GameManagerService for top.niunaijun.blackboxa32.v2: false
+12-30 23:04:47.965 V/GraphicsEnvironment( 3236): Neither updatable production driver nor prerelease driver is supported.
+12-30 23:04:47.966 D/NetworkSecurityConfig( 3236): Using Network Security Config from resource network_security_config debugBuild: false
+12-30 23:04:47.966 D/NetworkSecurityConfig( 3236): Using Network Security Config from resource network_security_config debugBuild: false
+12-30 23:04:47.968 W/ackboxa32.v2:p0( 3236): Accessing hidden method Ldalvik/system/VMRuntime;->setHiddenApiExemptions([Ljava/lang/String;)V (blocked,core-platform-api, reflection, denied)
+12-30 23:04:47.968 W/BootstrapClass( 3236): reflect bootstrap failed:
+12-30 23:04:47.968 W/BootstrapClass( 3236): java.lang.reflect.InvocationTargetException
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at java.lang.reflect.Method.invoke(Native Method)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at me.weishu.reflection.BootstrapClass.<clinit>(BootstrapClass.java:29)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at me.weishu.reflection.BootstrapClass.exemptAll(Unknown Source:0)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at me.weishu.reflection.Reflection.unseal(Reflection.java:34)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at top.niunaijun.blackbox.BlackBoxCore.doAttachBaseContext(BlackBoxCore.java:125)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at top.niunaijun.blackboxa.view.main.BlackBoxLoader.attachBaseContext(BlackBoxLoader.kt:102)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at top.niunaijun.blackboxa.app.AppManager.doAttachBaseContext(AppManager.kt:25)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at top.niunaijun.blackboxa.app.App.attachBaseContext(App.kt:30)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.app.Application.attach(Application.java:346)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.app.Instrumentation.newApplication(Instrumentation.java:1244)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1458)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1395)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6766)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2132)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at android.app.ActivityThread.main(ActivityThread.java:7918)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at java.lang.reflect.Method.invoke(Native Method)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-30 23:04:47.968 W/BootstrapClass( 3236): Caused by: java.lang.NoSuchMethodException: dalvik.system.VMRuntime.setHiddenApiExemptions [class [Ljava.lang.String;]
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at java.lang.Class.getMethod(Class.java:2103)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	at java.lang.Class.getDeclaredMethod(Class.java:2081)
+12-30 23:04:47.968 W/BootstrapClass( 3236): 	... 22 more
+12-30 23:04:47.968 W/ackboxa32.v2:p0( 3236): Opening an oat file without a class loader. Are you using the deprecated DexFile APIs?
+12-30 23:04:47.969 W/ackboxa32.v2:p0( 3236): DexFile /data/user/0/top.niunaijun.blackboxa32.v2/code_cache/1798671887968.dex is in boot class path but is not in a known location
+12-30 23:04:47.969 W/ackboxa32.v2:p0( 3236): Opening an oat file without a class loader. Are you using the deprecated DexFile APIs?
+12-30 23:04:47.970 D/vaultx-codec( 3236): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+12-30 23:04:47.970 D/vaultx-codec( 3236): prepare: ready at /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex (196000 bytes)
+12-30 23:04:47.970 D/vaultx-crash( 3236): crash handler installed
+12-30 23:04:47.970 D/vaultx-media( 3236): 23:04:47 [top.niunaijun.blackboxa32.v2:p0] == install: بدء تركيب الهوكس (sdk 33)
+12-30 23:04:47.971 D/vaultx-media( 3236): pine init failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.971 D/Pine    ( 3236): Hooking method public void android.media.MediaPlayer.setDataSource(java.lang.String) throws java.io.IOException,java.lang.IllegalArgumentException,java.lang.SecurityException,java.lang.IllegalStateException with callback vaultx.MediaWatcher$9@be45306
+12-30 23:04:47.971 D/vaultx-media( 3236): hook setDataSource/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.971 D/Pine    ( 3236): Hooking method public void android.media.MediaPlayer.setDataSource(android.content.Context,android.net.Uri) throws java.io.IOException,java.lang.IllegalArgumentException,java.lang.SecurityException,java.lang.IllegalStateException with callback vaultx.MediaWatcher$10@e275dc7
+12-30 23:04:47.972 D/vaultx-media( 3236): hook setDataSource/2 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.972 D/Pine    ( 3236): Hooking method public void android.media.MediaPlayer.setDataSource(android.content.Context,android.net.Uri,java.util.Map) throws java.io.IOException,java.lang.IllegalArgumentException,java.lang.SecurityException,java.lang.IllegalStateException with callback vaultx.MediaWatcher$11@43fbff4
+12-30 23:04:47.972 D/vaultx-media( 3236): hook setDataSource/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.972 D/Pine    ( 3236): Hooking method public void android.media.MediaPlayer.start() throws java.lang.IllegalStateException with callback vaultx.MediaWatcher$12@659431d
+12-30 23:04:47.972 D/vaultx-media( 3236): hook start/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.972 D/Pine    ( 3236): Hooking method public void android.media.MediaPlayer.stop() throws java.lang.IllegalStateException with callback vaultx.MediaWatcher$13@be29992
+12-30 23:04:47.972 D/vaultx-media( 3236): hook stop/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.972 D/Pine    ( 3236): Hooking method public void android.media.MediaPlayer.reset() with callback vaultx.MediaWatcher$14@3320f63
+12-30 23:04:47.973 D/vaultx-media( 3236): hook reset/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.973 D/Pine    ( 3236): Hooking method public void android.media.MediaPlayer.release() with callback vaultx.MediaWatcher$15@692e760
+12-30 23:04:47.973 D/vaultx-media( 3236): hook release/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.973 D/Pine    ( 3236): Hooking method public java.net.URLConnection java.net.URL.openConnection() throws java.io.IOException with callback vaultx.MediaWatcher$28@34bf419
+12-30 23:04:47.973 D/vaultx-media( 3236): hook openConnection/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.973 D/vaultx-media( 3236): okhttp not hooked: java.lang.ClassNotFoundException: okhttp3.Request$Builder
+12-30 23:04:47.973 D/vaultx-media( 3236): okhttp url hook skipped: java.lang.ClassNotFoundException: okhttp3.Request$Builder
+12-30 23:04:47.973 D/vaultx-media( 3236): mediaitem hook skipped: com.google.android.exoplayer2.MediaItem java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem
+12-30 23:04:47.973 D/vaultx-media( 3236): mediaitem hook skipped: androidx.media3.common.MediaItem java.lang.ClassNotFoundException: androidx.media3.common.MediaItem
+12-30 23:04:47.973 D/vaultx-media( 3236): builder hook skipped: com.google.android.exoplayer2.MediaItem$Builder java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem$Builder
+12-30 23:04:47.973 D/vaultx-media( 3236): builder hook skipped: androidx.media3.common.MediaItem$Builder java.lang.ClassNotFoundException: androidx.media3.common.MediaItem$Builder
+12-30 23:04:47.974 D/vaultx-media( 3236): datasource hook skipped: com.google.android.exoplayer2.upstream.DefaultHttpDataSource java.lang.ClassNotFoundException: com.google.android.exoplayer2.upstream.DefaultHttpDataSource
+12-30 23:04:47.974 D/vaultx-media( 3236): datasource hook skipped: androidx.media3.datasource.DefaultHttpDataSource java.lang.ClassNotFoundException: androidx.media3.datasource.DefaultHttpDataSource
+12-30 23:04:47.974 D/Pine    ( 3236): Hooking method public final void android.media.MediaExtractor.setDataSource(java.lang.String) throws java.io.IOException with callback vaultx.MediaWatcher$22@cbcde
+12-30 23:04:47.974 D/vaultx-media( 3236): hook setDataSource/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.974 D/Pine    ( 3236): Hooking method public void android.webkit.WebView.setWebViewClient(android.webkit.WebViewClient) with callback vaultx.MediaWatcher$30@8ac3ebf
+12-30 23:04:47.974 D/vaultx-media( 3236): hook setWebViewClient/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.974 D/Pine    ( 3236): Hooking method public void android.webkit.WebView.setWebChromeClient(android.webkit.WebChromeClient) with callback vaultx.MediaWatcher$31@32f198c
+12-30 23:04:47.974 D/vaultx-media( 3236): hook setWebChromeClient/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.975 D/Pine    ( 3236): Hooking method protected void android.app.Activity.onResume() with callback vaultx.MediaWatcher$39@31eb8d5
+12-30 23:04:47.975 D/vaultx-media( 3236): hook onResume/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.975 D/Pine    ( 3236): Hooking method public void android.app.Activity.onRequestPermissionsResult(int,java.lang.String[],int[]) with callback vaultx.MediaWatcher$40@a23c8ea
+12-30 23:04:47.975 D/vaultx-media( 3236): hook onRequestPermissionsResult/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.975 D/Pine    ( 3236): Hooking method protected void android.app.Activity.onActivityResult(int,int,android.content.Intent) with callback vaultx.MediaWatcher$41@77007db
+12-30 23:04:47.975 D/vaultx-media( 3236): hook onActivityResult/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.975 D/Pine    ( 3236): Hooking method protected void android.app.Activity.onStop() with callback vaultx.MediaWatcher$42@b7a4278
+12-30 23:04:47.975 D/vaultx-media( 3236): hook onStop/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.975 D/Pine    ( 3236): Hooking method protected void android.app.Activity.onPause() with callback vaultx.MediaWatcher$43@41f0d51
+12-30 23:04:47.976 D/vaultx-media( 3236): hook onPause/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.976 D/Pine    ( 3236): Hooking method protected void android.app.Activity.onDestroy() with callback vaultx.MediaWatcher$44@4ed89b6
+12-30 23:04:47.976 D/vaultx-media( 3236): hook onDestroy/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.976 D/Pine    ( 3236): Hooking method public final java.io.InputStream android.content.ContentResolver.openInputStream(android.net.Uri) throws java.io.FileNotFoundException with callback vaultx.MediaWatcher$38@1dd46b7
+12-30 23:04:47.976 D/vaultx-media( 3236): hook openInputStream/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:47.976 D/vaultx-media( 3236): 23:04:47 [top.niunaijun.blackboxa32.v2:p0] == هوك قراءة الملفات (content://) اتركب
+12-30 23:04:47.976 D/vaultx-media( 3236): installed
+12-30 23:04:47.976 D/vaultx-media( 3236): 23:04:47 [top.niunaijun.blackboxa32.v2:p0] == install: خلص — الهوكس اتركبت
+12-30 23:04:47.990 W/TransactionTracing(  102): Could not find layer handle 0x73393b82c910
+12-30 23:04:47.990 W/TransactionTracing(  102): Could not find layer handle 0x73393b827870
+12-30 23:04:47.990 W/TransactionTracing(  102): Could not find layer handle 0x73393b82c910
+12-30 23:04:47.990 W/TransactionTracing(  102): Could not find layer handle 0x73393b82c910
+12-30 23:04:47.990 W/TransactionTracing(  102): Could not find layer handle 0x73393b827870
+12-30 23:04:47.990 W/TransactionTracing(  102): Could not find layer handle 0x73393b827870
+12-30 23:04:47.990 W/TransactionTracing(  102): Could not find layer handle 0x73393b82d810
+12-30 23:04:47.990 W/TransactionTracing(  102): Could not find layer handle 0x73393b831230
+12-30 23:04:47.990 E/CompositionEngine(  102): [Dim Layer for - Task=8#233] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+12-30 23:04:47.993 E/GraphicBufferAllocator( 2562): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:47.993 E/AHardwareBuffer( 2562): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:47.993 E/GraphicBufferAllocator( 2562): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:47.993 E/AHardwareBuffer( 2562): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:47.993 E/GraphicBufferAllocator( 2562): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:47.993 E/AHardwareBuffer( 2562): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:47.993 E/GraphicBufferAllocator( 2562): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:47.993 E/AHardwareBuffer( 2562): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:47.997 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IUserManagerProxy@b4f7ee4
+12-30 23:04:47.997 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.ITelephonyRegistryProxy@e92c96f
+12-30 23:04:47.999 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IDevicePolicyManagerProxy@31ace68
+12-30 23:04:47.999 E/OpenGLRenderer( 2562): Unable to match the desired swap behavior.
+12-30 23:04:48.001 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.delegate.AppInstrumentation@c8305bd
+12-30 23:04:48.001 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IPackageManagerProxy@35f40b9
+12-30 23:04:48.003 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.context.ContentServiceStub@2bfef7b
+12-30 23:04:48.003 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IStorageStatsManagerProxy@61c3f44
+12-30 23:04:48.004 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IPhoneSubInfoProxy@9f4ca29
+12-30 23:04:48.004 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IPermissionManagerProxy@b9232dc
+12-30 23:04:48.005 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IWifiScannerProxy@e2a9561
+12-30 23:04:48.006 I/ActivityTaskManager(  237): Displayed top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.app.LauncherActivity: +78ms
+12-30 23:04:48.007 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IWifiManagerProxy@4d47712
+12-30 23:04:48.007 D/CompatibilityChangeReporter(  237): Compat change id reported: 214016041; UID 10077; state: ENABLED
+12-30 23:04:48.008 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IShortcutManagerProxy@4aa5ee3
+12-30 23:04:48.009 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IVpnManagerProxy@2b60b0c
+12-30 23:04:48.010 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IJobServiceProxy@f4c7e37
+12-30 23:04:48.011 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.ISystemUpdateProxy@3fb2210
+12-30 23:04:48.012 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IPersistentDataBlockServiceProxy@e2634c5
+12-30 23:04:48.013 D/HookManager( 3236): hook error: top.niunaijun.blackbox.fake.service.IPersistentDataBlockServiceProxy@e2634c5
+12-30 23:04:48.013 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IActivityClientProxy@af92328
+12-30 23:04:48.014 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IAccountManagerProxy@c17901f
+12-30 23:04:48.015 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.ITelephonyManagerProxy@84fa658
+12-30 23:04:48.016 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IAccessibilityManagerProxy@4c5f9ed
+12-30 23:04:48.017 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IContextHubServiceProxy@3a41b9c
+12-30 23:04:48.018 D/HookManager( 3236): hook error: top.niunaijun.blackbox.fake.service.IContextHubServiceProxy@3a41b9c
+12-30 23:04:48.018 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.INetworkManagementServiceProxy@97e3d2b
+12-30 23:04:48.018 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IActivityManagerProxy@2fe4234
+12-30 23:04:48.019 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IAppWidgetManagerProxy@49d2d1e
+12-30 23:04:48.020 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IVibratorServiceProxy@5acc71b
+12-30 23:04:48.021 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IActivityTaskManagerProxy@d0a064
+12-30 23:04:48.023 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IMediaSessionManagerProxy@60d97fc
+12-30 23:04:48.024 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IGraphicsStatsProxy@b22ae01
+12-30 23:04:48.024 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IAlarmManagerProxy@f7f5532
+12-30 23:04:48.024 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.INotificationManagerProxy@969f3df
+12-30 23:04:48.025 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.ILocaleManagerProxy@1e8588a
+12-30 23:04:48.026 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.ILocationManagerProxy@7b87fd7
+12-30 23:04:48.027 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IFingerprintManagerProxy@bcc8530
+12-30 23:04:48.028 D/HookManager( 3236): hook error: top.niunaijun.blackbox.fake.service.IFingerprintManagerProxy@bcc8530
+12-30 23:04:48.028 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IDisplayManagerProxy@9c985a9
+12-30 23:04:48.028 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IDeviceIdentifiersPolicyProxy@56b40e1
+12-30 23:04:48.029 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.libcore.OsStub@af95492
+12-30 23:04:48.030 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.HCallbackProxy@eb22b19
+12-30 23:04:48.030 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.ILauncherAppsProxy@4315fd5
+12-30 23:04:48.031 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IMediaRouterServiceProxy@c5754b6
+12-30 23:04:48.032 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IAppOpsManagerProxy@6c2f653
+12-30 23:04:48.032 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.context.RestrictionsManagerStub@378dccb
+12-30 23:04:48.033 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IConnectivityManagerProxy@43b4b54
+12-30 23:04:48.034 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IPowerManagerProxy@8cf29f9
+12-30 23:04:48.034 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IAutofillManagerProxy@36e9f4a
+12-30 23:04:48.035 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IWindowManagerProxy@7de8ebb
+12-30 23:04:48.036 D/HookManager( 3236): hook: top.niunaijun.blackbox.fake.service.IStorageManagerProxy@403cda2
+12-30 23:04:48.039 W/SettingsProvider(  237): call() with invalid method: 
+12-30 23:04:48.040 D/SystemCallProvider( 2582): call: VM, Bundle[mParcelledData.dataSize=88]
+12-30 23:04:48.040 D/BlackBoxCore( 3236): getService: activity_manager, android.os.BinderProxy@9369981
+12-30 23:04:48.040 D/ActivityStack( 2582): ActivityInfo{1426386 top.niunaijun.blackboxa.view.vault.CalculatorActivity}, windowIsTranslucent: false
+12-30 23:04:48.040 D/SystemCallProvider( 2582): call: VM, Bundle[mParcelledData.dataSize=76]
+12-30 23:04:48.041 D/BlackBoxCore( 3236): getService: job_manager, android.os.BinderProxy@9cada26
+12-30 23:04:48.041 D/SystemCallProvider( 2582): call: VM, Bundle[mParcelledData.dataSize=84]
+12-30 23:04:48.041 D/BlackBoxCore( 3236): getService: package_manager, android.os.BinderProxy@93aa667
+12-30 23:04:48.041 D/SystemCallProvider( 2582): call: VM, Bundle[mParcelledData.dataSize=84]
+12-30 23:04:48.041 D/BlackBoxCore( 3236): getService: storage_manager, android.os.BinderProxy@7566c14
+12-30 23:04:48.041 I/ActivityTaskManager(  237): START u0 {flg=0x18080000 cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0 (has extras)} from uid 10077
+12-30 23:04:48.041 D/SystemCallProvider( 2582): call: VM, Bundle[mParcelledData.dataSize=80]
+12-30 23:04:48.041 D/BlackBoxCore( 3236): getService: user_manager, android.os.BinderProxy@324cbd
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 265464455; UID 10077; state: DISABLED
+12-30 23:04:48.041 D/SystemCallProvider( 2582): call: VM, Bundle[mParcelledData.dataSize=84]
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 265452344; UID 10077; state: DISABLED
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 266124927; UID 10077; state: DISABLED
+12-30 23:04:48.041 D/BlackBoxCore( 3236): getService: xposed_manager, android.os.BinderProxy@ffa72b2
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 265451093; UID 10077; state: DISABLED
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 265456536; UID 10077; state: DISABLED
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 255940284; UID 10077; state: DISABLED
+12-30 23:04:48.041 D/SystemCallProvider( 2582): call: VM, Bundle[mParcelledData.dataSize=84]
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 236283604; UID 10077; state: DISABLED
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 263959004; UID 10077; state: DISABLED
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 264304459; UID 10077; state: DISABLED
+12-30 23:04:48.041 D/BlackBoxCore( 3236): getService: account_manager, android.os.BinderProxy@4414203
+12-30 23:04:48.041 D/CompatibilityChangeReporter(  237): Compat change id reported: 264301586; UID 10077; state: DISABLED
+12-30 23:04:48.042 D/SystemCallProvider( 2582): call: VM, Bundle[mParcelledData.dataSize=88]
+12-30 23:04:48.042 D/CompatibilityChangeReporter(  237): Compat change id reported: 254631730; UID 10077; state: DISABLED
+12-30 23:04:48.042 D/CompatibilityChangeReporter(  237): Compat change id reported: 273509367; UID 10077; state: DISABLED
+12-30 23:04:48.042 D/CompatibilityChangeReporter(  237): Compat change id reported: 263259275; UID 10077; state: DISABLED
+12-30 23:04:48.042 D/BlackBoxCore( 3236): getService: location_manager, android.os.BinderProxy@3383580
+12-30 23:04:48.042 D/SystemCallProvider( 2582): call: VM, Bundle[mParcelledData.dataSize=96]
+12-30 23:04:48.042 D/CompatibilityChangeReporter(  237): Compat change id reported: 194480991; UID 10077; state: ENABLED
+12-30 23:04:48.042 D/BlackBoxCore( 3236): getService: notification_manager, android.os.BinderProxy@3bf7b9
+12-30 23:04:48.042 D/CompatibilityChangeReporter(  237): Compat change id reported: 174042980; UID 10077; state: DISABLED
+12-30 23:04:48.042 E/CellBroadcastUtils(  237): getDefaultCellBroadcastReceiverPackageName: no package found
+12-30 23:04:48.042 D/PackageManagerStub( 3236): BBX-HIDE: system-app flag for top.niunaijun.blackboxa32.v2
+12-30 23:04:48.042 D/CompatibilityChangeReporter(  237): Compat change id reported: 184838306; UID 10077; state: DISABLED
+12-30 23:04:48.043 D/CompatibilityChangeReporter(  237): Compat change id reported: 185004937; UID 10077; state: DISABLED
+12-30 23:04:48.043 V/SplashScreenExceptionList(  237): SplashScreen checking exception for package top.niunaijun.blackboxa32.v2 (target sdk:33) -> false
+12-30 23:04:48.043 D/CompatibilityChangeReporter(  237): Compat change id reported: 205907456; UID 10077; state: ENABLED
+12-30 23:04:48.045 D/CompatibilityChangeReporter(  237): Compat change id reported: 168419799; UID 10077; state: DISABLED
+12-30 23:04:48.045 D/CompatibilityChangeReporter(  237): Compat change id reported: 273564678; UID 10077; state: DISABLED
+12-30 23:04:48.046 D/ProxyActivityRecord( 3236): create: token=97b46f8a-ea06-42a1-a847-0bdf9a31cf09 stashHit=true target=ComponentInfo{top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
+12-30 23:04:48.048 D/AndroidRuntime( 3236): Shutting down VM
+--------- beginning of crash
+12-30 23:04:48.048 E/AndroidRuntime( 3236): FATAL EXCEPTION: main
+12-30 23:04:48.048 E/AndroidRuntime( 3236): Process: top.niunaijun.blackboxa32.v2:p0, PID: 3236
+12-30 23:04:48.048 E/AndroidRuntime( 3236): java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libblackbox.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at java.lang.Runtime.loadLibrary0(Runtime.java:1077)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at java.lang.Runtime.loadLibrary0(Runtime.java:998)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at java.lang.System.loadLibrary(System.java:1661)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at top.niunaijun.blackbox.core.NativeCore.<clinit>(NativeCore.java:31)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at top.niunaijun.blackbox.app.BActivityThread.handleBindApplication(BActivityThread.java:364)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at top.niunaijun.blackbox.app.BActivityThread.bindApplication(BActivityThread.java:316)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleLaunchActivity(HCallbackProxy.java:173)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleMessage(HCallbackProxy.java:82)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at android.os.Handler.dispatchMessage(Handler.java:102)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at android.app.ActivityThread.main(ActivityThread.java:7918)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at java.lang.reflect.Method.invoke(Native Method)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-30 23:04:48.057 E/CompositionEngine(  102): [Dim Layer for - Task=8#233] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+12-30 23:04:48.058 W/Parcel  (  237): Expecting binder but got null!
+12-30 23:04:48.059 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.059 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.059 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.059 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.059 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.060 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.060 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.060 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.062 W/Parcel  (  237): Expecting binder but got null!
+12-30 23:04:48.065 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.065 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.065 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.065 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.066 D/vaultx-crash( 3236): crash saved to /data/user/0/top.niunaijun.blackboxa32.v2/files/crash/crash-20261230-230448.txt
+12-30 23:04:48.066 D/vaultx-media( 3236): 23:04:48 [top.niunaijun.blackboxa32.v2:p0] UNCAUGHT main pid=3236
+12-30 23:04:48.066 D/vaultx-media( 3236): java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libblackbox.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at java.lang.Runtime.loadLibrary0(Runtime.java:1077)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at java.lang.Runtime.loadLibrary0(Runtime.java:998)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at java.lang.System.loadLibrary(System.java:1661)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.core.NativeCore.<clinit>(NativeCore.java:31)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.app.BActivityThread.handleBindApplication(BActivityThread.java:364)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.app.BActivityThread.bindApplication(BActivityThread.java:316)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleLaunchActivity(HCallbackProxy.java:173)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleMessage(HCallbackProxy.java:82)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at android.os.Handler.dispatchMessage(Handler.java:102)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at android.app.ActivityThread.main(ActivityThread.java:7918)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at java.lang.reflect.Method.invoke(Native Method)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-30 23:04:48.066 D/vaultx-media( 3236): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-30 23:04:48.066 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.066 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.067 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.067 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.069 W/ActivityTaskManager(  237):   Force finishing activity top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0
+12-30 23:04:48.069 I/DropBoxManagerService(  237): add tag=data_app_crash isTagEnabled=true flags=0x2
+12-30 23:04:48.070 I/Process ( 3236): Sending signal. PID: 3236 SIG: 9
+12-30 23:04:48.076 I/ActivityManager(  237): Process top.niunaijun.blackboxa32.v2:p0 (pid 3236) has died: fg  TOP 
+12-30 23:04:48.076 D/BProcessManager( 2582): App Died: top.niunaijun.blackboxa32.v2
+12-30 23:04:48.076 I/Process ( 2582): Sending signal. PID: 3236 SIG: 9
+12-30 23:04:48.076 I/Zygote  (  160): Process 3236 exited due to signal 9 (Killed)
+12-30 23:04:48.076 I/ActivityThread( 2582): Removing dead content provider:android.content.ContentProviderProxy@fa6afd1
+12-30 23:04:48.123 W/TransactionTracing(  102): Could not find layer handle 0x73393b82d270
+12-30 23:04:48.123 W/TransactionTracing(  102): Could not find layer handle 0x73393b8305d0
+12-30 23:04:48.123 W/TransactionTracing(  102): Could not find layer handle 0x73393b8305d0
+12-30 23:04:48.123 E/CompositionEngine(  102): [Dim Layer for - Task=8#233] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+12-30 23:04:48.190 E/CompositionEngine(  102): [Dim Layer for - Task=8#233] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+12-30 23:04:48.259 W/Parcel  (  237): Expecting binder but got null!
+12-30 23:04:48.261 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.261 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.261 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.261 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.262 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.262 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.262 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.262 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.263 W/Parcel  (  237): Expecting binder but got null!
+12-30 23:04:48.263 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.263 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.263 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.263 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.264 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.264 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.264 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.264 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.322 D/hwcomposer(   92): VSYNC event status:0
+12-30 23:04:48.323 W/TransactionTracing(  102): Could not find layer handle 0x73393b81c590
+12-30 23:04:48.323 W/TransactionTracing(  102): Could not find layer handle 0x73393b827ff0
+12-30 23:04:48.323 W/TransactionTracing(  102): Could not find layer handle 0x73393b81d7f0
+12-30 23:04:48.323 W/TransactionTracing(  102): Could not find layer handle 0x73393b82d390
+12-30 23:04:48.323 W/TransactionTracing(  102): Could not find layer handle 0x73393b823a90
+12-30 23:04:48.323 W/TransactionTracing(  102): Could not find layer handle 0x73393b823a90
+12-30 23:04:48.570 W/ActivityTaskManager(  237): Activity top resumed state loss timeout for ActivityRecord{f1c211d u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t-1 f}}
+12-30 23:04:48.790 W/TransactionTracing(  102): Could not find layer handle 0x73393b829bb0
+12-30 23:04:48.790 W/TransactionTracing(  102): Could not find layer handle 0x73393b831dd0
+12-30 23:04:48.790 W/TransactionTracing(  102): Could not find layer handle 0x73393b81c4d0
+12-30 23:04:48.790 W/TransactionTracing(  102): Could not find layer handle 0x73393b82a690
+12-30 23:04:48.790 W/TransactionTracing(  102): Could not find layer handle 0x73393b81c4d0
+12-30 23:04:48.790 W/TransactionTracing(  102): Could not find layer handle 0x73393b829bb0
+12-30 23:04:48.792 D/CoreBackPreview(  237): Window{d09b9f5 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.app.LauncherActivity}: Setting back callback null
+12-30 23:04:48.792 W/InputManager-JNI(  237): Input channel object 'd09b9f5 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.app.LauncherActivity (client)' was disposed without first being removed with the input manager!
+12-30 23:04:48.856 W/TransactionTracing(  102): Could not find layer handle 0x73393b82ff10
+12-30 23:04:48.923 W/TransactionTracing(  102): Could not find layer handle 0x73393b819170
+12-30 23:04:50.591 E/Netd    (  185): Failed to dump IPv4 sockets struct tcp_info: No such file or directory
+12-30 23:04:50.591 E/TcpSocketMonitor(  185): Failed to poll TCP socket info: No such file or directory
+12-30 23:04:51.082 E/TcpSocketTracker(  802): Expect to get family 10 SOCK_DIAG_BY_FAMILY message but get 2
+12-30 23:04:51.082 E/TcpSocketTracker(  802): Expect to get family 2 SOCK_DIAG_BY_FAMILY message but get 2
+12-30 23:04:51.544 E/TaskPersister(  237): File error accessing recents directory (directory doesn't exist?).
+12-30 23:04:51.546 W/ProcessState( 3272): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 23:04:51.554 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:04:51.554 I/Gralloc4( 3272): mapper 4.x is not supported
+12-30 23:04:51.554 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:04:51.554 W/Gralloc3( 3272): mapper 3.x is not supported
+12-30 23:04:51.618 D/OomAdjuster(  237): Not killing cached processes
+12-30 23:04:51.621 I/MediaProvider( 1256): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:04:51.624 V/MediaProvider( 1256): Inserted id:1000000026 less than next row id backup:1000001000.
+12-30 23:04:51.625 I/MediaProvider( 1256): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:04:51.625 E/StorageManager( 1256): Failed to set extended attributes for /storage/emulated/0/s.png to set project id.: Operation not supported on transport endpoint
+12-30 23:04:51.625 W/MediaProvider( 1256): Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:04:51.625 W/MediaProvider( 1256): java.io.IOException: Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at android.os.Handler.handleCallback(Handler.java:942)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:04:51.625 W/MediaProvider( 1256): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-30 23:04:55.828 W/ProcessState( 3297): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 23:04:55.837 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:04:55.837 I/Gralloc4( 3297): mapper 4.x is not supported
+12-30 23:04:55.837 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:04:55.837 W/Gralloc3( 3297): mapper 3.x is not supported
+12-30 23:04:55.903 I/MediaProvider( 1256): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:04:55.905 V/MediaProvider( 1256): Inserted id:1000000026 less than next row id backup:1000001000.
+12-30 23:04:55.907 I/MediaProvider( 1256): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:04:55.907 E/StorageManager( 1256): Failed to set extended attributes for /storage/emulated/0/s.png to set project id.: Operation not supported on transport endpoint
+12-30 23:04:55.907 W/MediaProvider( 1256): Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:04:55.907 W/MediaProvider( 1256): java.io.IOException: Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at android.os.Handler.handleCallback(Handler.java:942)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:04:55.907 W/MediaProvider( 1256): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-30 23:05:00.002 D/hwcomposer(   92): VSYNC event status:1
+12-30 23:05:00.055 D/hwcomposer(   92): hw_composer sent 144 syncs in 64s
+12-30 23:05:00.388 D/hwcomposer(   92): VSYNC event status:0
+12-30 23:05:02.174 W/ProcessState( 3330): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 23:05:02.182 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:05:02.182 I/Gralloc4( 3330): mapper 4.x is not supported
+12-30 23:05:02.182 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:05:02.182 W/Gralloc3( 3330): mapper 3.x is not supported
+12-30 23:05:02.243 D/OomAdjuster(  237): Not killing cached processes
+12-30 23:05:02.246 I/MediaProvider( 1256): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:05:02.247 W/ExifInterface( 1256): Invalid image: ExifInterface got an unsupported image format file(ExifInterface supports JPEG and some RAW image formats only) or a corrupted JPEG file to ExifInterface.
+12-30 23:05:02.247 W/ExifInterface( 1256): java.io.EOFException
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at android.media.ExifInterface$ByteOrderedDataInputStream.readShort(ExifInterface.java:5035)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at android.media.ExifInterface.readByteOrder(ExifInterface.java:3987)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at android.media.ExifInterface.parseTiffHeaders(ExifInterface.java:4007)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at android.media.ExifInterface.getRawAttributes(ExifInterface.java:2973)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at android.media.ExifInterface.loadAttributes(ExifInterface.java:2022)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at android.media.ExifInterface.<init>(ExifInterface.java:1639)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at android.media.ExifInterface.<init>(ExifInterface.java:1590)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.scan.ModernMediaScanner.scanItemImage(ModernMediaScanner.java:1362)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.scan.ModernMediaScanner.scanItem(ModernMediaScanner.java:998)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.scan.ModernMediaScanner.-$$Nest$smscanItem(Unknown Source:0)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:796)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:313)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:432)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:395)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:384)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.scan.ModernMediaScanner.scanFile(ModernMediaScanner.java:256)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.MediaProvider.scanFile(MediaProvider.java:1698)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.MediaProvider.scanFile(MediaProvider.java:1694)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.MediaService.onScanFile(MediaService.java:225)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:85)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:396)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:387)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-30 23:05:02.247 W/ExifInterface( 1256): 	at java.lang.Thread.run(Thread.java:1012)
+12-30 23:05:02.248 D/OpenGLRenderer( 1256): --- Failed to create image decoder with message 'unimplemented'
+12-30 23:05:02.248 D/OpenGLRenderer( 1256): --- Failed to create image decoder with message 'unimplemented'
+12-30 23:05:02.248 W/ModernMediaScanner( 1256): Trouble scanning /storage/emulated/0/s.png: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean java.lang.String.equalsIgnoreCase(java.lang.String)' on a null object reference
+12-30 23:05:02.249 V/MediaProvider( 1256): Inserted id:1000000026 less than next row id backup:1000001000.
+12-30 23:05:02.250 I/MediaProvider( 1256): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:05:02.250 E/StorageManager( 1256): Failed to set extended attributes for /storage/emulated/0/s.png to set project id.: Operation not supported on transport endpoint
+12-30 23:05:02.250 W/MediaProvider( 1256): Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:05:02.250 W/MediaProvider( 1256): java.io.IOException: Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at android.os.Handler.handleCallback(Handler.java:942)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:05:02.250 W/MediaProvider( 1256): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-30 23:05:10.564 W/ProcessState( 3371): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 23:05:10.574 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:05:10.574 I/Gralloc4( 3371): mapper 4.x is not supported
+12-30 23:05:10.574 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:05:10.574 W/Gralloc3( 3371): mapper 3.x is not supported
+12-30 23:05:10.637 D/OomAdjuster(  237): Not killing cached processes
+12-30 23:05:10.640 I/MediaProvider( 1256): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:05:10.642 V/MediaProvider( 1256): Inserted id:1000000026 less than next row id backup:1000001000.
+12-30 23:05:10.643 I/MediaProvider( 1256): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:05:10.644 E/StorageManager( 1256): Failed to set extended attributes for /storage/emulated/0/s.png to set project id.: Operation not supported on transport endpoint
+12-30 23:05:10.644 W/MediaProvider( 1256): Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:05:10.644 W/MediaProvider( 1256): java.io.IOException: Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at android.os.Handler.handleCallback(Handler.java:942)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:05:10.644 W/MediaProvider( 1256): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-30 23:05:10.736 D/AndroidRuntime( 3382): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 23:05:10.740 I/AndroidRuntime( 3382): Using default boot image
+12-30 23:05:10.740 I/AndroidRuntime( 3382): Leaving lock profiling enabled
+12-30 23:05:10.741 W/app_process( 3382): ART APEX data files are untrusted.
+12-30 23:05:10.741 I/app_process( 3382): Core platform API reporting enabled, enforcing=false
+12-30 23:05:10.817 D/app_process( 3382): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-30 23:05:10.817 D/app_process( 3382): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
+12-30 23:05:10.821 W/app_process( 3382): Unexpected CPU variant for x86: x86_64.
+12-30 23:05:10.821 W/app_process( 3382): Known variants: atom, sandybridge, silvermont, kabylake, default
+12-30 23:05:10.823 W/app_process( 3382): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
+12-30 23:05:10.835 D/AndroidRuntime( 3382): Calling main entry com.android.commands.uiautomator.Launcher
+12-30 23:05:10.840 D/hwcomposer(   92): VSYNC event status:1
+12-30 23:05:10.841 W/WindowMagnificationMgr(  237): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-30 23:05:10.841 V/UiAutomation( 3382): Init UiAutomation@697aaad[id=13, flags=0]
+12-30 23:05:10.842 D/BatterySaverPolicy(  237): accessibility changed to true, updating policy.
+12-30 23:05:10.842 W/WindowMagnificationMgr(  237): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-30 23:05:11.103 E/TcpSocketTracker(  802): Expect to get family 10 SOCK_DIAG_BY_FAMILY message but get 2
+12-30 23:05:11.103 E/TcpSocketTracker(  802): Expect to get family 2 SOCK_DIAG_BY_FAMILY message but get 2
+12-30 23:05:11.188 D/hwcomposer(   92): VSYNC event status:0
+12-30 23:05:11.847 W/AccessibilityNodeInfoDumper( 3382): Fetch time: 2ms
+12-30 23:05:11.848 D/hwcomposer(   92): VSYNC event status:1
+12-30 23:05:11.849 W/WindowMagnificationMgr(  237): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-30 23:05:11.849 D/AndroidRuntime( 3382): Shutting down VM
+12-30 23:05:11.850 D/BatterySaverPolicy(  237): accessibility changed to false, updating policy.
+12-30 23:05:11.923 W/TransactionTracing(  102): Could not find layer handle 0x73393b829bb0
+12-30 23:05:12.188 D/hwcomposer(   92): VSYNC event status:0
+12-30 23:05:12.899 W/ProcessState( 3429): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 23:05:12.907 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:05:12.907 I/Gralloc4( 3429): mapper 4.x is not supported
+12-30 23:05:12.907 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device VINTF manifest.
+12-30 23:05:12.907 W/Gralloc3( 3429): mapper 3.x is not supported
+12-30 23:05:12.972 I/MediaProvider( 1256): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:05:12.976 V/MediaProvider( 1256): Inserted id:1000000026 less than next row id backup:1000001000.
+12-30 23:05:12.977 I/MediaProvider( 1256): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-30 23:05:12.977 E/StorageManager( 1256): Failed to set extended attributes for /storage/emulated/0/s.png to set project id.: Operation not supported on transport endpoint
+12-30 23:05:12.977 W/MediaProvider( 1256): Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:05:12.977 W/MediaProvider( 1256): java.io.IOException: Failed to update quota type for /storage/emulated/0/s.png
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at android.os.Handler.handleCallback(Handler.java:942)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:05:12.977 W/MediaProvider( 1256): 	at android.os.HandlerThread.run(HandlerThread.java:67)

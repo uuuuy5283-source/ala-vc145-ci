@@ -1,0 +1,140 @@
+### ALA vc146 TEST 2026-12-30T23:03:11Z
+device: 13 sdk=33
+abilist: x86_64,arm64-v8a,x86,armeabi-v7a,armeabi
+Failure [DELETE_FAILED_INTERNAL_ERROR]
+--- INSTALL
+Performing Streamed Install
+Success
+pkg: versionCode=146 minSdk=21 targetSdk=33
+--- LAUNCH (splash/welcome -> calculator?)
+Starting: Intent { cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity }
+Status: ok
+LaunchState: COLD
+Activity: top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity
+TotalTime: 764
+WaitTime: 767
+Complete
+L-T00 focus=mCurrentFocus=Window{46c0d19 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity} pid=2562
+SHOT L-00
+L-T02 focus=mCurrentFocus=Window{46c0d19 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity} pid=2562
+L-T04 focus=mCurrentFocus=Window{46c0d19 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity} pid=2562
+SHOT L-04
+L-T06 focus=mCurrentFocus=Window{46c0d19 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity} pid=2562
+L-T08 focus=mCurrentFocus=Window{46c0d19 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity} pid=2562
+SHOT L-08
+L-T10 focus=mCurrentFocus=Window{46c0d19 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity} pid=2562
+L-T12 focus=mCurrentFocus=Window{46c0d19 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity} pid=2562
+L-T14 focus=mCurrentFocus=Window{46c0d19 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity} pid=2562
+SHOT L-14
+DUMP A-after-launch :: Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
+A-SCREEN Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
+A-CRASH none
+DUMP B-first :: Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
+TAP[B-pin1] 360,539 :: PIN (4-8 digits)
+DUMP B-p1 :: Set vault PIN | •••••• | Confirm PIN | SAVE
+TAP[B-pin2] 360,654 :: Confirm PIN
+DUMP B-filled :: Set vault PIN | •••••• | •••••• | SAVE
+TAP[B-save] 360,796 :: SAVE
+DUMP C-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
+TAP[C-key0] 105,754 :: 4
+TAP[C-key1] 445,918 :: 3
+TAP[C-key2] 445,754 :: 6
+TAP[C-key3] 275,918 :: 2
+TAP[C-key4] 445,590 :: 9
+TAP[C-key5] 445,918 :: 3
+TAP[C-eq] 615,1082 :: =
+C-VAULT-OPEN YES
+DUMP C-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+SHOT C-vault
+C-VAULT Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+--- IMPORT A GUEST APP
+DUMP I-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+TAP[I-fab] 616,1080 :: TODO
+DUMP I-picker :: Navigate up | Installed App | CHOOSE | Filter | الآلة ٢ | top.niunaijun.blackboxa32.v2
+SHOT I-picker
+TAP[I-approw] 416,204 :: الآلة ٢
+DUMP I-afterrow :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
+SHOT I-afterrow
+SHOT I-imported
+DUMP I-list :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
+I-VAULTLIST Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
+--- OPEN THE GUEST INSIDE THE VAULT
+DUMP G-vault :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
+G-GUEST الآلة ٢
+TAP[G-tap] 90,308 :: الآلة ٢
+G-T00 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+SHOT G-00
+G-T02 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+G-T04 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+SHOT G-04
+G-T06 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+G-T08 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+G-T10 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+SHOT G-10
+G-T12 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+G-T14 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+G-T16 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+G-T18 focus=mCurrentFocus=Window{19afb18 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity} pid=2562
+SHOT G-18
+DUMP G-final :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
+G-SCREEN Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
+G-CRASH 12-30 23:04:48.048  3236  3236 E AndroidRuntime: FATAL EXCEPTION: main
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: Process: top.niunaijun.blackboxa32.v2:p0, PID: 3236
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libblackbox.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at java.lang.Runtime.loadLibrary0(Runtime.java:1077)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at java.lang.Runtime.loadLibrary0(Runtime.java:998)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at java.lang.System.loadLibrary(System.java:1661)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.core.NativeCore.<clinit>(NativeCore.java:31)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.app.BActivityThread.handleBindApplication(BActivityThread.java:364)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.app.BActivityThread.bindApplication(BActivityThread.java:316)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleLaunchActivity(HCallbackProxy.java:173)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleMessage(HCallbackProxy.java:82)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:102)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7918)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-30 23:04:48.057   102   102 E CompositionEngine: [Dim Layer for - Task=8#233] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+12-30 23:04:48.058   237  2929 W Parcel  : Expecting binder but got null!
+12-30 23:04:48.059   237  2929 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.059   237  2929 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.059   237  2929 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.059   237  2929 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.059   237  2929 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.060   237  2929 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+G-GUESTLOG 12-30 23:04:48.042 D/BlackBoxCore( 3236): getService: notification_manager, android.os.BinderProxy@3bf7b9 ; 12-30 23:04:48.042 D/PackageManagerStub( 3236): BBX-HIDE: system-app flag for top.niunaijun.blackboxa32.v2 ; 12-30 23:04:48.043 V/SplashScreenExceptionList(  237): SplashScreen checking exception for package top.niunaijun.blackboxa32.v2 (target sdk:33) -> false ; 12-30 23:04:48.046 D/ProxyActivityRecord( 3236): create: token=97b46f8a-ea06-42a1-a847-0bdf9a31cf09 stashHit=true target=ComponentInfo{top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity} ; 12-30 23:04:48.048 E/AndroidRuntime( 3236): Process: top.niunaijun.blackboxa32.v2:p0, PID: 3236 ; 12-30 23:04:48.048 E/AndroidRuntime( 3236): java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libblackbox.so" is for EM_ARM (40) instead of EM_386 (3) ; 12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at top.niunaijun.blackbox.core.NativeCore.<clinit>(NativeCore.java:31) ; 12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at top.niunaijun.blackbox.app.BActivityThread.handleBindApplication(BActivityThread.java:364) ; 12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at top.niunaijun.blackbox.app.BActivityThread.bindApplication(BActivityThread.java:316) ; 12-30 23:04:48.048 E/AndroidRuntime( 3236): 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleLaunchActivity(HCallbackProxy.java:173) ; 12-30 23:04:48.048
+G-PENDINGINTENT none
+--- PENDINGINTENT HOOK LINES (whole run)
+PI-ALL none
+--- FINAL CRASH CHECK
+CRASH: 12-30 23:04:48.048  3236  3236 E AndroidRuntime: FATAL EXCEPTION: main
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: Process: top.niunaijun.blackboxa32.v2:p0, PID: 3236
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libblackbox.so" is for EM_ARM (40) instead of EM_386 (3)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at java.lang.Runtime.loadLibrary0(Runtime.java:1077)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at java.lang.Runtime.loadLibrary0(Runtime.java:998)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at java.lang.System.loadLibrary(System.java:1661)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.core.NativeCore.<clinit>(NativeCore.java:31)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.app.BActivityThread.handleBindApplication(BActivityThread.java:364)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.app.BActivityThread.bindApplication(BActivityThread.java:316)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleLaunchActivity(HCallbackProxy.java:173)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleMessage(HCallbackProxy.java:82)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:102)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:288)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7918)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-30 23:04:48.048  3236  3236 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-30 23:04:48.057   102   102 E CompositionEngine: [Dim Layer for - Task=8#233] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+12-30 23:04:48.058   237  2929 W Parcel  : Expecting binder but got null!
+12-30 23:04:48.059   237  2929 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.059   237  2929 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.059   237  2929 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+12-30 23:04:48.059   237  2929 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+12-30 23:04:48.059   237  2929 E GraphicBufferAllocator: Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+12-30 23:04:48.060   237  2929 E AHardwareBuffer: GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+SHOT 99-final
+--- FAILS: none
+### END 2026-12-30T23:05:12Z
