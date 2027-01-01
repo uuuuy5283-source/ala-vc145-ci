@@ -31,7 +31,7 @@ jobs:
         run: |
           set +e
           mkdir -p /tmp/apk
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -in ala149.enc -out /tmp/apk/ala.apk -pass env:APK_PASS
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -in ala150.enc -out /tmp/apk/ala.apk -pass env:APK_PASS
           echo decrypt_rc=$?
           md5sum /tmp/apk/ala.apk
 
@@ -95,7 +95,7 @@ jobs:
       - name: run test
         run: |
           set +e
-          ALA_APK=/tmp/apk/ala.apk python3 ala_test_v149b.py 2>&1 | tee ala-run.log
+          ALA_APK=/tmp/apk/ala.apk python3 ala_test_v150.py 2>&1 | tee ala-run.log
 
       - name: save results
         if: always()
