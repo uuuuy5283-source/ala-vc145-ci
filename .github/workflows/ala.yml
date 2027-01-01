@@ -1,4 +1,4 @@
-name: ala-vc122
+name: ala-vc148
 
 on:
   push:
@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   run:
-    if: ${{ !contains(github.event.head_commit.message, 'results ') }}
+    if: ${{ contains(github.event.head_commit.message, 'RUN') }}
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
@@ -34,7 +34,6 @@ jobs:
           openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -in ala.enc -out /tmp/apk/ala.apk -pass env:APK_PASS
           echo decrypt_rc=$?
           md5sum /tmp/apk/ala.apk
-          ls -l /tmp/apk
 
       - name: redroid
         run: |
@@ -45,7 +44,7 @@ jobs:
           echo run_rc=$?
           sleep 20
           sudo docker ps -a
-          sudo docker logs redroid 2>&1 | tail -15
+          sudo docker logs redroid 2>&1 | tail -10
 
       - name: boot
         run: |
@@ -61,6 +60,7 @@ jobs:
           adb devices
           adb -s localhost:5555 shell getprop ro.build.version.release
           adb -s localhost:5555 shell getprop ro.product.cpu.abilist
+          adb -s localhost:5555 shell 'dumpsys webviewupdate | grep -E "Current WebView package" ' 
 
       - name: seed media
         run: |
@@ -68,23 +68,33 @@ jobs:
           A="adb -s localhost:5555"
           $A shell 'svc power stayon true'
           $A shell 'mkdir -p /sdcard/Pictures /sdcard/Movies /sdcard/DCIM/Camera'
-          for i in 1 2 3 4 5; do
+          for i in 1 2 3; do
             $A shell "screencap -p /sdcard/Pictures/seed$i.png"
             $A shell "am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Pictures/seed$i.png" >/dev/null 2>&1
           done
-          for i in 1 2; do
-            $A shell "dd if=/dev/urandom of=/sdcard/Movies/vid$i.mp4 bs=1024 count=200" >/dev/null 2>&1
-            $A shell "am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Movies/vid$i.mp4" >/dev/null 2>&1
-          done
-          sleep 3
-          $A shell 'content query --uri content://media/external/images/media --projection _id:_display_name' | head -20
-          $A shell 'content query --uri content://media/external/video/media --projection _id:_display_name' | head -10
-          $A shell 'ls -l /sdcard/Pictures /sdcard/Movies'
+          sleep 2
+          $A shell 'content query --uri content://media/external/images/media --projection _id:_display_name' | head -10
+
+      - name: media server
+        run: |
+          set +e
+          which ffmpeg || sudo apt-get install -y ffmpeg 2>&1 | tail -2
+          ffmpeg -v error -f lavfi -i testsrc=size=640x480:rate=1 -frames:v 1 -y pic.png
+          ffmpeg -v error -f lavfi -i testsrc=size=640x480:rate=10 -t 5 -pix_fmt yuv420p -y vid.mp4
+          ls -l pic.png vid.mp4
+          nohup python3 server.py > media-server.log 2>&1 &
+          sleep 2
+          curl -s -o /dev/null -w 'img_page=%{http_code}\n' http://127.0.0.1:8080/img
+          curl -s -o /dev/null -w 'vid_page=%{http_code}\n' http://127.0.0.1:8080/vid
+          curl -s -o /dev/null -w 'pic=%{http_code}\n' http://127.0.0.1:8080/pic.png
+          curl -s -o /dev/null -w 'vid=%{http_code}\n' http://127.0.0.1:8080/vid.mp4
+          adb -s localhost:5555 reverse tcp:8080 tcp:8080
+          adb -s localhost:5555 reverse --list
 
       - name: run test
         run: |
           set +e
-          ALA_APK=/tmp/apk/ala.apk python3 ala_test.py 2>&1 | tee ala-run.log
+          ALA_APK=/tmp/apk/ala.apk python3 ala_test_v148.py 2>&1 | tee ala-run.log
 
       - name: save results
         if: always()
