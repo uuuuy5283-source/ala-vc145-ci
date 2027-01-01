@@ -94,7 +94,7 @@ jobs:
       - name: run test
         run: |
           set +e
-          ALA_APK=/tmp/apk/ala.apk python3 ala_test_v148.py 2>&1 | tee ala-run.log
+          ALA_APK=/tmp/apk/ala.apk python3 ala_test_v148b.py 2>&1 | tee ala-run.log
 
       - name: save results
         if: always()
