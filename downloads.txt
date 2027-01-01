@@ -1,3 +1,2 @@
-total 88
--rwxrwx--- 1 u0_a73 media_rw 27318 2027-01-01 10:40 test video page - 01-01.mp4
--rw-rw---- 1 u0_a73 media_rw 61440 2027-01-01 10:41 top.niunaijun.blackboxa32.v2_logcat.txt
+total 36
+-rw-rw---- 1 u0_a73 media_rw 36864 2027-01-01 13:01 top.niunaijun.blackboxa32.v2_logcat.txt
