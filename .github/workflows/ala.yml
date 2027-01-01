@@ -81,6 +81,7 @@ jobs:
           which ffmpeg || sudo apt-get install -y ffmpeg 2>&1 | tail -2
           ffmpeg -v error -f lavfi -i testsrc=size=640x480:rate=1 -frames:v 1 -y pic.png
           ffmpeg -v error -f lavfi -i testsrc=size=640x480:rate=10 -t 5 -pix_fmt yuv420p -y vid.mp4
+          ffmpeg -v error -f lavfi -i testsrc=size=640x480:rate=1 -frames:v 1 -y pic2.jpg
           ls -l pic.png vid.mp4
           nohup python3 server.py > media-server.log 2>&1 &
           sleep 2
@@ -94,7 +95,7 @@ jobs:
       - name: run test
         run: |
           set +e
-          ALA_APK=/tmp/apk/ala.apk python3 ala_test_v149.py 2>&1 | tee ala-run.log
+          ALA_APK=/tmp/apk/ala.apk python3 ala_test_v149b.py 2>&1 | tee ala-run.log
 
       - name: save results
         if: always()
