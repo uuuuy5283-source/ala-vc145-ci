@@ -1,449 +1,293 @@
 --------- beginning of main
-01-01 10:00:33.240 E/CompositionEngine(  106): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:10.562 E/CompositionEngine(  103): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:10.696 E/CompositionEngine(  103): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
 --------- beginning of system
-01-01 10:00:33.240 D/CoreBackPreview(  238): Window{444982b u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8c375e2, mPriority=0}
-01-01 10:00:33.241 D/CoreBackPreview(  238): Window{444982b u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback null
-01-01 10:00:33.242 D/TrafficStats( 2492): tagSocket(83) with statsTag=0xffffffff, statsUid=-1
-01-01 10:00:33.243 D/OpenGLRenderer( 2492): endAllActiveAnimators on 0xba157090 (RippleDrawable) with handle 0xc1fee530
-01-01 10:00:33.244 W/InputManager-JNI(  238): Input channel object '444982b top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity (client)' was disposed without first being removed with the input manager!
-01-01 10:00:33.244 D/vaultx-link( 2492): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid
-01-01 10:00:33.244 D/vaultx-link( 2492): page: http://127.0.0.1:8080/vid body=571
-01-01 10:00:33.245 D/TrafficStats( 2492): tagSocket(83) with statsTag=0xffffffff, statsUid=-1
-01-01 10:00:33.247 D/vaultx-page( 2492): page media: test video page
-01-01 10:00:33.247 D/vaultx-link( 2492): title: test video page
-01-01 10:00:33.247 D/vaultx-link( 2492): candidates: 1 (videos 1, others 1)
-01-01 10:00:33.247 D/TrafficStats( 2492): tagSocket(83) with statsTag=0xffffffff, statsUid=-1
-01-01 10:00:33.249 D/TrafficStats( 2492): tagSocket(83) with statsTag=0xffffffff, statsUid=-1
-01-01 10:00:33.259 W/Parcel  (  567): Expecting binder but got null!
-01-01 10:00:33.259 D/CompatibilityChangeReporter(  238): Compat change id reported: 149924527; UID 10077; state: ENABLED
-01-01 10:00:33.259 D/CompatibilityChangeReporter(  238): Compat change id reported: 132649864; UID 10077; state: DISABLED
-01-01 10:00:33.259 D/CoreBackPreview(  238): Window{9758948 u0 Toast}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@936b506, mPriority=0}
-01-01 10:00:33.260 D/CompatibilityChangeReporter(  238): Compat change id reported: 182734110; UID 10077; state: DISABLED
-01-01 10:00:33.261 D/TrafficStats( 2492): tagSocket(83) with statsTag=0xffffffff, statsUid=-1
-01-01 10:00:33.264 D/vaultx-save( 2492): downloaded 27318 bytes to /storage/emulated/0/Android/data/top.niunaijun.blackboxa32.v2/files/vaultx-1798797633263.part
-01-01 10:00:33.265 W/MediaProvider( 1250): isAppCloneUserPair for user 0: false
-01-01 10:00:33.266 V/MediaProvider( 1250): Inserted id:1000000029 less than next row id backup:1000001000.
-01-01 10:00:33.268 I/MediaProvider( 1250): Open with lower FS for /storage/emulated/0/Download/test video page - 01-01.mp4. Uid: 10077
-01-01 10:00:33.270 I/MediaProvider( 1250): Open with lower FS for /storage/emulated/0/Download/test video page - 01-01.mp4. Uid: 10077
-01-01 10:00:33.270 D/vaultx-save( 2492): saved via MediaStore: test video page - 01-01.mp4 (27318)
-01-01 10:00:33.270 D/vaultx-save( 2492): saved: اتحفظ في Download/test video page - 01-01.mp4 (27 كيلو)
-01-01 10:00:33.273 I/SampleTable(  160): There are reordered frames present.
-01-01 10:00:33.277 I/SampleTable(  160): There are reordered frames present.
-01-01 10:00:33.280 V/MediaProvider( 1250): Inserted id:1000000029 less than next row id backup:1000001000.
-01-01 10:00:33.281 E/StorageManager( 1250): Failed to set extended attributes for /storage/emulated/0/Download/test video page - 01-01.mp4 to set project id.: Operation not supported on transport endpoint
-01-01 10:00:33.281 W/MediaProvider( 1250): Failed to update quota type for /storage/emulated/0/Download/test video page - 01-01.mp4
-01-01 10:00:33.281 W/MediaProvider( 1250): java.io.IOException: Failed to update quota type for /storage/emulated/0/Download/test video page - 01-01.mp4
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:708)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at android.os.Handler.handleCallback(Handler.java:942)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at android.os.Handler.dispatchMessage(Handler.java:99)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at android.os.Looper.loopOnce(Looper.java:201)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at android.os.Looper.loop(Looper.java:288)
-01-01 10:00:33.281 W/MediaProvider( 1250): 	at android.os.HandlerThread.run(HandlerThread.java:67)
-01-01 10:00:33.307 E/CompositionEngine(  106): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
-01-01 10:00:33.307 V/WindowManager(  238): Unknown focus tokens, dropping reportFocusChanged
-01-01 10:00:33.309 E/GraphicBufferAllocator(  567): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:00:33.309 E/AHardwareBuffer(  567): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:00:33.309 E/GraphicBufferAllocator(  567): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:00:33.309 E/AHardwareBuffer(  567): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:00:33.309 E/GraphicBufferAllocator(  567): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:00:33.309 E/AHardwareBuffer(  567): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:00:33.309 E/GraphicBufferAllocator(  567): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:00:33.309 E/AHardwareBuffer(  567): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:00:33.310 E/OpenGLRenderer(  567): Unable to match the desired swap behavior.
-01-01 10:00:33.311 D/OomAdjuster(  238): Not killing cached processes
-01-01 10:00:33.373 W/TransactionTracing(  106): Could not find layer handle 0x7057c8422950
-01-01 10:00:33.374 E/CompositionEngine(  106): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
-01-01 10:00:33.374 E/ImeBackDispatcher( 2492): Ime callback not found. Ignoring unregisterReceivedCallback. callbackId: 266388447
-01-01 10:00:33.440 E/CompositionEngine(  106): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
-01-01 10:00:33.506 E/CompositionEngine(  106): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
-01-01 10:00:33.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c841fa10
-01-01 10:00:33.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c842db70
-01-01 10:00:33.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c8437470
-01-01 10:00:33.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c84279f0
-01-01 10:00:33.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c84309f0
-01-01 10:00:33.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c842fa30
-01-01 10:00:33.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c842fa30
-01-01 10:00:33.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c84279f0
-01-01 10:00:33.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c842db70
-01-01 10:00:33.973 W/TransactionTracing(  106): Could not find layer handle 0x7057c842e050
-01-01 10:00:34.263 W/adbd    (  138): timeout expired while flushing socket, closing
-01-01 10:00:37.095 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:37.373 D/CoreBackPreview(  238): Window{9758948 u0 Toast}: Setting back callback null
-01-01 10:00:37.374 W/InputManager-JNI(  238): Input channel object '9758948 Toast (client)' was disposed without first being removed with the input manager!
-01-01 10:00:37.375 W/NotificationService(  238): Toast already killed. pkg=top.niunaijun.blackboxa32.v2 token=android.os.BinderProxy@946ba90
-01-01 10:00:37.376 W/Parcel  (  567): Expecting binder but got null!
-01-01 10:00:37.376 D/CoreBackPreview(  238): Window{d393b8e u0 Toast}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a04efbc, mPriority=0}
-01-01 10:00:37.379 E/GraphicBufferAllocator(  567): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:00:37.379 E/AHardwareBuffer(  567): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:00:37.379 E/GraphicBufferAllocator(  567): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:00:37.379 E/AHardwareBuffer(  567): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:00:37.379 E/GraphicBufferAllocator(  567): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:00:37.379 E/AHardwareBuffer(  567): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:00:37.379 E/GraphicBufferAllocator(  567): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:00:37.379 E/AHardwareBuffer(  567): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:00:37.380 E/OpenGLRenderer(  567): Unable to match the desired swap behavior.
-01-01 10:00:37.438 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:38.269 D/PickerSyncController( 1250): Fetching SyncRequestParams. Authority: com.android.providers.media.photopicker. LatestMediaCollectionInfo: Bundle[{last_media_sync_generation=39, media_collection_id=1307:0b416b86-cbaa-47d8-a455-195bb3c4445c:external_primary}]. CachedMediaCollectionInfo: Bundle[{last_media_sync_generation=15, media_collection_id=1307:0b416b86-cbaa-47d8-a455-195bb3c4445c:external_primary}]
-01-01 10:00:38.269 D/PickerSyncController( 1250): SyncRequestParams. Authority: com.android.providers.media.photopicker. Result: SYNC_TYPE_INCREMENTAL
-01-01 10:00:38.269 I/PickerSyncController( 1250): Executing SyncAdd. authority: com.android.providers.media.photopicker
-01-01 10:00:38.270 I/PickerSyncController( 1250): Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=15}]. Result count: 1. Cursor count: 1
-01-01 10:00:38.271 I/PickerSyncController( 1250): Executing SyncRemove. authority: com.android.providers.media.photopicker
-01-01 10:00:38.271 I/PickerSyncController( 1250): Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=15}]. Result count: 0. Cursor count: 0
-01-01 10:00:38.271 D/PickerSyncController( 1250): Fetching SyncRequestParams. Null cloud authority. Result: SYNC_TYPE_RESET
-01-01 10:00:38.271 I/PickerSyncController( 1250): Executing SyncReset. authority: null
-01-01 10:00:38.271 I/PickerSyncController( 1250): SyncReset. Authority: null. Result count: 0
-01-01 10:00:38.271 D/PickerSyncController( 1250): Ignoring cache media info for null authority with bundle: null
-01-01 10:00:38.271 I/PickerSyncController( 1250): Executing SyncAlbumReset. authority: com.android.providers.media.photopicker. albumId: null
-01-01 10:00:38.271 I/PickerSyncController( 1250): Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
-01-01 10:00:38.271 I/PickerSyncController( 1250): Executing SyncAlbumReset. authority: null. albumId: null
-01-01 10:00:38.271 I/PickerSyncController( 1250): Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
-01-01 10:00:38.742 D/AndroidRuntime( 4272): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-01-01 10:00:38.746 I/AndroidRuntime( 4272): Using default boot image
-01-01 10:00:38.746 I/AndroidRuntime( 4272): Leaving lock profiling enabled
-01-01 10:00:38.748 W/app_process( 4272): ART APEX data files are untrusted.
-01-01 10:00:38.748 I/app_process( 4272): Core platform API reporting enabled, enforcing=false
-01-01 10:00:38.826 D/app_process( 4272): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-01-01 10:00:38.826 D/app_process( 4272): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
-01-01 10:00:38.829 W/app_process( 4272): Unexpected CPU variant for x86: x86_64.
-01-01 10:00:38.829 W/app_process( 4272): Known variants: atom, sandybridge, silvermont, kabylake, default
-01-01 10:00:38.831 W/app_process( 4272): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
-01-01 10:00:38.843 D/AndroidRuntime( 4272): Calling main entry com.android.commands.uiautomator.Launcher
-01-01 10:00:38.849 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:38.849 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:38.850 V/UiAutomation( 4272): Init UiAutomation@9125acd[id=46, flags=0]
-01-01 10:00:38.850 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:38.852 D/BatterySaverPolicy(  238): accessibility changed to true, updating policy.
-01-01 10:00:39.238 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:39.856 W/AccessibilityNodeInfoDumper( 4272): Fetch time: 2ms
-01-01 10:00:39.856 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:39.857 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:39.857 D/AndroidRuntime( 4272): Shutting down VM
-01-01 10:00:39.858 D/BatterySaverPolicy(  238): accessibility changed to false, updating policy.
-01-01 10:00:39.929 E/TcpSocketTracker(  777): Expect to get family 10 SOCK_DIAG_BY_FAMILY message but get 2
-01-01 10:00:39.929 E/TcpSocketTracker(  777): Expect to get family 2 SOCK_DIAG_BY_FAMILY message but get 2
-01-01 10:00:39.973 W/TransactionTracing(  106): Could not find layer handle 0x7057c8429130
-01-01 10:00:40.238 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:41.180 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:41.506 D/CoreBackPreview(  238): Window{d393b8e u0 Toast}: Setting back callback null
-01-01 10:00:41.507 W/InputManager-JNI(  238): Input channel object 'd393b8e Toast (client)' was disposed without first being removed with the input manager!
-01-01 10:00:41.508 W/NotificationService(  238): Toast already killed. pkg=top.niunaijun.blackboxa32.v2 token=android.os.BinderProxy@405e7c0
-01-01 10:00:41.572 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:41.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c842e050
-01-01 10:00:41.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c8433750
-01-01 10:00:41.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c8433090
-01-01 10:00:41.573 W/TransactionTracing(  106): Could not find layer handle 0x7057c842e050
-01-01 10:00:43.274 I/ProvidersCache( 1253): Updating roots due to change on user 0at content://com.android.providers.media.documents/root
-01-01 10:00:43.315 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:43.705 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:44.768 D/AndroidRuntime( 4296): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-01-01 10:00:44.771 I/AndroidRuntime( 4296): Using default boot image
-01-01 10:00:44.771 I/AndroidRuntime( 4296): Leaving lock profiling enabled
-01-01 10:00:44.773 W/app_process( 4296): ART APEX data files are untrusted.
-01-01 10:00:44.773 I/app_process( 4296): Core platform API reporting enabled, enforcing=false
-01-01 10:00:44.849 D/app_process( 4296): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-01-01 10:00:44.849 D/app_process( 4296): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
-01-01 10:00:44.853 W/app_process( 4296): Unexpected CPU variant for x86: x86_64.
-01-01 10:00:44.853 W/app_process( 4296): Known variants: atom, sandybridge, silvermont, kabylake, default
-01-01 10:00:44.855 W/app_process( 4296): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
-01-01 10:00:44.867 D/AndroidRuntime( 4296): Calling main entry com.android.commands.uiautomator.Launcher
-01-01 10:00:44.873 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:44.873 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:44.873 V/UiAutomation( 4296): Init UiAutomation@8e1f943[id=47, flags=0]
-01-01 10:00:44.874 D/BatterySaverPolicy(  238): accessibility changed to true, updating policy.
-01-01 10:00:44.875 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:45.238 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:45.879 W/AccessibilityNodeInfoDumper( 4296): Fetch time: 2ms
-01-01 10:00:45.879 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:45.880 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:45.880 D/AndroidRuntime( 4296): Shutting down VM
-01-01 10:00:45.881 D/BatterySaverPolicy(  238): accessibility changed to false, updating policy.
-01-01 10:00:45.973 W/TransactionTracing(  106): Could not find layer handle 0x7057c8429010
-01-01 10:00:46.238 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:48.097 W/WindowManager(  238): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@780f665
-01-01 10:00:50.791 D/AndroidRuntime( 4315): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-01-01 10:00:50.794 I/AndroidRuntime( 4315): Using default boot image
-01-01 10:00:50.795 I/AndroidRuntime( 4315): Leaving lock profiling enabled
-01-01 10:00:50.796 W/app_process( 4315): ART APEX data files are untrusted.
-01-01 10:00:50.796 I/app_process( 4315): Core platform API reporting enabled, enforcing=false
-01-01 10:00:50.872 D/app_process( 4315): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-01-01 10:00:50.872 D/app_process( 4315): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
-01-01 10:00:50.876 W/app_process( 4315): Unexpected CPU variant for x86: x86_64.
-01-01 10:00:50.876 W/app_process( 4315): Known variants: atom, sandybridge, silvermont, kabylake, default
-01-01 10:00:50.878 W/app_process( 4315): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
-01-01 10:00:50.890 D/AndroidRuntime( 4315): Calling main entry com.android.commands.uiautomator.Launcher
-01-01 10:00:50.896 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:50.896 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:50.896 V/UiAutomation( 4315): Init UiAutomation@8b197b9[id=48, flags=0]
-01-01 10:00:50.897 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:50.898 D/BatterySaverPolicy(  238): accessibility changed to true, updating policy.
-01-01 10:00:51.238 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:51.901 W/AccessibilityNodeInfoDumper( 4315): Fetch time: 1ms
-01-01 10:00:51.902 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:51.903 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:51.903 D/BatterySaverPolicy(  238): accessibility changed to false, updating policy.
-01-01 10:00:51.903 D/AndroidRuntime( 4315): Shutting down VM
-01-01 10:00:51.973 W/TransactionTracing(  106): Could not find layer handle 0x7057c8433090
-01-01 10:00:52.181 W/WindowManager(  238): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@d636963
-01-01 10:00:52.238 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:56.811 D/AndroidRuntime( 4334): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-01-01 10:00:56.815 I/AndroidRuntime( 4334): Using default boot image
-01-01 10:00:56.815 I/AndroidRuntime( 4334): Leaving lock profiling enabled
-01-01 10:00:56.816 W/app_process( 4334): ART APEX data files are untrusted.
-01-01 10:00:56.816 I/app_process( 4334): Core platform API reporting enabled, enforcing=false
-01-01 10:00:56.893 D/app_process( 4334): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-01-01 10:00:56.893 D/app_process( 4334): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
-01-01 10:00:56.896 W/app_process( 4334): Unexpected CPU variant for x86: x86_64.
-01-01 10:00:56.896 W/app_process( 4334): Known variants: atom, sandybridge, silvermont, kabylake, default
-01-01 10:00:56.898 W/app_process( 4334): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
-01-01 10:00:56.910 D/AndroidRuntime( 4334): Calling main entry com.android.commands.uiautomator.Launcher
-01-01 10:00:56.916 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:56.916 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:56.917 V/UiAutomation( 4334): Init UiAutomation@881362f[id=49, flags=0]
-01-01 10:00:56.917 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:56.918 D/BatterySaverPolicy(  238): accessibility changed to true, updating policy.
-01-01 10:00:57.305 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:57.923 W/AccessibilityNodeInfoDumper( 4334): Fetch time: 2ms
-01-01 10:00:57.924 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:00:57.924 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:00:57.925 D/AndroidRuntime( 4334): Shutting down VM
-01-01 10:00:57.925 D/BatterySaverPolicy(  238): accessibility changed to false, updating policy.
-01-01 10:00:58.039 W/TransactionTracing(  106): Could not find layer handle 0x7057c8433ed0
-01-01 10:00:58.305 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:00:59.292 E/Netd    (  166): Failed to dump IPv4 sockets struct tcp_info: No such file or directory
-01-01 10:00:59.292 E/TcpSocketMonitor(  166): Failed to poll TCP socket info: No such file or directory
-01-01 10:00:59.936 E/TcpSocketTracker(  777): Expect to get family 10 SOCK_DIAG_BY_FAMILY message but get 2
-01-01 10:00:59.936 E/TcpSocketTracker(  777): Expect to get family 2 SOCK_DIAG_BY_FAMILY message but get 2
-01-01 10:01:00.002 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:01:00.372 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:01:02.835 D/AndroidRuntime( 4354): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-01-01 10:01:02.839 I/AndroidRuntime( 4354): Using default boot image
-01-01 10:01:02.839 I/AndroidRuntime( 4354): Leaving lock profiling enabled
-01-01 10:01:02.841 W/app_process( 4354): ART APEX data files are untrusted.
-01-01 10:01:02.841 I/app_process( 4354): Core platform API reporting enabled, enforcing=false
-01-01 10:01:02.916 D/app_process( 4354): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-01-01 10:01:02.916 D/app_process( 4354): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
-01-01 10:01:02.920 W/app_process( 4354): Unexpected CPU variant for x86: x86_64.
-01-01 10:01:02.920 W/app_process( 4354): Known variants: atom, sandybridge, silvermont, kabylake, default
-01-01 10:01:02.922 W/app_process( 4354): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
-01-01 10:01:02.934 D/AndroidRuntime( 4354): Calling main entry com.android.commands.uiautomator.Launcher
-01-01 10:01:02.939 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:01:02.940 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:01:02.940 V/UiAutomation( 4354): Init UiAutomation@850d4a5[id=50, flags=0]
-01-01 10:01:02.941 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:01:02.941 D/BatterySaverPolicy(  238): accessibility changed to true, updating policy.
-01-01 10:01:03.305 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:01:03.947 W/AccessibilityNodeInfoDumper( 4354): Fetch time: 2ms
-01-01 10:01:03.948 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:01:03.948 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:01:03.948 D/BatterySaverPolicy(  238): accessibility changed to false, updating policy.
-01-01 10:01:03.948 D/AndroidRuntime( 4354): Shutting down VM
-01-01 10:01:04.039 W/TransactionTracing(  106): Could not find layer handle 0x7057c841f710
-01-01 10:01:04.305 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:01:08.858 D/AndroidRuntime( 4373): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-01-01 10:01:08.861 I/AndroidRuntime( 4373): Using default boot image
-01-01 10:01:08.861 I/AndroidRuntime( 4373): Leaving lock profiling enabled
-01-01 10:01:08.863 W/app_process( 4373): ART APEX data files are untrusted.
-01-01 10:01:08.863 I/app_process( 4373): Core platform API reporting enabled, enforcing=false
-01-01 10:01:08.939 D/app_process( 4373): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-01-01 10:01:08.939 D/app_process( 4373): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
-01-01 10:01:08.943 W/app_process( 4373): Unexpected CPU variant for x86: x86_64.
-01-01 10:01:08.943 W/app_process( 4373): Known variants: atom, sandybridge, silvermont, kabylake, default
-01-01 10:01:08.945 W/app_process( 4373): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
-01-01 10:01:08.956 D/AndroidRuntime( 4373): Calling main entry com.android.commands.uiautomator.Launcher
-01-01 10:01:08.962 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:01:08.962 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:01:08.963 V/UiAutomation( 4373): Init UiAutomation@820731b[id=51, flags=0]
-01-01 10:01:08.963 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:01:08.963 D/BatterySaverPolicy(  238): accessibility changed to true, updating policy.
-01-01 10:01:08.972 D/hwcomposer(   92): hw_composer sent 162 syncs in 61s
-01-01 10:01:09.305 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:01:09.969 W/AccessibilityNodeInfoDumper( 4373): Fetch time: 2ms
-01-01 10:01:09.970 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:01:09.970 W/WindowMagnificationMgr(  238): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-01-01 10:01:09.970 D/AndroidRuntime( 4373): Shutting down VM
-01-01 10:01:09.971 D/BatterySaverPolicy(  238): accessibility changed to false, updating policy.
-01-01 10:01:10.039 W/TransactionTracing(  106): Could not find layer handle 0x7057c84239d0
-01-01 10:01:10.305 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:01:10.893 W/MediaProvider( 1250): isAppCloneUserPair for user 0: false
-01-01 10:01:10.893 V/MediaProvider( 1250): Inserted id:1000000030 less than next row id backup:1000001000.
-01-01 10:01:10.894 W/ProcessState( 4392): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
-01-01 10:01:10.894 E/StorageManager( 1250): Failed to set extended attributes for /storage/emulated/0/.ci/D4-after.png to set project id.: Operation not supported on transport endpoint
-01-01 10:01:10.894 W/MediaProvider( 1250): Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
-01-01 10:01:10.894 W/MediaProvider( 1250): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.lambda$onFileCreatedForFuse$17(MediaProvider.java:1723)
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.$r8$lambda$RwX1jyw0H1CYPm6NAX9_DxGu3Co(Unknown Source:0)
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda7.run(Unknown Source:4)
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at android.os.Handler.handleCallback(Handler.java:942)
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at android.os.Handler.dispatchMessage(Handler.java:99)
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at android.os.Looper.loopOnce(Looper.java:201)
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at android.os.Looper.loop(Looper.java:288)
-01-01 10:01:10.894 W/MediaProvider( 1250): 	at android.os.HandlerThread.run(HandlerThread.java:67)
-01-01 10:01:10.895 E/StorageManager( 1250): Failed to set extended attributes for /storage/emulated/0/.ci/D4-after.png to set project id.: Operation not supported on transport endpoint
-01-01 10:01:10.895 W/MediaProvider( 1250): Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
-01-01 10:01:10.895 W/MediaProvider( 1250): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.lambda$onInsert$0(MediaProvider.java:743)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$DnIEye5Sx8fODP4Bt_qvKpm3U-Q(Unknown Source:0)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda0.run(Unknown Source:6)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at android.os.Handler.handleCallback(Handler.java:942)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at android.os.Handler.dispatchMessage(Handler.java:99)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at android.os.Looper.loopOnce(Looper.java:201)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at android.os.Looper.loop(Looper.java:288)
-01-01 10:01:10.895 W/MediaProvider( 1250): 	at android.os.HandlerThread.run(HandlerThread.java:67)
-01-01 10:01:10.903 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
-01-01 10:01:10.903 I/Gralloc4( 4392): mapper 4.x is not supported
-01-01 10:01:10.903 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device VINTF manifest.
-01-01 10:01:10.903 W/Gralloc3( 4392): mapper 3.x is not supported
-01-01 10:01:10.967 D/OomAdjuster(  238): Not killing cached processes
-01-01 10:01:10.969 I/MediaProvider( 1250): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
-01-01 10:01:10.971 V/MediaProvider( 1250): Inserted id:1000000030 less than next row id backup:1000001000.
-01-01 10:01:10.974 I/MediaProvider( 1250): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
-01-01 10:01:10.974 E/StorageManager( 1250): Failed to set extended attributes for /storage/emulated/0/.ci/D4-after.png to set project id.: Operation not supported on transport endpoint
-01-01 10:01:10.974 W/MediaProvider( 1250): Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
-01-01 10:01:10.974 W/MediaProvider( 1250): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at android.os.Handler.handleCallback(Handler.java:942)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at android.os.Handler.dispatchMessage(Handler.java:99)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at android.os.Looper.loopOnce(Looper.java:201)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at android.os.Looper.loop(Looper.java:288)
-01-01 10:01:10.974 W/MediaProvider( 1250): 	at android.os.HandlerThread.run(HandlerThread.java:67)
-01-01 10:01:11.148 D/AndroidRuntime( 4417): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-01-01 10:01:11.152 I/AndroidRuntime( 4417): Using default boot image
-01-01 10:01:11.152 I/AndroidRuntime( 4417): Leaving lock profiling enabled
-01-01 10:01:11.154 W/app_process( 4417): ART APEX data files are untrusted.
-01-01 10:01:11.154 I/app_process( 4417): Core platform API reporting enabled, enforcing=false
-01-01 10:01:11.229 D/app_process( 4417): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-01-01 10:01:11.229 D/app_process( 4417): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
-01-01 10:01:11.233 W/app_process( 4417): Unexpected CPU variant for x86: x86_64.
-01-01 10:01:11.233 W/app_process( 4417): Known variants: atom, sandybridge, silvermont, kabylake, default
-01-01 10:01:11.246 D/AndroidRuntime( 4417): Calling main entry com.android.commands.content.Content
-01-01 10:01:11.250 D/AndroidRuntime( 4417): Shutting down VM
-01-01 10:01:12.146 D/AutofillManagerService(  238): onBackKeyPressed()
-01-01 10:01:12.159 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:01:12.176 E/GraphicBufferAllocator( 2492): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:01:12.176 E/AHardwareBuffer( 2492): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.176 E/GraphicBufferAllocator( 2492): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:01:12.176 E/AHardwareBuffer( 2492): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.176 E/GraphicBufferAllocator( 2492): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:01:12.176 E/AHardwareBuffer( 2492): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.176 E/GraphicBufferAllocator( 2492): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:01:12.176 E/AHardwareBuffer( 2492): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.183 E/OpenGLRenderer( 2492): Unable to match the desired swap behavior.
-01-01 10:01:12.244 W/Parcel  (  238): Expecting binder but got null!
-01-01 10:01:12.245 E/GraphicBufferAllocator(  238): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:01:12.245 E/AHardwareBuffer(  238): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.245 E/GraphicBufferAllocator(  238): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:01:12.245 E/AHardwareBuffer(  238): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.245 E/GraphicBufferAllocator(  238): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:01:12.245 E/AHardwareBuffer(  238): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.245 E/GraphicBufferAllocator(  238): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:01:12.245 E/AHardwareBuffer(  238): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.247 W/Parcel  (  238): Expecting binder but got null!
-01-01 10:01:12.248 E/GraphicBufferAllocator(  238): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:01:12.248 E/AHardwareBuffer(  238): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.248 E/GraphicBufferAllocator(  238): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:01:12.248 E/AHardwareBuffer(  238): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.248 E/GraphicBufferAllocator(  238): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:01:12.248 E/AHardwareBuffer(  238): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.248 E/GraphicBufferAllocator(  238): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:01:12.248 E/AHardwareBuffer(  238): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:12.440 W/TransactionTracing(  106): Could not find layer handle 0x7057c842ebf0
-01-01 10:01:12.505 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:01:12.773 W/TransactionTracing(  106): Could not find layer handle 0x7057c842a270
-01-01 10:01:12.773 W/TransactionTracing(  106): Could not find layer handle 0x7057c84205b0
-01-01 10:01:12.773 W/TransactionTracing(  106): Could not find layer handle 0x7057c8424b70
-01-01 10:01:12.773 W/TransactionTracing(  106): Could not find layer handle 0x7057c8426a90
-01-01 10:01:12.773 W/TransactionTracing(  106): Could not find layer handle 0x7057c8433090
-01-01 10:01:12.773 W/TransactionTracing(  106): Could not find layer handle 0x7057c841e2d0
-01-01 10:01:12.773 W/TransactionTracing(  106): Could not find layer handle 0x7057c84205b0
-01-01 10:01:12.773 W/TransactionTracing(  106): Could not find layer handle 0x7057c842a270
-01-01 10:01:12.778 D/CoreBackPreview(  238): Window{b35564f u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback null
-01-01 10:01:12.778 W/InputManager-JNI(  238): Input channel object 'b35564f top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity (client)' was disposed without first being removed with the input manager!
-01-01 10:01:12.840 W/TransactionTracing(  106): Could not find layer handle 0x7057c8434bf0
-01-01 10:01:12.840 W/TransactionTracing(  106): Could not find layer handle 0x7057c84340b0
-01-01 10:01:14.178 D/AutofillManagerService(  238): onBackKeyPressed()
-01-01 10:01:14.179 I/ActivityTaskManager(  238): moveTaskToBack: Task{e35e940 #8 type=standard A=10077:top.niunaijun.blackboxa32.v2}
-01-01 10:01:14.179 D/hwcomposer(   92): VSYNC event status:1
-01-01 10:01:14.308 E/GraphicBufferAllocator(  858): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:01:14.308 E/AHardwareBuffer(  858): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:14.308 E/GraphicBufferAllocator(  858): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:01:14.308 E/AHardwareBuffer(  858): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:14.308 E/GraphicBufferAllocator(  858): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
-01-01 10:01:14.308 E/AHardwareBuffer(  858): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:14.308 E/GraphicBufferAllocator(  858): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
-01-01 10:01:14.308 E/AHardwareBuffer(  858): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
-01-01 10:01:14.314 E/OpenGLRenderer(  858): Unable to match the desired swap behavior.
-01-01 10:01:14.572 D/hwcomposer(   92): VSYNC event status:0
-01-01 10:01:14.906 W/TransactionTracing(  106): Could not find layer handle 0x7057c8421870
-01-01 10:01:14.906 W/SurfaceFlinger(  106): couldn't log to binary event log: overflow.
-01-01 10:01:16.360 W/MediaProvider( 1250): isAppCloneUserPair for user 0: false
-01-01 10:01:16.361 V/MediaProvider( 1250): Inserted id:1000000031 less than next row id backup:1000001000.
-01-01 10:01:16.362 W/ProcessState( 4475): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
-01-01 10:01:16.363 E/StorageManager( 1250): Failed to set extended attributes for /storage/emulated/0/.ci/99-final.png to set project id.: Operation not supported on transport endpoint
-01-01 10:01:16.363 W/MediaProvider( 1250): Failed to update quota type for /storage/emulated/0/.ci/99-final.png
-01-01 10:01:16.363 W/MediaProvider( 1250): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/99-final.png
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.lambda$onFileCreatedForFuse$17(MediaProvider.java:1723)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.$r8$lambda$RwX1jyw0H1CYPm6NAX9_DxGu3Co(Unknown Source:0)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda7.run(Unknown Source:4)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.Handler.handleCallback(Handler.java:942)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.Handler.dispatchMessage(Handler.java:99)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.Looper.loopOnce(Looper.java:201)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.Looper.loop(Looper.java:288)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.HandlerThread.run(HandlerThread.java:67)
-01-01 10:01:16.363 E/StorageManager( 1250): Failed to set extended attributes for /storage/emulated/0/.ci/99-final.png to set project id.: Operation not supported on transport endpoint
-01-01 10:01:16.363 W/MediaProvider( 1250): Failed to update quota type for /storage/emulated/0/.ci/99-final.png
-01-01 10:01:16.363 W/MediaProvider( 1250): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/99-final.png
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.lambda$onInsert$0(MediaProvider.java:743)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$DnIEye5Sx8fODP4Bt_qvKpm3U-Q(Unknown Source:0)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda0.run(Unknown Source:6)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.Handler.handleCallback(Handler.java:942)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.Handler.dispatchMessage(Handler.java:99)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.Looper.loopOnce(Looper.java:201)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.Looper.loop(Looper.java:288)
-01-01 10:01:16.363 W/MediaProvider( 1250): 	at android.os.HandlerThread.run(HandlerThread.java:67)
-01-01 10:01:16.376 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
-01-01 10:01:16.376 I/Gralloc4( 4475): mapper 4.x is not supported
-01-01 10:01:16.376 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device VINTF manifest.
-01-01 10:01:16.376 W/Gralloc3( 4475): mapper 3.x is not supported
-01-01 10:01:16.738 D/OomAdjuster(  238): Not killing cached processes
-01-01 10:01:16.741 I/MediaProvider( 1250): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
-01-01 10:01:16.743 V/MediaProvider( 1250): Inserted id:1000000031 less than next row id backup:1000001000.
-01-01 10:01:16.744 I/MediaProvider( 1250): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
-01-01 10:01:16.744 E/StorageManager( 1250): Failed to set extended attributes for /storage/emulated/0/.ci/99-final.png to set project id.: Operation not supported on transport endpoint
-01-01 10:01:16.744 W/MediaProvider( 1250): Failed to update quota type for /storage/emulated/0/.ci/99-final.png
-01-01 10:01:16.744 W/MediaProvider( 1250): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/99-final.png
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at android.os.Handler.handleCallback(Handler.java:942)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at android.os.Handler.dispatchMessage(Handler.java:99)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at android.os.Looper.loopOnce(Looper.java:201)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at android.os.Looper.loop(Looper.java:288)
-01-01 10:01:16.744 W/MediaProvider( 1250): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 10:21:10.696 D/CoreBackPreview(  237): Window{c8234cd u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5e5c68c, mPriority=0}
+01-01 10:21:10.697 D/CoreBackPreview(  237): Window{c8234cd u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback null
+01-01 10:21:10.699 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1
+01-01 10:21:10.699 D/OpenGLRenderer( 2495): endAllActiveAnimators on 0xb375b7c0 (RippleDrawable) with handle 0xbb3ee0d0
+01-01 10:21:10.700 W/InputManager-JNI(  237): Input channel object 'c8234cd top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 10:21:10.701 D/vaultx-link( 2495): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid
+01-01 10:21:10.701 D/vaultx-link( 2495): page: http://127.0.0.1:8080/vid body=571
+01-01 10:21:10.701 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1
+01-01 10:21:10.703 D/vaultx-page( 2495): page media: test video page
+01-01 10:21:10.703 D/vaultx-link( 2495): title: test video page
+01-01 10:21:10.703 D/vaultx-link( 2495): candidates: 2 (videos 2, others 2)
+01-01 10:21:10.703 D/TrafficStats( 2495): tagSocket(83) with statsTag=0xffffffff, statsUid=-1
+01-01 10:21:10.704 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1
+01-01 10:21:10.710 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1
+01-01 10:21:10.714 W/Parcel  (  571): Expecting binder but got null!
+01-01 10:21:10.715 D/CoreBackPreview(  237): Window{3092042 u0 Toast}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dc60590, mPriority=0}
+01-01 10:21:10.717 W/Parcel  ( 2495): Expecting binder but got null!
+01-01 10:21:10.718 D/CoreBackPreview(  237): Window{76bd6af u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b5c65c1, mPriority=0}
+01-01 10:21:10.763 E/CompositionEngine(  103): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:10.765 E/GraphicBufferAllocator(  571): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:10.765 E/AHardwareBuffer(  571): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:10.765 E/GraphicBufferAllocator(  571): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:10.765 E/AHardwareBuffer(  571): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:10.766 E/GraphicBufferAllocator(  571): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:10.766 E/AHardwareBuffer(  571): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:10.766 E/GraphicBufferAllocator(  571): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:10.766 E/AHardwareBuffer(  571): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:10.766 E/OpenGLRenderer(  571): Unable to match the desired swap behavior.
+01-01 10:21:10.767 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:10.767 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:10.767 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:10.767 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:10.768 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:10.768 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:10.768 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:10.768 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:10.771 E/OpenGLRenderer( 2495): Unable to match the desired swap behavior.
+01-01 10:21:10.829 W/TransactionTracing(  103): Could not find layer handle 0x79473463eb10
+01-01 10:21:10.830 E/CompositionEngine(  103): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:10.830 W/TransactionTracing(  103): Could not find layer handle 0x79473463b630
+01-01 10:21:10.830 W/TransactionTracing(  103): Could not find layer handle 0x79473463eb10
+01-01 10:21:10.896 E/CompositionEngine(  103): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:10.963 E/CompositionEngine(  103): [Dim Layer for - Task=8#454] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:10.963 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:11.030 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:11.096 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:11.163 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:11.229 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:11.296 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:12.364 D/hwcomposer(   86): VSYNC event status:1
+01-01 10:21:12.496 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:12.562 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:12.629 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:12.696 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:12.761 D/hwcomposer(   86): VSYNC event status:0
+01-01 10:21:12.762 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:12.829 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:12.896 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:14.550 D/hwcomposer(   86): VSYNC event status:1
+01-01 10:21:14.562 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:14.629 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:14.696 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:14.762 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:14.829 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:14.829 D/CoreBackPreview(  237): Window{3092042 u0 Toast}: Setting back callback null
+01-01 10:21:14.830 W/InputManager-JNI(  237): Input channel object '3092042 Toast (client)' was disposed without first being removed with the input manager!
+01-01 10:21:14.831 W/NotificationService(  237): Toast already killed. pkg=top.niunaijun.blackboxa32.v2 token=android.os.BinderProxy@a032c33
+01-01 10:21:14.895 D/hwcomposer(   86): VSYNC event status:0
+01-01 10:21:14.896 W/TransactionTracing(  103): Could not find layer handle 0x794734626cf0
+01-01 10:21:14.896 W/TransactionTracing(  103): Could not find layer handle 0x79473463de50
+01-01 10:21:14.896 W/TransactionTracing(  103): Could not find layer handle 0x79473463e150
+01-01 10:21:14.896 W/TransactionTracing(  103): Could not find layer handle 0x794734626cf0
+01-01 10:21:14.896 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:14.963 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:16.140 D/AndroidRuntime( 4280): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 10:21:16.144 I/AndroidRuntime( 4280): Using default boot image
+01-01 10:21:16.144 I/AndroidRuntime( 4280): Leaving lock profiling enabled
+01-01 10:21:16.145 W/app_process( 4280): ART APEX data files are untrusted.
+01-01 10:21:16.145 I/app_process( 4280): Core platform API reporting enabled, enforcing=false
+01-01 10:21:16.208 D/app_process( 4280): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+01-01 10:21:16.208 D/app_process( 4280): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
+01-01 10:21:16.211 W/app_process( 4280): Unexpected CPU variant for x86: x86_64.
+01-01 10:21:16.211 W/app_process( 4280): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-01 10:21:16.213 W/app_process( 4280): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[] | PCL[/system/framework/android.test.runner.jar*2649186567])
+01-01 10:21:16.224 D/AndroidRuntime( 4280): Calling main entry com.android.commands.uiautomator.Launcher
+01-01 10:21:16.229 D/hwcomposer(   86): VSYNC event status:1
+01-01 10:21:16.229 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:16.229 W/WindowMagnificationMgr(  237): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 10:21:16.230 V/UiAutomation( 4280): Init UiAutomation@7691293[id=46, flags=0]
+01-01 10:21:16.230 D/BatterySaverPolicy(  237): accessibility changed to true, updating policy.
+01-01 10:21:16.231 W/WindowMagnificationMgr(  237): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 10:21:16.296 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:16.362 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:16.628 D/hwcomposer(   86): VSYNC event status:0
+01-01 10:21:17.236 W/AccessibilityNodeInfoDumper( 4280): Fetch time: 2ms
+01-01 10:21:17.237 D/hwcomposer(   86): VSYNC event status:1
+01-01 10:21:17.238 W/WindowMagnificationMgr(  237): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-01 10:21:17.238 D/BatterySaverPolicy(  237): accessibility changed to false, updating policy.
+01-01 10:21:17.239 D/AndroidRuntime( 4280): Shutting down VM
+01-01 10:21:17.296 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:17.362 W/TransactionTracing(  103): Could not find layer handle 0x794734626cf0
+01-01 10:21:17.362 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:17.628 D/hwcomposer(   86): VSYNC event status:0
+01-01 10:21:18.131 W/MediaProvider( 1262): isAppCloneUserPair for user 0: false
+01-01 10:21:18.132 V/MediaProvider( 1262): Inserted id:1000000033 less than next row id backup:1000001000.
+01-01 10:21:18.133 W/ProcessState( 4299): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-01 10:21:18.133 E/StorageManager( 1262): Failed to set extended attributes for /storage/emulated/0/.ci/D4-after.png to set project id.: Operation not supported on transport endpoint
+01-01 10:21:18.133 W/MediaProvider( 1262): Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
+01-01 10:21:18.133 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.lambda$onFileCreatedForFuse$17(MediaProvider.java:1723)
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.$r8$lambda$RwX1jyw0H1CYPm6NAX9_DxGu3Co(Unknown Source:0)
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda7.run(Unknown Source:4)
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at android.os.Handler.handleCallback(Handler.java:942)
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at android.os.Looper.loopOnce(Looper.java:201)
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at android.os.Looper.loop(Looper.java:288)
+01-01 10:21:18.133 W/MediaProvider( 1262): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 10:21:18.134 E/StorageManager( 1262): Failed to set extended attributes for /storage/emulated/0/.ci/D4-after.png to set project id.: Operation not supported on transport endpoint
+01-01 10:21:18.134 W/MediaProvider( 1262): Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
+01-01 10:21:18.134 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4.lambda$onInsert$0(MediaProvider.java:743)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$DnIEye5Sx8fODP4Bt_qvKpm3U-Q(Unknown Source:0)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda0.run(Unknown Source:6)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at android.os.Handler.handleCallback(Handler.java:942)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at android.os.Looper.loopOnce(Looper.java:201)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at android.os.Looper.loop(Looper.java:288)
+01-01 10:21:18.134 W/MediaProvider( 1262): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 10:21:18.144 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-01 10:21:18.144 I/Gralloc4( 4299): mapper 4.x is not supported
+01-01 10:21:18.144 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device VINTF manifest.
+01-01 10:21:18.144 W/Gralloc3( 4299): mapper 3.x is not supported
+01-01 10:21:18.192 D/OomAdjuster(  237): Not killing cached processes
+01-01 10:21:18.195 I/MediaProvider( 1262): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+01-01 10:21:18.198 V/MediaProvider( 1262): Inserted id:1000000033 less than next row id backup:1000001000.
+01-01 10:21:18.200 I/MediaProvider( 1262): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+01-01 10:21:18.201 E/StorageManager( 1262): Failed to set extended attributes for /storage/emulated/0/.ci/D4-after.png to set project id.: Operation not supported on transport endpoint
+01-01 10:21:18.201 W/MediaProvider( 1262): Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
+01-01 10:21:18.201 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at android.os.Handler.handleCallback(Handler.java:942)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at android.os.Looper.loopOnce(Looper.java:201)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at android.os.Looper.loop(Looper.java:288)
+01-01 10:21:18.201 W/MediaProvider( 1262): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 10:21:18.320 D/AndroidRuntime( 4324): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 10:21:18.322 I/AndroidRuntime( 4324): Using default boot image
+01-01 10:21:18.322 I/AndroidRuntime( 4324): Leaving lock profiling enabled
+01-01 10:21:18.324 W/app_process( 4324): ART APEX data files are untrusted.
+01-01 10:21:18.324 I/app_process( 4324): Core platform API reporting enabled, enforcing=false
+01-01 10:21:18.385 D/app_process( 4324): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+01-01 10:21:18.385 D/app_process( 4324): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
+01-01 10:21:18.389 W/app_process( 4324): Unexpected CPU variant for x86: x86_64.
+01-01 10:21:18.389 W/app_process( 4324): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-01 10:21:18.400 D/AndroidRuntime( 4324): Calling main entry com.android.commands.content.Content
+01-01 10:21:18.404 D/AndroidRuntime( 4324): Shutting down VM
+01-01 10:21:19.283 D/AutofillManagerService(  237): onBackKeyPressed()
+01-01 10:21:19.284 D/CoreBackPreview(  237): Window{76bd6af u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback null
+01-01 10:21:19.284 D/hwcomposer(   86): VSYNC event status:1
+01-01 10:21:19.287 W/InputManager-JNI(  237): Input channel object '76bd6af top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 10:21:19.289 W/InputEventReceiver( 2495): Attempted to finish an input event but the input event receiver has already been disposed.
+01-01 10:21:19.296 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:19.296 V/WindowManager(  237): Unknown focus tokens, dropping reportFocusChanged
+01-01 10:21:19.363 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:19.429 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:19.429 W/TransactionTracing(  103): Could not find layer handle 0x79473463b630
+01-01 10:21:19.430 E/ImeBackDispatcher( 2495): Ime callback not found. Ignoring unregisterReceivedCallback. callbackId: 69024478
+01-01 10:21:19.496 E/CompositionEngine(  103): [Dim Layer for - Task=8#475] Invalid device requested composition type change: SolidColor (3) --> Device (2)
+01-01 10:21:19.563 W/TransactionTracing(  103): Could not find layer handle 0x794734626b70
+01-01 10:21:19.563 W/TransactionTracing(  103): Could not find layer handle 0x794734626e70
+01-01 10:21:19.563 W/TransactionTracing(  103): Could not find layer handle 0x79473462cdb0
+01-01 10:21:19.563 W/TransactionTracing(  103): Could not find layer handle 0x794734638270
+01-01 10:21:19.563 W/TransactionTracing(  103): Could not find layer handle 0x794734637970
+01-01 10:21:19.563 W/TransactionTracing(  103): Could not find layer handle 0x794734637970
+01-01 10:21:19.628 D/hwcomposer(   86): VSYNC event status:0
+01-01 10:21:20.029 W/TransactionTracing(  103): Could not find layer handle 0x7947346386f0
+01-01 10:21:20.975 E/Netd    (  167): Failed to dump IPv4 sockets struct tcp_info: No such file or directory
+01-01 10:21:20.975 E/TcpSocketMonitor(  167): Failed to poll TCP socket info: No such file or directory
+01-01 10:21:21.312 D/AutofillManagerService(  237): onBackKeyPressed()
+01-01 10:21:21.325 D/hwcomposer(   86): VSYNC event status:1
+01-01 10:21:21.364 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:21.364 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.365 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:21.365 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.365 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:21.365 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.365 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:21.365 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.372 E/OpenGLRenderer( 2495): Unable to match the desired swap behavior.
+01-01 10:21:21.431 W/Parcel  (  237): Expecting binder but got null!
+01-01 10:21:21.432 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:21.432 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.432 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:21.432 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.432 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:21.432 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.432 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:21.432 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.436 W/Parcel  (  237): Expecting binder but got null!
+01-01 10:21:21.437 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:21.437 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.437 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:21.437 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.437 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3
+01-01 10:21:21.437 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.437 E/GraphicBufferAllocator(  237): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3
+01-01 10:21:21.437 E/AHardwareBuffer(  237): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0
+01-01 10:21:21.629 W/TransactionTracing(  103): Could not find layer handle 0x7947346134f0
+01-01 10:21:21.694 D/hwcomposer(   86): VSYNC event status:0
+01-01 10:21:21.696 E/TcpSocketTracker(  790): Expect to get family 10 SOCK_DIAG_BY_FAMILY message but get 2
+01-01 10:21:21.696 E/TcpSocketTracker(  790): Expect to get family 2 SOCK_DIAG_BY_FAMILY message but get 2
+01-01 10:21:21.963 W/TransactionTracing(  103): Could not find layer handle 0x794734626750
+01-01 10:21:21.963 W/TransactionTracing(  103): Could not find layer handle 0x79473462cdb0
+01-01 10:21:21.963 W/TransactionTracing(  103): Could not find layer handle 0x79473462e9d0
+01-01 10:21:21.963 W/TransactionTracing(  103): Could not find layer handle 0x79473463e150
+01-01 10:21:21.963 W/TransactionTracing(  103): Could not find layer handle 0x79473463a730
+01-01 10:21:21.963 W/TransactionTracing(  103): Could not find layer handle 0x794734634bb0
+01-01 10:21:21.963 W/TransactionTracing(  103): Could not find layer handle 0x79473463e150
+01-01 10:21:21.963 W/TransactionTracing(  103): Could not find layer handle 0x794734626750
+01-01 10:21:21.967 D/CoreBackPreview(  237): Window{ae7bad1 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}: Setting back callback null
+01-01 10:21:21.967 W/InputManager-JNI(  237): Input channel object 'ae7bad1 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 10:21:22.029 W/TransactionTracing(  103): Could not find layer handle 0x794734628f70
+01-01 10:21:22.095 W/TransactionTracing(  103): Could not find layer handle 0x79473463bed0
+01-01 10:21:23.455 W/MediaProvider( 1262): isAppCloneUserPair for user 0: false
+01-01 10:21:23.455 V/MediaProvider( 1262): Inserted id:1000000034 less than next row id backup:1000001000.
+01-01 10:21:23.456 W/ProcessState( 4380): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-01 10:21:23.456 E/StorageManager( 1262): Failed to set extended attributes for /storage/emulated/0/.ci/99-final.png to set project id.: Operation not supported on transport endpoint
+01-01 10:21:23.456 W/MediaProvider( 1262): Failed to update quota type for /storage/emulated/0/.ci/99-final.png
+01-01 10:21:23.456 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/99-final.png
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.lambda$onFileCreatedForFuse$17(MediaProvider.java:1723)
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.$r8$lambda$RwX1jyw0H1CYPm6NAX9_DxGu3Co(Unknown Source:0)
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda7.run(Unknown Source:4)
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at android.os.Handler.handleCallback(Handler.java:942)
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at android.os.Looper.loopOnce(Looper.java:201)
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at android.os.Looper.loop(Looper.java:288)
+01-01 10:21:23.456 W/MediaProvider( 1262): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 10:21:23.457 E/StorageManager( 1262): Failed to set extended attributes for /storage/emulated/0/.ci/99-final.png to set project id.: Operation not supported on transport endpoint
+01-01 10:21:23.457 W/MediaProvider( 1262): Failed to update quota type for /storage/emulated/0/.ci/99-final.png
+01-01 10:21:23.457 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/99-final.png
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4.lambda$onInsert$0(MediaProvider.java:743)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$DnIEye5Sx8fODP4Bt_qvKpm3U-Q(Unknown Source:0)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda0.run(Unknown Source:6)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at android.os.Handler.handleCallback(Handler.java:942)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at android.os.Looper.loopOnce(Looper.java:201)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at android.os.Looper.loop(Looper.java:288)
+01-01 10:21:23.457 W/MediaProvider( 1262): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 10:21:23.463 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-01 10:21:23.463 I/Gralloc4( 4380): mapper 4.x is not supported
+01-01 10:21:23.463 I/hwservicemanager(   21): getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device VINTF manifest.
+01-01 10:21:23.463 W/Gralloc3( 4380): mapper 3.x is not supported
+01-01 10:21:23.514 D/OomAdjuster(  237): Not killing cached processes
+01-01 10:21:23.516 I/MediaProvider( 1262): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+01-01 10:21:23.519 V/MediaProvider( 1262): Inserted id:1000000034 less than next row id backup:1000001000.
+01-01 10:21:23.521 I/MediaProvider( 1262): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+01-01 10:21:23.521 E/StorageManager( 1262): Failed to set extended attributes for /storage/emulated/0/.ci/99-final.png to set project id.: Operation not supported on transport endpoint
+01-01 10:21:23.521 W/MediaProvider( 1262): Failed to update quota type for /storage/emulated/0/.ci/99-final.png
+01-01 10:21:23.521 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/99-final.png
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:712)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:690)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4.lambda$onUpdate$1(MediaProvider.java:773)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4.$r8$lambda$3D2OHltIfecN7CvhaLyqtkV--uY(Unknown Source:0)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda1.run(Unknown Source:10)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at android.os.Handler.handleCallback(Handler.java:942)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at android.os.Looper.loopOnce(Looper.java:201)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at android.os.Looper.loop(Looper.java:288)
+01-01 10:21:23.521 W/MediaProvider( 1262): 	at android.os.HandlerThread.run(HandlerThread.java:67)
