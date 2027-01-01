@@ -1,15 +1,14 @@
-### ALA vc149b IMAGE-VARIANTS TEST 2027-01-01T10:15:09Z
-abilist: x86_64,arm64-v8a,x86,armeabi-v7a,armeabi
+### ALA vc151 SAVE TEST 2027-01-01T10:34:30Z
 --- INSTALL
 Performing Streamed Install
 Success
-pkg: versionCode=150 minSdk=21 targetSdk=30
+pkg: versionCode=151 minSdk=21 targetSdk=30
 Starting: Intent { cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity }
 Status: ok
 LaunchState: COLD
 Activity: top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity
-TotalTime: 654
-WaitTime: 655
+TotalTime: 634
+WaitTime: 634
 Complete
 SHOT 01-launch
 DUMP B-first :: Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
@@ -19,19 +18,19 @@ TAP[B-pin2] 360,654 :: Confirm PIN
 DUMP B-filled :: Set vault PIN | •••••• | •••••• | SAVE
 TAP[B-save] 360,796 :: SAVE
 DUMP C-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-TAP[C-key0] 275,754 :: 5
-TAP[C-key1] 275,918 :: 2
-TAP[C-key2] 445,754 :: 6
-TAP[C-key3] 105,754 :: 4
-TAP[C-key4] 105,918 :: 1
-TAP[C-key5] 445,754 :: 6
+TAP[C-key0] 445,754 :: 6
+TAP[C-key1] 275,1082 :: 0
+TAP[C-key2] 105,918 :: 1
+TAP[C-key3] 275,754 :: 5
+TAP[C-key4] 105,590 :: 7
+TAP[C-key5] 105,590 :: 7
 TAP[C-eq] 615,1082 :: =
 C-VAULT-OPEN YES
 DUMP C-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 SHOT 02-vault
 C-VAULT Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
-MAIN-PID 2495
-===== TEST D1 http://127.0.0.1:8080/pic.png (images)
+MAIN-PID 2483
+===== TEST D1 http://127.0.0.1:8080/pic.png
 ===== LINK D1 http://127.0.0.1:8080/pic.png
 DUMP D1-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 TAP[D1-more] 680,104 :: More options
@@ -40,7 +39,7 @@ TAP[D1-openlink] 516,408 :: تحميل من رابط
 DUMP D1-paste :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | https://www.facebook.com/reel/... | افتح في المتصفح | إلغاء | تحميل
 TAP[D1-field] 360,625 :: https://www.facebook.com/reel/...
 DUMP D1-typed :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | http://127.0.0.1:8080/pic.png | افتح في المتصفح | إلغاء | تحميل
-D1-PID 2495
+D1-PID 2483
 TAP[D1-go] 582,485 :: تحميل
 D1-TAPPED
 D1-P0 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
@@ -50,26 +49,36 @@ D1-P3 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty |
 D1-P4 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 D1-P5 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 SHOT D1-after
-D1-TAGS(vaultx-screensave/vaultx-player) >>>
+D1-TAGS >>>
 --------- beginning of main
-01-01 10:16:27.220  2495  3051 D vaultx-screensave: image http 200 http://127.0.0.1:8080/pic.png
-01-01 10:16:27.220  2495  3051 D vaultx-screensave: image downloaded: 3660 bytes
-01-01 10:16:27.268  2495  3051 D vaultx-screensave: gallery ok: Movies/الآلة/صورة - 01-01.png (3660)
+01-01 10:35:48.136  2483  2977 D vaultx-link: http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/pic.png
+01-01 10:35:48.136  2483  2977 D vaultx-link: page: http://127.0.0.1:8080/pic.png body=3573
+01-01 10:35:48.136  2483  2977 D vaultx-link: direct file: [http://127.0.0.1:8080/pic.png]
+01-01 10:35:48.137  2483  2977 D vaultx-link: saveResolved: hls=false picture=true target=http://127.0.0.1:8080/pic.png
+01-01 10:35:48.138  2483  2977 D vaultx-link: picture: http://127.0.0.1:8080/pic.png
+01-01 10:35:48.141  2483  3035 D vaultx-screensave: image http 200 http://127.0.0.1:8080/pic.png
+01-01 10:35:48.142  2483  3035 D vaultx-screensave: image downloaded: 3660 bytes
+01-01 10:35:48.142  2483  3035 D vaultx-screensave: image name: صورة - 01-01.png
+01-01 10:35:48.160  2483  3035 D vaultx-screensave: gallery ok: Pictures/الآلة/صورة - 01-01.png (3660)
 D1-TAGS <<<
-D1-GREP 01-01 10:16:27.213 D/vaultx-link( 2495): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/pic.png ; 01-01 10:16:27.214 D/vaultx-link( 2495): page: http://127.0.0.1:8080/pic.png body=3573 ; 01-01 10:16:27.214 D/vaultx-link( 2495): direct file: [http://127.0.0.1:8080/pic.png] ; 01-01 10:16:27.217 D/vaultx-link( 2495): picture: http://127.0.0.1:8080/pic.png ; 01-01 10:16:27.220 D/vaultx-screensave( 2495): image http 200 http://127.0.0.1:8080/pic.png ; 01-01 10:16:27.220 D/vaultx-screensave( 2495): image downloaded: 3660 bytes ; 01-01 10:16:27.259 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/Movies/الآلة/صورة - 01-01.png.mp4 ; 01-01 10:16:27.261 W/ModernMediaScanner( 1262): Trouble scanning /storage/emulated/0/Movies/الآلة/صورة - 01-01.png.mp4: java.lang.RuntimeException: setDataSource failed: status = 0x80000000 ; 01-01 10:16:27.268 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/Movies/الآلة/صورة - 01-01.png.mp4 ; 01-01 10:16:27.268 D/vaultx-screensave( 2495): gallery ok: Movies/الآلة/صورة - 01-01.png (3660) ; 01-01 10:16:27.478 W/cr_AWNetworkFetcherTask( 3059): IOException during downloadToFile. ; 01-01 10:16:27.478 W/cr_AWNetworkFetcherTask( 3059): java.io.IOException: Cleartext HTTP traffic to edgedl.me.gvt1.com not permitted ; 01-01 10:17:04.495 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D1-after.png ; 01-01 10:17:04.496 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D1-after.png ; 01-01 10:17:04.555 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D1-after.png
-D1-PIDLOG --------- beginning of main ; 01-01 10:16:27.099 I/WebViewFactory( 2495): Loading com.android.webview version 125.0.6422.113 (code 642211307) ; 01-01 10:16:27.099 D/OpenGLRenderer( 2495): endAllActiveAnimators on 0xb21241f0 (RippleDrawable) with handle 0xbb3c1550 ; 01-01 10:16:27.101 D/nativeloader( 2495): classloader namespace configured for unbundled product apk. library_path=/system/product/app/webview/lib/x86:/system/product/app/webview/webview.apk!/lib/x86:/product/lib:/system/product/lib ; 01-01 10:16:27.109 I/cr_WVCFactoryProvider( 2495): version=125.0.6422.113 (642211307) minSdkVersion=26 isBundle=false multiprocess=true packageId=2 ; 01-01 10:16:27.111 D/CompatibilityChangeReporter( 2495): Compat change id reported: 147798919; UID 10077; state: ENABLED ; 01-01 10:16:27.117 I/cr_LibraryLoader( 2495): Successfully loaded native library ; 01-01 10:16:27.118 I/cr_CachingUmaRecorder( 2495): Flushed 6 samples from 6 histograms, 0 samples were dropped. ; 01-01 10:16:27.170 I/cr_CombinedPProvider( 2495): #registerProvider() provider:WV.G6@54f3786 isPolicyCacheEnabled:false policyProvidersSize:0 ; 01-01 10:16:27.170 I/cr_PolicyProvider( 2495): #setManagerAndSource() 0 ; 01-01 10:16:27.175 I/cr_CombinedPProvider( 2495): #linkNativeInternal() 1 ; 01-01 10:16:27.175 D/CompatibilityChangeReporter( 2495): Compat change id reported: 183155436; UID 10077; state: DISABLED ; 01-01 10:16:27.175 I/cr_AppResProvider( 2495): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL] ; 01-01 10:16:27.175 I/cr_PolicyProvider( 2495): #notifySettingsAvailable() 0 ; 01-01 10:16:27.175 I/cr_CombinedPProvider( 2495): #onSettingsAvailable() 0 ; 01-01 10:16:27.175 I/cr_CombinedPProvider( 2495): #flushPolicies() ; 01-01 10:16:27.196 E/chromium( 2495): [ERROR:simple_version_upgrade.cc(152)] Failed to write a new fake index. ; 01-01 10:16:27.196 E/chromium( 2495): [ERROR:simple_version_upgrade.cc(152)] Failed to write a new fake index. ; 01-01 10:16:27.204 D/CompatibilityChangeReport
-MEDIA-IMAGES Row: 0 _id=1000000020, _data=/storage/emulated/0/Pictures/seed3.png, date_added=1798798476 ; Row: 1 _id=1000000018, _data=/storage/emulated/0/Pictures/seed1.png, date_added=1798798475 ; Row: 2 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798798475
-D1-NEWEST /storage/emulated/0/Pictures/seed3.png ts=1798798476 start=1798798509
-D1-NOT-SAVED
-D1-LS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:14 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 36 ; -rw-rw---- 1 u0_a73 media_rw 36864 2027-01-01 10:16 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:16 الآلة ;  ; /sdcard/Pictures: ; total 1920 ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed3.png
-===== TEST D2 http://127.0.0.1:8080/img2 (images)
+D1-SAVERESOLVED 01-01 10:35:48.137 D/vaultx-link( 2483): saveResolved: hls=false picture=true target=http://127.0.0.1:8080/pic.png
+D1-EXC 01-01 10:35:48.158 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/Pictures/الآلة/صورة - 01-01.png ; 01-01 10:35:48.168 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/Pictures/الآلة/صورة - 01-01.png ; 01-01 10:35:48.395 W/cr_AWNetworkFetcherTask( 3046): IOException during downloadToFile. ; 01-01 10:35:48.395 W/cr_AWNetworkFetcherTask( 3046): java.io.IOException: Cleartext HTTP traffic to edgedl.me.gvt1.com not permitted ; 01-01 10:36:25.389 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D1-after.png ; 01-01 10:36:25.390 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D1-after.png ; 01-01
+D1-IMG-ROWS Row: 0 _id=1000000027, _data=/storage/emulated/0/Pictures/الآلة/صورة - 01-01.png, date_added=1798799748, mime_type=image/png ; Row: 1 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798799657, mime_type=image/png ; Row: 2 _id=1000000020, _data=/storage/emulated/0/Pictures/seed3.png, date_added=1798799657, mime_type=image/png ; Row: 3 _id=1000000018, _data=/storage/emulated/0/Pictures/seed1.png, date_added=1798799656, mime_type=image/png
+D1-VID-ROWS No result found.
+D1-DIRS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:34 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 36 ; -rw-rw---- 1 u0_a73 media_rw 36864 2027-01-01 10:35 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 0 ;  ; /sdcard/Pictures: ; total 1924 ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed3.png ; drwxrws--- 2 u0_a73 media_rw   4096 2027-01-01 10:35 الآلة ;  ; /sdcard/Pictures/الآلة: ; total 4 ; -rwxrwx--- 1 u0_a73 media_rw 3660 2027-01-01 10:35 صورة - 01-01.png
+MEDIA-IMAGES Row: 0 _id=1000000027, _data=/storage/emulated/0/Pictures/الآلة/صورة - 01-01.png, date_added=1798799748 ; Row: 1 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798799657 ; Row: 2 _id=1000000020, _data=/storage/emulated/0/Pictures/seed3.png, date_added=1798799657
+D1-NEW-IMAGE /storage/emulated/0/Pictures/الآلة/صورة - 01-01.png (added 1798799748)
+BRIGHT /storage/emulated/0/Pictures/الآلة/صورة - 01-01.png = 131
+MEDIA-VIDEO No result found.
+D1-NO-NEW-VIDEO newest=None ts=0 start=1798799670
+===== TEST D2 http://127.0.0.1:8080/img2
 DUMP D2u-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-TAP[D2u-key0] 275,754 :: 5
-TAP[D2u-key1] 275,918 :: 2
-TAP[D2u-key2] 445,754 :: 6
-TAP[D2u-key3] 105,754 :: 4
-TAP[D2u-key4] 105,918 :: 1
-TAP[D2u-key5] 445,754 :: 6
+TAP[D2u-key0] 445,754 :: 6
+TAP[D2u-key1] 275,1082 :: 0
+TAP[D2u-key2] 105,918 :: 1
+TAP[D2u-key3] 275,754 :: 5
+TAP[D2u-key4] 105,590 :: 7
+TAP[D2u-key5] 105,590 :: 7
 TAP[D2u-eq] 615,1082 :: =
 D2u-VAULT-OPEN YES
 DUMP D2u-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
@@ -81,7 +90,7 @@ TAP[D2-openlink] 516,408 :: تحميل من رابط
 DUMP D2-paste :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | https://www.facebook.com/reel/... | افتح في المتصفح | إلغاء | تحميل
 TAP[D2-field] 360,625 :: https://www.facebook.com/reel/...
 DUMP D2-typed :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | http://127.0.0.1:8080/img2 | افتح في المتصفح | إلغاء | تحميل
-D2-PID 2495
+D2-PID 2483
 TAP[D2-go] 582,485 :: تحميل
 D2-TAPPED
 D2-P0 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
@@ -91,26 +100,38 @@ D2-P3 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty |
 D2-P4 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 D2-P5 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 SHOT D2-after
-D2-TAGS(vaultx-screensave/vaultx-player) >>>
+D2-TAGS >>>
 --------- beginning of main
-01-01 10:18:01.647  2495  3489 D vaultx-screensave: image http 200 http://127.0.0.1:8080/pic2.jpg
-01-01 10:18:01.647  2495  3489 D vaultx-screensave: image downloaded: 16858 bytes
-01-01 10:18:01.662  2495  3489 D vaultx-screensave: gallery ok: Movies/الآلة/img2 absolute - 01-01.jpg (16858)
+01-01 10:37:25.627  2483  3521 D vaultx-link: http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/img2
+01-01 10:37:25.627  2483  3521 D vaultx-link: page: http://127.0.0.1:8080/img2 body=198
+01-01 10:37:25.629  2483  3521 D vaultx-page: page media: http://127.0.0.1:8080/pic2.jpg
+01-01 10:37:25.629  2483  3521 D vaultx-link: title: img2 absolute
+01-01 10:37:25.629  2483  3521 D vaultx-link: candidates: 1 (videos 1, others 1)
+01-01 10:37:25.629  2483  3521 D vaultx-link: saveResolved: hls=false picture=true target=http://127.0.0.1:8080/pic2.jpg
+01-01 10:37:25.630  2483  3521 D vaultx-link: picture: http://127.0.0.1:8080/pic2.jpg
+01-01 10:37:25.635  2483  3522 D vaultx-screensave: image http 200 http://127.0.0.1:8080/pic2.jpg
+01-01 10:37:25.635  2483  3522 D vaultx-screensave: image downloaded: 16858 bytes
+01-01 10:37:25.636  2483  3522 D vaultx-screensave: image name: img2 absolute - 01-01.jpg
+01-01 10:37:25.648  2483  3522 D vaultx-screensave: gallery ok: Pictures/الآلة/img2 absolute - 01-01.jpg (16858)
 D2-TAGS <<<
-D2-GREP 01-01 10:18:01.635 D/vaultx-link( 2495): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/img2 ; 01-01 10:18:01.635 D/vaultx-link( 2495): page: http://127.0.0.1:8080/img2 body=198 ; 01-01 10:18:01.642 D/vaultx-page( 2495): page media: http://127.0.0.1:8080/pic2.jpg ; 01-01 10:18:01.643 D/vaultx-link( 2495): title: img2 absolute ; 01-01 10:18:01.643 D/vaultx-link( 2495): candidates: 1 (videos 1, others 1) ; 01-01 10:18:01.643 D/vaultx-link( 2495): picture: http://127.0.0.1:8080/pic2.jpg ; 01-01 10:18:01.647 D/vaultx-screensave( 2495): image http 200 http://127.0.0.1:8080/pic2.jpg ; 01-01 10:18:01.647 D/vaultx-screensave( 2495): image downloaded: 16858 bytes ; 01-01 10:18:01.656 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/Movies/الآلة/img2 absolute - 01-01.jpg.mp4 ; 01-01 10:18:01.660 W/ModernMediaScanner( 1262): Trouble scanning /storage/emulated/0/Movies/الآلة/img2 absolute - 01-01.jpg.mp4: java.lang.RuntimeException: setDataSource failed: status = 0x80000000 ; 01-01 10:18:01.662 D/vaultx-screensave( 2495): gallery ok: Movies/الآلة/img2 absolute - 01-01.jpg (16858) ; 01-01 10:18:01.662 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/Movies/الآلة/img2 absolute - 01-01.jpg.mp4 ; 01-01 10:18:38.986 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D2-after.png ; 01-01 10:18:38.987 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D2-after.png ; 01-01 10:18:39.050 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D2-after.png
-D2-PIDLOG --------- beginning of main ; 01-01 10:18:01.631 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:18:01.633 D/OpenGLRenderer( 2495): endAllActiveAnimators on 0xbabc8e70 (RippleDrawable) with handle 0xbb3d25d0 ; 01-01 10:18:01.635 D/vaultx-link( 2495): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/img2 ; 01-01 10:18:01.635 D/vaultx-link( 2495): page: http://127.0.0.1:8080/img2 body=198 ; 01-01 10:18:01.635 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:18:01.642 D/vaultx-page( 2495): page media: http://127.0.0.1:8080/pic2.jpg ; 01-01 10:18:01.643 D/vaultx-link( 2495): title: img2 absolute ; 01-01 10:18:01.643 D/vaultx-link( 2495): candidates: 1 (videos 1, others 1) ; 01-01 10:18:01.643 D/vaultx-link( 2495): picture: http://127.0.0.1:8080/pic2.jpg ; 01-01 10:18:01.644 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:18:01.647 D/vaultx-screensave( 2495): image http 200 http://127.0.0.1:8080/pic2.jpg ; 01-01 10:18:01.647 D/vaultx-screensave( 2495): image downloaded: 16858 bytes ; 01-01 10:18:01.662 D/vaultx-screensave( 2495): gallery ok: Movies/الآلة/img2 absolute - 01-01.jpg (16858) ; 01-01 10:18:01.830 E/ImeBackDispatcher( 2495): Ime callback not found. Ignoring unregisterReceivedCallback. callbackId: 69024478
-MEDIA-IMAGES Row: 0 _id=1000000020, _data=/storage/emulated/0/Pictures/seed3.png, date_added=1798798476 ; Row: 1 _id=1000000018, _data=/storage/emulated/0/Pictures/seed1.png, date_added=1798798475 ; Row: 2 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798798475
-D2-NEWEST /storage/emulated/0/Pictures/seed3.png ts=1798798476 start=1798798509
-D2-NOT-SAVED
-D2-LS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:14 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 40 ; -rw-rw---- 1 u0_a73 media_rw 40960 2027-01-01 10:17 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:18 الآلة ;  ; /sdcard/Pictures: ; total 1920 ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed3.png
-===== TEST D3 http://127.0.0.1:8080/img (images)
+D2-SAVERESOLVED 01-01 10:37:25.629 D/vaultx-link( 2483): saveResolved: hls=false picture=true target=http://127.0.0.1:8080/pic2.jpg
+D2-EXC 01-01 10:37:25.646 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg ; 01-01 10:37:25.648 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg ; 01-01 10:38:03.016 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D2-after.png ; 01-01 10:38:03.018 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D2-after.png ; 01-01 10:38:03.073 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D2-after.png
+D2-IMG-ROWS Row: 0 _id=1000000029, _data=/storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg, date_added=1798799845, mime_type=image/jpeg ; Row: 1 _id=1000000027, _data=/storage/emulated/0/Pictures/الآلة/صورة - 01-01.png, date_added=1798799748, mime_type=image/png ; Row: 2 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798799657, mime_type=image/png ; Row: 3 _id=1000000020, _data=/storage/emulated/0/Pictures/seed3.png, date_added=1798799657, mime_type=image/png ; Row: 4 _id=1000000018, _data=/storage/emulated/0/Pictures/seed1.png, date_added=1798799656, mime_type=image/png
+D2-VID-ROWS No result found.
+D2-DIRS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:34 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 44 ; -rw-rw---- 1 u0_a73 media_rw 45056 2027-01-01 10:37 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 0 ;  ; /sdcard/Pictures: ; total 1924 ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed3.png ; drwxrws--- 2 u0_a73 media_rw   4096 2027-01-01 10:37 الآلة ;  ; /sdcard/Pictures/الآلة: ; total 24 ; -rwxrwx--- 1 u0_a73 media_rw 16858 2027-01-01 10:37 img2 absolute - 01-01.jpg ; -rwxrwx--- 1 u0_a73 media_rw  3660 2027-01-01 10:35 صورة - 01-01.png
+MEDIA-IMAGES Row: 0 _id=1000000029, _data=/storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg, date_added=1798799845 ; Row: 1 _id=1000000027, _data=/storage/emulated/0/Pictures/الآلة/صورة - 01-01.png, date_added=1798799748 ; Row: 2 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798799657
+D2-NEW-IMAGE /storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg (added 1798799845)
+BRIGHT /storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg = 132
+MEDIA-VIDEO No result found.
+D2-NO-NEW-VIDEO newest=None ts=0 start=1798799670
+===== TEST D3 http://127.0.0.1:8080/img
 DUMP D3u-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-TAP[D3u-key0] 275,754 :: 5
-TAP[D3u-key1] 275,918 :: 2
-TAP[D3u-key2] 445,754 :: 6
-TAP[D3u-key3] 105,754 :: 4
-TAP[D3u-key4] 105,918 :: 1
-TAP[D3u-key5] 445,754 :: 6
+TAP[D3u-key0] 445,754 :: 6
+TAP[D3u-key1] 275,1082 :: 0
+TAP[D3u-key2] 105,918 :: 1
+TAP[D3u-key3] 275,754 :: 5
+TAP[D3u-key4] 105,590 :: 7
+TAP[D3u-key5] 105,590 :: 7
 TAP[D3u-eq] 615,1082 :: =
 D3u-VAULT-OPEN YES
 DUMP D3u-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
@@ -122,7 +143,7 @@ TAP[D3-openlink] 516,408 :: تحميل من رابط
 DUMP D3-paste :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | https://www.facebook.com/reel/... | افتح في المتصفح | إلغاء | تحميل
 TAP[D3-field] 360,625 :: https://www.facebook.com/reel/...
 DUMP D3-typed :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | http://127.0.0.1:8080/img | افتح في المتصفح | إلغاء | تحميل
-D3-PID 2495
+D3-PID 2483
 TAP[D3-go] 582,485 :: تحميل
 D3-TAPPED
 D3-P0 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
@@ -132,26 +153,37 @@ D3-P3 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty |
 D3-P4 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 D3-P5 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 SHOT D3-after
-D3-TAGS(vaultx-screensave/vaultx-player) >>>
+D3-TAGS >>>
 --------- beginning of main
-01-01 10:19:36.170  2495  3881 D vaultx-screensave: image http 200 http://127.0.0.1:8080/pic.png
-01-01 10:19:36.171  2495  3881 D vaultx-screensave: image downloaded: 3660 bytes
-01-01 10:19:36.190  2495  3881 D vaultx-screensave: gallery ok: Movies/الآلة/test photo page - 01-01.png (3660)
+01-01 10:39:03.092  2483  3967 D vaultx-link: http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/img
+01-01 10:39:03.092  2483  3967 D vaultx-link: page: http://127.0.0.1:8080/img body=388
+01-01 10:39:03.093  2483  3967 D vaultx-link: title: test photo page
+01-01 10:39:03.093  2483  3967 D vaultx-link: candidates: 1 (videos 1, others 1)
+01-01 10:39:03.093  2483  3967 D vaultx-link: saveResolved: hls=false picture=true target=http://127.0.0.1:8080/pic.png
+01-01 10:39:03.093  2483  3967 D vaultx-link: picture: http://127.0.0.1:8080/pic.png
+01-01 10:39:03.098  2483  3968 D vaultx-screensave: image http 200 http://127.0.0.1:8080/pic.png
+01-01 10:39:03.098  2483  3968 D vaultx-screensave: image downloaded: 3660 bytes
+01-01 10:39:03.098  2483  3968 D vaultx-screensave: image name: test photo page - 01-01.png
+01-01 10:39:03.113  2483  3968 D vaultx-screensave: gallery ok: Pictures/الآلة/test photo page - 01-01.png (3660)
 D3-TAGS <<<
-D3-GREP 01-01 10:19:36.167 D/vaultx-link( 2495): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/img ; 01-01 10:19:36.167 D/vaultx-link( 2495): page: http://127.0.0.1:8080/img body=388 ; 01-01 10:19:36.167 D/vaultx-link( 2495): title: test photo page ; 01-01 10:19:36.167 D/vaultx-link( 2495): candidates: 1 (videos 1, others 1) ; 01-01 10:19:36.168 D/vaultx-link( 2495): picture: http://127.0.0.1:8080/pic.png ; 01-01 10:19:36.170 D/vaultx-screensave( 2495): image http 200 http://127.0.0.1:8080/pic.png ; 01-01 10:19:36.171 D/vaultx-screensave( 2495): image downloaded: 3660 bytes ; 01-01 10:19:36.184 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/Movies/الآلة/test photo page - 01-01.png.mp4 ; 01-01 10:19:36.188 W/ModernMediaScanner( 1262): Trouble scanning /storage/emulated/0/Movies/الآلة/test photo page - 01-01.png.mp4: java.lang.RuntimeException: setDataSource failed: status = 0x80000000 ; 01-01 10:19:36.190 D/vaultx-screensave( 2495): gallery ok: Movies/الآلة/test photo page - 01-01.png (3660) ; 01-01 10:19:36.190 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/Movies/الآلة/test photo page - 01-01.png.mp4 ; 01-01 10:20:13.574 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D3-after.png ; 01-01 10:20:13.576 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D3-after.png ; 01-01 10:20:13.635 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D3-after.png
-D3-PIDLOG --------- beginning of main ; 01-01 10:19:36.164 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:19:36.166 D/OpenGLRenderer( 2495): endAllActiveAnimators on 0xbabebf90 (RippleDrawable) with handle 0xbb3e05b0 ; 01-01 10:19:36.167 D/vaultx-link( 2495): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/img ; 01-01 10:19:36.167 D/vaultx-link( 2495): page: http://127.0.0.1:8080/img body=388 ; 01-01 10:19:36.167 D/vaultx-link( 2495): title: test photo page ; 01-01 10:19:36.167 D/vaultx-link( 2495): candidates: 1 (videos 1, others 1) ; 01-01 10:19:36.168 D/vaultx-link( 2495): picture: http://127.0.0.1:8080/pic.png ; 01-01 10:19:36.169 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:19:36.170 D/vaultx-screensave( 2495): image http 200 http://127.0.0.1:8080/pic.png ; 01-01 10:19:36.171 D/vaultx-screensave( 2495): image downloaded: 3660 bytes ; 01-01 10:19:36.190 D/vaultx-screensave( 2495): gallery ok: Movies/الآلة/test photo page - 01-01.png (3660) ; 01-01 10:19:36.364 E/ImeBackDispatcher( 2495): Ime callback not found. Ignoring unregisterReceivedCallback. callbackId: 69024478
-MEDIA-IMAGES Row: 0 _id=1000000020, _data=/storage/emulated/0/Pictures/seed3.png, date_added=1798798476 ; Row: 1 _id=1000000018, _data=/storage/emulated/0/Pictures/seed1.png, date_added=1798798475 ; Row: 2 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798798475
-D3-NEWEST /storage/emulated/0/Pictures/seed3.png ts=1798798476 start=1798798509
-D3-NOT-SAVED
-D3-LS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:14 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 48 ; -rw-rw---- 1 u0_a73 media_rw 49152 2027-01-01 10:19 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:19 الآلة ;  ; /sdcard/Pictures: ; total 1920 ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed3.png
-===== TEST D4 http://127.0.0.1:8080/vid (video)
+D3-SAVERESOLVED 01-01 10:39:03.093 D/vaultx-link( 2483): saveResolved: hls=false picture=true target=http://127.0.0.1:8080/pic.png
+D3-EXC 01-01 10:39:03.110 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png ; 01-01 10:39:03.113 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png ; 01-01 10:39:40.602 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D3-after.png ; 01-01 10:39:40.603 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D3-after.png ; 01-01 10:39:40.658 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D3-after.png
+D3-IMG-ROWS Row: 0 _id=1000000031, _data=/storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png, date_added=1798799943, mime_type=image/png ; Row: 1 _id=1000000029, _data=/storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg, date_added=1798799845, mime_type=image/jpeg ; Row: 2 _id=1000000027, _data=/storage/emulated/0/Pictures/الآلة/صورة - 01-01.png, date_added=1798799748, mime_type=image/png ; Row: 3 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798799657, mime_type=image/png ; Row: 4 _id=1000000020, _data=/storage/emulated/0/Pictures/seed3.png, date_added=1798799657, mime_type=image/png
+D3-VID-ROWS No result found.
+D3-DIRS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:34 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 48 ; -rw-rw---- 1 u0_a73 media_rw 49152 2027-01-01 10:38 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 0 ;  ; /sdcard/Pictures: ; total 1924 ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed3.png ; drwxrws--- 2 u0_a73 media_rw   4096 2027-01-01 10:39 الآلة ;  ; /sdcard/Pictures/الآلة: ; total 28 ; -rwxrwx--- 1 u0_a73 media_rw 16858 2027-01-01 10:37 img2 absolute - 01-01.jpg ; -rwxrwx--- 1 u0_a73 media_rw  3660 2027-01-01 10:39 test photo page - 01-01.png ; -rwxrwx--- 1 u0_a73 media_rw  3660 2027-01-01 10:35 صورة - 01-01.png
+MEDIA-IMAGES Row: 0 _id=1000000031, _data=/storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png, date_added=1798799943 ; Row: 1 _id=1000000029, _data=/storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg, date_added=1798799845 ; Row: 2 _id=1000000027, _data=/storage/emulated/0/Pictures/الآلة/صورة - 01-01.png, date_added=1798799748
+D3-NEW-IMAGE /storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png (added 1798799943)
+BRIGHT /storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png = 131
+MEDIA-VIDEO No result found.
+D3-NO-NEW-VIDEO newest=None ts=0 start=1798799670
+===== TEST D4 http://127.0.0.1:8080/vid
 DUMP D4u-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-TAP[D4u-key0] 275,754 :: 5
-TAP[D4u-key1] 275,918 :: 2
-TAP[D4u-key2] 445,754 :: 6
-TAP[D4u-key3] 105,754 :: 4
-TAP[D4u-key4] 105,918 :: 1
-TAP[D4u-key5] 445,754 :: 6
+TAP[D4u-key0] 445,754 :: 6
+TAP[D4u-key1] 275,1082 :: 0
+TAP[D4u-key2] 105,918 :: 1
+TAP[D4u-key3] 275,754 :: 5
+TAP[D4u-key4] 105,590 :: 7
+TAP[D4u-key5] 105,590 :: 7
 TAP[D4u-eq] 615,1082 :: =
 D4u-VAULT-OPEN YES
 DUMP D4u-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
@@ -163,36 +195,42 @@ TAP[D4-openlink] 516,408 :: تحميل من رابط
 DUMP D4-paste :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | https://www.facebook.com/reel/... | افتح في المتصفح | إلغاء | تحميل
 TAP[D4-field] 360,625 :: https://www.facebook.com/reel/...
 DUMP D4-typed :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | http://127.0.0.1:8080/vid | افتح في المتصفح | إلغاء | تحميل
-D4-PID 2495
+D4-PID 2483
 TAP[D4-go] 582,485 :: تحميل
 D4-TAPPED
-D4-P0 :: اللي لقيته في الرابط | 1. vid.mp4 · فيديو · الحجم مش معروف | 2. vid.mp4 · فيديو · 27 كيلو | إلغاء | تنزيل الكل
-D4-RESULT اللي لقيته في الرابط | 1. vid.mp4 · فيديو · الحجم مش معروف | 2. vid.mp4 · فيديو · 27 كيلو | إلغاء | تنزيل الكل
+D4-P0 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+D4-P1 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+D4-P2 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+D4-P3 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+D4-P4 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+D4-P5 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 SHOT D4-after
-D4-TAGS(vaultx-screensave/vaultx-player) >>>
-(empty)
-D4-TAGS <<<
-D4-GREP 01-01 10:21:10.701 D/vaultx-link( 2495): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid ; 01-01 10:21:10.701 D/vaultx-link( 2495): page: http://127.0.0.1:8080/vid body=571 ; 01-01 10:21:10.703 D/vaultx-page( 2495): page media: test video page ; 01-01 10:21:10.703 D/vaultx-link( 2495): title: test video page ; 01-01 10:21:10.703 D/vaultx-link( 2495): candidates: 2 (videos 2, others 2) ; 01-01 10:21:18.133 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png ; 01-01 10:21:18.134 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png ; 01-01 10:21:18.201 W/MediaProvider( 1262): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
-D4-PIDLOG --------- beginning of main ; 01-01 10:21:10.699 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:21:10.699 D/OpenGLRenderer( 2495): endAllActiveAnimators on 0xb375b7c0 (RippleDrawable) with handle 0xbb3ee0d0 ; 01-01 10:21:10.701 D/vaultx-link( 2495): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid ; 01-01 10:21:10.701 D/vaultx-link( 2495): page: http://127.0.0.1:8080/vid body=571 ; 01-01 10:21:10.701 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:21:10.703 D/vaultx-page( 2495): page media: test video page ; 01-01 10:21:10.703 D/vaultx-link( 2495): title: test video page ; 01-01 10:21:10.703 D/vaultx-link( 2495): candidates: 2 (videos 2, others 2) ; 01-01 10:21:10.703 D/TrafficStats( 2495): tagSocket(83) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:21:10.704 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:21:10.710 D/TrafficStats( 2495): tagSocket(70) with statsTag=0xffffffff, statsUid=-1 ; 01-01 10:21:10.717 W/Parcel  ( 2495): Expecting binder but got null! ; 01-01 10:21:10.767 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3 ; 01-01 10:21:10.767 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0 ; 01-01 10:21:10.767 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3 ; 01-01 10:21:10.767 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0 ; 01-01 10:21:10.768 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 43 usage b00: 3 ; 01-01 10:21:10.768 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -3), handle=0x0 ; 01-01 10:21:10.768 E/GraphicBufferAllocator( 2495): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 3 ; 01-01 10:21:10.768 E/AHardwareBuffer( 2495): GraphicBuffer(w=4, h=4, lc=1) failed (Unkno
-MEDIA-VIDEO Row: 0 _id=1000000031, _data=/storage/emulated/0/Movies/الآلة/test photo page - 01-01.png.mp4, date_added=1798798776 ; Row: 1 _id=1000000029, _data=/storage/emulated/0/Movies/الآلة/img2 absolute - 01-01.jpg.mp4, date_added=1798798681 ; Row: 2 _id=1000000027, _data=/storage/emulated/0/Movies/الآلة/صورة - 01-01.png.mp4, date_added=1798798587
-D4-NEWEST /storage/emulated/0/Movies/الآلة/test photo page - 01-01.png.mp4 ts=1798798776 start=1798798509
-D4-SAVED /storage/emulated/0/Movies/الآلة/test photo page - 01-01.png.mp4 (added 1798798776)
-D4-SIZE -rwxrwx--- 1 u0_a73 media_rw 3660 2027-01-01 10:19 /storage/emulated/0/Movies/الآلة/test photo page - 01-01.png.mp4
-D4-LS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:14 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 56 ; -rw-rw---- 1 u0_a73 media_rw 57344 2027-01-01 10:20 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:19 الآلة ;  ; /sdcard/Pictures: ; total 1920 ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed3.png
---- ALL TAGS DUMP
-TAGS-ALL >>>
+D4-TAGS >>>
 --------- beginning of main
-01-01 10:21:10.701  2495  4273 D vaultx-link: http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid
-01-01 10:21:10.701  2495  4273 D vaultx-link: page: http://127.0.0.1:8080/vid body=571
-01-01 10:21:10.703  2495  4273 D vaultx-page: page media: test video page
-01-01 10:21:10.703  2495  4273 D vaultx-link: title: test video page
-01-01 10:21:10.703  2495  4273 D vaultx-link: candidates: 2 (videos 2, others 2)
-TAGS-ALL <<<
---- FULL LS
-LS-ALL /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:14 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 60 ; -rw-rw---- 1 u0_a73 media_rw 61440 2027-01-01 10:21 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:19 الآلة ;  ; /sdcard/Movies/الآلة: ; total 28 ; -rwxrwx--- 1 u0_a73 media_rw 16858 2027-01-01 10:18 img2 absolute - 01-01.jpg.mp4 ; -rwxrwx--- 1 u0_a73 media_rw  3660 2027-01-01 10:19 test photo page - 01-01.png.mp4 ; -rwxrwx--- 1 u0_a73 media_rw  3660 2027-01-01 10:16 صورة - 01-01.png.mp4 ;  ; /sdcard/Pictures: ; total 1920 ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 653938 2027-01-01 10:14 seed3.png
+01-01 10:40:40.627  2483  4412 D vaultx-link: http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid
+01-01 10:40:40.627  2483  4412 D vaultx-link: page: http://127.0.0.1:8080/vid body=571
+01-01 10:40:40.629  2483  4412 D vaultx-page: page media: test video page
+01-01 10:40:40.629  2483  4412 D vaultx-link: title: test video page
+01-01 10:40:40.629  2483  4412 D vaultx-link: candidates: 1 (videos 1, others 1)
+01-01 10:40:40.637  2483  4412 D vaultx-link: saveResolved: hls=false picture=false target=http://127.0.0.1:8080/vid.mp4
+01-01 10:40:40.646  2483  4414 D vaultx-save: downloaded 27318 bytes to /storage/emulated/0/Android/data/top.niunaijun.blackboxa32.v2/files/vaultx-1798800040644.part
+01-01 10:40:40.654  2483  4414 D vaultx-save: saved via MediaStore: test video page - 01-01.mp4 (27318)
+01-01 10:40:40.655  2483  4414 D vaultx-save: saved: اتحفظ في Download/test video page - 01-01.mp4 (27 كيلو)
+D4-TAGS <<<
+D4-SAVERESOLVED 01-01 10:40:40.637 D/vaultx-link( 2483): saveResolved: hls=false picture=false target=http://127.0.0.1:8080/vid.mp4
+D4-EXC 01-01 10:40:40.662 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/Download/test video page - 01-01.mp4 ; 01-01 10:41:18.012 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png ; 01-01 10:41:18.013 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png ; 01-01 10:41:18.069 W/MediaProvider( 1254): java.io.IOException: Failed to update quota type for /storage/emulated/0/.ci/D4-after.png
+D4-IMG-ROWS Row: 0 _id=1000000031, _data=/storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png, date_added=1798799943, mime_type=image/png ; Row: 1 _id=1000000029, _data=/storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg, date_added=1798799845, mime_type=image/jpeg ; Row: 2 _id=1000000027, _data=/storage/emulated/0/Pictures/الآلة/صورة - 01-01.png, date_added=1798799748, mime_type=image/png ; Row: 3 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798799657, mime_type=image/png ; Row: 4 _id=1000000020, _data=/storage/emulated/0/Pictures/seed3.png, date_added=1798799657, mime_type=image/png
+D4-VID-ROWS Row: 0 _id=1000000033, _data=/storage/emulated/0/Download/test video page - 01-01.mp4, date_added=1798800040, mime_type=video/mp4
+D4-DIRS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 10:34 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 88 ; -rwxrwx--- 1 u0_a73 media_rw 27318 2027-01-01 10:40 test video page - 01-01.mp4 ; -rw-rw---- 1 u0_a73 media_rw 57344 2027-01-01 10:40 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 0 ;  ; /sdcard/Pictures: ; total 1924 ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 654405 2027-01-01 10:34 seed3.png ; drwxrws--- 2 u0_a73 media_rw   4096 2027-01-01 10:39 الآلة ;  ; /sdcard/Pictures/الآلة: ; total 28 ; -rwxrwx--- 1 u0_a73 media_rw 16858 2027-01-01 10:37 img2 absolute - 01-01.jpg ; -rwxrwx--- 1 u0_a73 media_rw  3660 2027-01-01 10:39 test photo page - 01-01.png ; -rwxrwx--- 1 u0_a73 media_rw  3660 2027-01-01 10:35 صورة - 01-01.png
+MEDIA-IMAGES Row: 0 _id=1000000031, _data=/storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png, date_added=1798799943 ; Row: 1 _id=1000000029, _data=/storage/emulated/0/Pictures/الآلة/img2 absolute - 01-01.jpg, date_added=1798799845 ; Row: 2 _id=1000000027, _data=/storage/emulated/0/Pictures/الآلة/صورة - 01-01.png, date_added=1798799748
+D4-NEW-IMAGE /storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png (added 1798799943)
+BRIGHT /storage/emulated/0/Pictures/الآلة/test photo page - 01-01.png = 131
+MEDIA-VIDEO Row: 0 _id=1000000033, _data=/storage/emulated/0/Download/test video page - 01-01.mp4, date_added=1798800040
+D4-NEW-VIDEO /storage/emulated/0/Download/test video page - 01-01.mp4 (added 1798800040)
+D4-VID-SIZE -rwxrwx--- 1 u0_a73 media_rw 27318 2027-01-01 10:40 /storage/emulated/0/Download/test video page - 01-01.mp4
 --- EXIT INFO
 EXIT-INFO ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
 CRASH: none
 SHOT 99-final
 --- FAILS: none
-### END 2027-01-01T10:21:23Z
+### END 2027-01-01T10:41:26Z
