@@ -1,8 +1,8 @@
-01-01 09:42:12.780 D/vaultx-link( 2505): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid
-01-01 09:42:12.780 D/vaultx-link( 2505): page: http://127.0.0.1:8080/vid body=571
-01-01 09:42:12.783 D/vaultx-page( 2505): page media: test video page
-01-01 09:42:12.783 D/vaultx-link( 2505): title: test video page
-01-01 09:42:12.783 D/vaultx-link( 2505): candidates: 1 (videos 1, others 1)
-01-01 09:42:12.800 D/vaultx-save( 2505): downloaded 27318 bytes to /storage/emulated/0/Android/data/top.niunaijun.blackboxa32.v2/files/vaultx-1798796532798.part
-01-01 09:42:12.807 D/vaultx-save( 2505): saved via MediaStore: test video page - 01-01.mp4 (27318)
-01-01 09:42:12.807 D/vaultx-save( 2505): saved: اتحفظ في Download/test video page - 01-01.mp4 (27 كيلو)
+01-01 10:00:33.244 D/vaultx-link( 2492): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid
+01-01 10:00:33.244 D/vaultx-link( 2492): page: http://127.0.0.1:8080/vid body=571
+01-01 10:00:33.247 D/vaultx-page( 2492): page media: test video page
+01-01 10:00:33.247 D/vaultx-link( 2492): title: test video page
+01-01 10:00:33.247 D/vaultx-link( 2492): candidates: 1 (videos 1, others 1)
+01-01 10:00:33.264 D/vaultx-save( 2492): downloaded 27318 bytes to /storage/emulated/0/Android/data/top.niunaijun.blackboxa32.v2/files/vaultx-1798797633263.part
+01-01 10:00:33.270 D/vaultx-save( 2492): saved via MediaStore: test video page - 01-01.mp4 (27318)
+01-01 10:00:33.270 D/vaultx-save( 2492): saved: اتحفظ في Download/test video page - 01-01.mp4 (27 كيلو)
