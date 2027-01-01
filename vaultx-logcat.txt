@@ -1,58 +1,99 @@
-12-30 23:04:47.924 D/vaultx-launch( 2562): launchApk pkg=top.niunaijun.blackboxa32.v2
-12-30 23:04:47.927 D/vaultx-codec( 2582): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
-12-30 23:04:47.927 D/vaultx-codec( 2582): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
-12-30 23:04:47.927 D/vaultx-launch( 2562): launch intent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=top.niunaijun.blackboxa32.v2 cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity } component=ComponentInfo{top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity} pkg=top.niunaijun.blackboxa32.v2
-12-30 23:04:47.941 D/vaultx-codec( 2582): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
-12-30 23:04:47.941 D/vaultx-codec( 2582): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
-12-30 23:04:47.970 D/vaultx-codec( 3236): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
-12-30 23:04:47.970 D/vaultx-codec( 3236): prepare: ready at /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex (196000 bytes)
-12-30 23:04:47.970 D/vaultx-crash( 3236): crash handler installed
-12-30 23:04:47.970 D/vaultx-media( 3236): 23:04:47 [top.niunaijun.blackboxa32.v2:p0] == install: بدء تركيب الهوكس (sdk 33)
-12-30 23:04:47.971 D/vaultx-media( 3236): pine init failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.971 D/vaultx-media( 3236): hook setDataSource/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.972 D/vaultx-media( 3236): hook setDataSource/2 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.972 D/vaultx-media( 3236): hook setDataSource/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.972 D/vaultx-media( 3236): hook start/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.972 D/vaultx-media( 3236): hook stop/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.973 D/vaultx-media( 3236): hook reset/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.973 D/vaultx-media( 3236): hook release/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.973 D/vaultx-media( 3236): hook openConnection/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.973 D/vaultx-media( 3236): okhttp not hooked: java.lang.ClassNotFoundException: okhttp3.Request$Builder
-12-30 23:04:47.973 D/vaultx-media( 3236): okhttp url hook skipped: java.lang.ClassNotFoundException: okhttp3.Request$Builder
-12-30 23:04:47.973 D/vaultx-media( 3236): mediaitem hook skipped: com.google.android.exoplayer2.MediaItem java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem
-12-30 23:04:47.973 D/vaultx-media( 3236): mediaitem hook skipped: androidx.media3.common.MediaItem java.lang.ClassNotFoundException: androidx.media3.common.MediaItem
-12-30 23:04:47.973 D/vaultx-media( 3236): builder hook skipped: com.google.android.exoplayer2.MediaItem$Builder java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem$Builder
-12-30 23:04:47.973 D/vaultx-media( 3236): builder hook skipped: androidx.media3.common.MediaItem$Builder java.lang.ClassNotFoundException: androidx.media3.common.MediaItem$Builder
-12-30 23:04:47.974 D/vaultx-media( 3236): datasource hook skipped: com.google.android.exoplayer2.upstream.DefaultHttpDataSource java.lang.ClassNotFoundException: com.google.android.exoplayer2.upstream.DefaultHttpDataSource
-12-30 23:04:47.974 D/vaultx-media( 3236): datasource hook skipped: androidx.media3.datasource.DefaultHttpDataSource java.lang.ClassNotFoundException: androidx.media3.datasource.DefaultHttpDataSource
-12-30 23:04:47.974 D/vaultx-media( 3236): hook setDataSource/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.974 D/vaultx-media( 3236): hook setWebViewClient/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.974 D/vaultx-media( 3236): hook setWebChromeClient/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.975 D/vaultx-media( 3236): hook onResume/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.975 D/vaultx-media( 3236): hook onRequestPermissionsResult/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.975 D/vaultx-media( 3236): hook onActivityResult/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.975 D/vaultx-media( 3236): hook onStop/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.976 D/vaultx-media( 3236): hook onPause/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.976 D/vaultx-media( 3236): hook onDestroy/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.976 D/vaultx-media( 3236): hook openInputStream/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:47.976 D/vaultx-media( 3236): 23:04:47 [top.niunaijun.blackboxa32.v2:p0] == هوك قراءة الملفات (content://) اتركب
-12-30 23:04:47.976 D/vaultx-media( 3236): installed
-12-30 23:04:47.976 D/vaultx-media( 3236): 23:04:47 [top.niunaijun.blackboxa32.v2:p0] == install: خلص — الهوكس اتركبت
-12-30 23:04:48.066 D/vaultx-crash( 3236): crash saved to /data/user/0/top.niunaijun.blackboxa32.v2/files/crash/crash-20261230-230448.txt
-12-30 23:04:48.066 D/vaultx-media( 3236): 23:04:48 [top.niunaijun.blackboxa32.v2:p0] UNCAUGHT main pid=3236
-12-30 23:04:48.066 D/vaultx-media( 3236): java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~P8UwCdlKLN0LbvMdeBilXw==/top.niunaijun.blackboxa32.v2-_F1lzKN_DooN9-NaGCY-Bg==/lib/arm/libblackbox.so" is for EM_ARM (40) instead of EM_386 (3)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at java.lang.Runtime.loadLibrary0(Runtime.java:1077)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at java.lang.Runtime.loadLibrary0(Runtime.java:998)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at java.lang.System.loadLibrary(System.java:1661)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.core.NativeCore.<clinit>(NativeCore.java:31)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.app.BActivityThread.handleBindApplication(BActivityThread.java:364)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.app.BActivityThread.bindApplication(BActivityThread.java:316)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleLaunchActivity(HCallbackProxy.java:173)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at top.niunaijun.blackbox.fake.service.HCallbackProxy.handleMessage(HCallbackProxy.java:82)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at android.os.Handler.dispatchMessage(Handler.java:102)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at android.os.Looper.loopOnce(Looper.java:201)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at android.os.Looper.loop(Looper.java:288)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at android.app.ActivityThread.main(ActivityThread.java:7918)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at java.lang.reflect.Method.invoke(Native Method)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
-12-30 23:04:48.066 D/vaultx-media( 3236): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+01-01 09:13:24.871 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:13:24.871 D/vaultx-codec( 2530): prepare: ready at /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex (196000 bytes)
+01-01 09:13:24.871 D/vaultx-crash( 2530): crash handler installed
+01-01 09:13:24.872 D/vaultx-media( 2530): pine init failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.872 D/vaultx-media( 2530): hook setDataSource/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.873 D/vaultx-media( 2530): hook setDataSource/2 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.873 D/vaultx-media( 2530): hook setDataSource/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.873 D/vaultx-media( 2530): hook start/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.873 D/vaultx-media( 2530): hook stop/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.874 D/vaultx-media( 2530): hook reset/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.874 D/vaultx-media( 2530): hook release/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.874 D/vaultx-media( 2530): hook openConnection/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.874 D/vaultx-media( 2530): okhttp not hooked: java.lang.ClassNotFoundException: okhttp3.Request$Builder
+01-01 09:13:24.874 D/vaultx-media( 2530): okhttp url hook skipped: java.lang.ClassNotFoundException: okhttp3.Request$Builder
+01-01 09:13:24.874 D/vaultx-media( 2530): mediaitem hook skipped: com.google.android.exoplayer2.MediaItem java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem
+01-01 09:13:24.874 D/vaultx-media( 2530): mediaitem hook skipped: androidx.media3.common.MediaItem java.lang.ClassNotFoundException: androidx.media3.common.MediaItem
+01-01 09:13:24.874 D/vaultx-media( 2530): builder hook skipped: com.google.android.exoplayer2.MediaItem$Builder java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem$Builder
+01-01 09:13:24.874 D/vaultx-media( 2530): builder hook skipped: androidx.media3.common.MediaItem$Builder java.lang.ClassNotFoundException: androidx.media3.common.MediaItem$Builder
+01-01 09:13:24.875 D/vaultx-media( 2530): datasource hook skipped: com.google.android.exoplayer2.upstream.DefaultHttpDataSource java.lang.ClassNotFoundException: com.google.android.exoplayer2.upstream.DefaultHttpDataSource
+01-01 09:13:24.875 D/vaultx-media( 2530): datasource hook skipped: androidx.media3.datasource.DefaultHttpDataSource java.lang.ClassNotFoundException: androidx.media3.datasource.DefaultHttpDataSource
+01-01 09:13:24.875 D/vaultx-media( 2530): hook setDataSource/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.875 D/vaultx-media( 2530): hook setWebViewClient/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.875 D/vaultx-media( 2530): hook setWebChromeClient/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.876 D/vaultx-media( 2530): hook onResume/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.876 D/vaultx-media( 2530): hook onRequestPermissionsResult/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.876 D/vaultx-media( 2530): hook onStop/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.876 D/vaultx-media( 2530): hook onPause/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.876 D/vaultx-media( 2530): hook onDestroy/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:13:24.876 D/vaultx-media( 2530): installed
+01-01 09:14:22.717 D/vaultx-order( 2508): sort -> (saved 0, users 0)
+01-01 09:14:22.717 D/vaultx-order( 2508): saved order: 
+01-01 09:14:22.720 D/vaultx-index( 2508): page callback registered
+01-01 09:14:38.057 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:14:38.068 D/vaultx-codec( 2530): codec apk built at /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk (100355 bytes)
+01-01 09:14:38.068 D/vaultx-codec( 2530): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-01 09:14:38.094 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:14:38.094 D/vaultx-codec( 2530): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-01 09:14:38.097 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:14:38.097 D/vaultx-codec( 2530): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-01 09:14:54.650 D/vaultx-launch( 2508): launchApk pkg=top.niunaijun.blackboxa32.v2
+01-01 09:14:54.652 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:14:54.652 D/vaultx-codec( 2530): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-01 09:14:54.652 D/vaultx-launch( 2508): launch intent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=top.niunaijun.blackboxa32.v2 cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity } component=ComponentInfo{top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity} pkg=top.niunaijun.blackboxa32.v2
+01-01 09:14:54.660 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:14:54.661 D/vaultx-codec( 2530): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-01 09:14:54.688 D/vaultx-codec( 3096): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:14:54.688 D/vaultx-codec( 3096): prepare: ready at /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex (196000 bytes)
+01-01 09:14:54.688 D/vaultx-crash( 3096): crash handler installed
+01-01 09:14:54.688 D/vaultx-media( 3096): pine init failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.689 D/vaultx-media( 3096): hook setDataSource/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.689 D/vaultx-media( 3096): hook setDataSource/2 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.689 D/vaultx-media( 3096): hook setDataSource/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.689 D/vaultx-media( 3096): hook start/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.690 D/vaultx-media( 3096): hook stop/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.690 D/vaultx-media( 3096): hook reset/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.690 D/vaultx-media( 3096): hook release/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.690 D/vaultx-media( 3096): hook openConnection/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.690 D/vaultx-media( 3096): okhttp not hooked: java.lang.ClassNotFoundException: okhttp3.Request$Builder
+01-01 09:14:54.690 D/vaultx-media( 3096): okhttp url hook skipped: java.lang.ClassNotFoundException: okhttp3.Request$Builder
+01-01 09:14:54.690 D/vaultx-media( 3096): mediaitem hook skipped: com.google.android.exoplayer2.MediaItem java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem
+01-01 09:14:54.690 D/vaultx-media( 3096): mediaitem hook skipped: androidx.media3.common.MediaItem java.lang.ClassNotFoundException: androidx.media3.common.MediaItem
+01-01 09:14:54.690 D/vaultx-media( 3096): builder hook skipped: com.google.android.exoplayer2.MediaItem$Builder java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem$Builder
+01-01 09:14:54.690 D/vaultx-media( 3096): builder hook skipped: androidx.media3.common.MediaItem$Builder java.lang.ClassNotFoundException: androidx.media3.common.MediaItem$Builder
+01-01 09:14:54.690 D/vaultx-media( 3096): datasource hook skipped: com.google.android.exoplayer2.upstream.DefaultHttpDataSource java.lang.ClassNotFoundException: com.google.android.exoplayer2.upstream.DefaultHttpDataSource
+01-01 09:14:54.690 D/vaultx-media( 3096): datasource hook skipped: androidx.media3.datasource.DefaultHttpDataSource java.lang.ClassNotFoundException: androidx.media3.datasource.DefaultHttpDataSource
+01-01 09:14:54.691 D/vaultx-media( 3096): hook setDataSource/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.691 D/vaultx-media( 3096): hook setWebViewClient/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.691 D/vaultx-media( 3096): hook setWebChromeClient/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.691 D/vaultx-media( 3096): hook onResume/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.692 D/vaultx-media( 3096): hook onRequestPermissionsResult/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.692 D/vaultx-media( 3096): hook onStop/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.692 D/vaultx-media( 3096): hook onPause/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.692 D/vaultx-media( 3096): hook onDestroy/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~75oaE905v1aP9olp2wGB0w==/top.niunaijun.blackboxa32.v2-KivebEOsFeePE2eNrdMDLQ==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3)
+01-01 09:14:54.692 D/vaultx-media( 3096): installed
+01-01 09:14:54.767 D/vaultx-crash( 3096): crash saved to /data/user/0/top.niunaijun.blackboxa32.v2/files/crash/crash-20270101-091454.txt
+01-01 09:15:39.840 D/vaultx-order( 2508): sort -> 0 (saved 0, users 1)
+01-01 09:15:39.840 D/vaultx-order( 2508): saved order: 0@0
+01-01 09:15:39.901 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:15:39.901 D/vaultx-codec( 2530): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-01 09:15:39.902 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:15:39.902 D/vaultx-codec( 2530): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-01 09:16:08.945 D/vaultx-link( 2508): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/img
+01-01 09:16:08.945 D/vaultx-link( 2508): page: http://127.0.0.1:8080/img body=388
+01-01 09:16:08.945 D/vaultx-link( 2508): title: test photo page
+01-01 09:16:08.949 D/vaultx-link( 2508): candidates: 0 (videos 0, others 1)
+01-01 09:17:54.440 D/vaultx-order( 2508): sort -> 0 (saved 1, users 1)
+01-01 09:17:54.440 D/vaultx-order( 2508): saved order: 0@0
+01-01 09:17:54.501 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:17:54.501 D/vaultx-codec( 2530): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-01 09:17:54.503 D/vaultx-codec( 2530): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-01 09:17:54.503 D/vaultx-codec( 2530): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-01 09:18:23.435 D/vaultx-link( 2508): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid
+01-01 09:18:23.435 D/vaultx-link( 2508): page: http://127.0.0.1:8080/vid body=571
+01-01 09:18:23.437 D/vaultx-page( 2508): page media: test video page
+01-01 09:18:23.437 D/vaultx-link( 2508): title: test video page
+01-01 09:18:23.437 D/vaultx-link( 2508): candidates: 1 (videos 1, others 1)
+01-01 09:18:23.452 D/vaultx-save( 2508): downloaded 27318 bytes to /storage/emulated/0/Android/data/top.niunaijun.blackboxa32.v2/files/vaultx-1798795103451.part
+01-01 09:18:23.457 D/vaultx-save( 2508): saved via MediaStore: test video page - 01-01.mp4 (27318)
+01-01 09:18:23.457 D/vaultx-save( 2508): saved: اتحفظ في Download/test video page - 01-01.mp4 (27 كيلو)
