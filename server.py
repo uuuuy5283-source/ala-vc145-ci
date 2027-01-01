@@ -11,6 +11,11 @@ PAGE_IMG = """<!doctype html><html><head><meta charset="utf-8"><title>test photo
 <p>this page has one big image</p>
 </body></html>"""
 
+PAGE_IMG2 = """<!doctype html><html><head><meta charset="utf-8"><title>img2 absolute</title></head>
+<body style="background:#fff"><h2>img2</h2>
+<img src="http://127.0.0.1:8080/pic2.jpg" width="600">
+</body></html>"""
+
 PAGE_VID = """<!doctype html><html><head><meta charset="utf-8"><title>test video page</title>
 <meta property="og:title" content="test video page">
 <meta property="og:video" content="http://127.0.0.1:8080/vid.mp4">
@@ -31,10 +36,14 @@ class H(http.server.BaseHTTPRequestHandler):
         p = self.path.split("?")[0]
         if p in ("/", "/img", "/a"):
             self._send(200, "text/html; charset=utf-8", PAGE_IMG.encode())
+        elif p == "/img2":
+            self._send(200, "text/html; charset=utf-8", PAGE_IMG2.encode())
         elif p in ("/vid", "/b"):
             self._send(200, "text/html; charset=utf-8", PAGE_VID.encode())
         elif p == "/pic.png":
             self._file("pic.png", "image/png")
+        elif p == "/pic2.jpg":
+            self._file("pic2.jpg", "image/jpeg")
         elif p == "/vid.mp4":
             self._file("vid.mp4", "video/mp4")
         else:
