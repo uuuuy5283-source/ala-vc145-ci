@@ -1,16 +1,15 @@
-### ALA vc148b SAVE-PATH TEST 2027-01-01T09:34:00Z
+### ALA vc149 SAVE TEST 2027-01-01T09:38:56Z
 abilist: x86_64,arm64-v8a,x86,armeabi-v7a,armeabi
-webview: Current WebView package (name, version): (com.android.webview, 125.0.6422.113)
 --- INSTALL
 Performing Streamed Install
 Success
-pkg: versionCode=148 minSdk=21 targetSdk=30
+pkg: versionCode=149 minSdk=21 targetSdk=30
 Starting: Intent { cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity }
 Status: ok
 LaunchState: COLD
 Activity: top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity
-TotalTime: 575
-WaitTime: 576
+TotalTime: 756
+WaitTime: 757
 Complete
 SHOT 01-launch
 DUMP B-first :: Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
@@ -19,3 +18,106 @@ DUMP B-p1 :: Set vault PIN | •••••• | Confirm PIN | SAVE
 TAP[B-pin2] 360,654 :: Confirm PIN
 DUMP B-filled :: Set vault PIN | •••••• | •••••• | SAVE
 TAP[B-save] 360,796 :: SAVE
+DUMP C-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
+TAP[C-key0] 445,918 :: 3
+TAP[C-key1] 275,918 :: 2
+TAP[C-key2] 275,918 :: 2
+TAP[C-key3] 445,918 :: 3
+TAP[C-key4] 445,918 :: 3
+TAP[C-key5] 275,1082 :: 0
+TAP[C-eq] 615,1082 :: =
+C-VAULT-OPEN YES
+DUMP C-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+SHOT 02-vault
+C-VAULT Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+MAIN-PID 2505
+===== IMAGE via تحميل من رابط
+===== LINK P http://127.0.0.1:8080/img
+DUMP P-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+TAP[P-more] 680,104 :: More options
+DUMP P-menu :: Search | Refresh Processes | ترتيب المساحات | تحميل من رابط
+TAP[P-openlink] 516,408 :: تحميل من رابط
+DUMP P-paste :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | https://www.facebook.com/reel/... | افتح في المتصفح | إلغاء | تحميل
+TAP[P-field] 360,625 :: https://www.facebook.com/reel/...
+DUMP P-typed :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | http://127.0.0.1:8080/img | افتح في المتصفح | إلغاء | تحميل
+P-PID 2505
+TAP[P-go] 582,485 :: تحميل
+P-TAPPED
+P-P0 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+P-P1 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+P-P2 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+P-P3 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+P-P4 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+P-P5 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+P-P6 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+P-P7 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+P-P8 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+P-P9 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+SHOT P-after
+P-TAGS(vaultx-screensave/vaultx-player) >>>
+(empty)
+P-TAGS <<<
+P-GREP 01-01 09:40:13.961 D/vaultx-link( 2505): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/img ; 01-01 09:40:13.961 D/vaultx-link( 2505): page: http://127.0.0.1:8080/img body=388 ; 01-01 09:40:13.961 D/vaultx-link( 2505): title: test photo page ; 01-01 09:40:13.971 D/vaultx-link( 2505): candidates: 0 (videos 0, others 1) ; 01-01 09:40:14.149 W/cr_AWNetworkFetcherTask( 3056): IOException during downloadToFile. ; 01-01 09:40:14.149 W/cr_AWNetworkFetcherTask( 3056): java.io.IOException: Cleartext HTTP traffic to edgedl.me.gvt1.com not permitted ; 01-01 09:41:15.380 W/MediaProvider( 1261): java.io.IOException: Failed to update quota type for /storage/emulated/0/s.png
+P-PIDLOG --------- beginning of main ; 01-01 09:40:13.845 I/WebViewFactory( 2505): Loading com.android.webview version 125.0.6422.113 (code 642211307) ; 01-01 09:40:13.846 D/OpenGLRenderer( 2505): endAllActiveAnimators on 0xb6ca8920 (RippleDrawable) with handle 0xc0003510 ; 01-01 09:40:13.847 D/nativeloader( 2505): classloader namespace configured for unbundled product apk. library_path=/system/product/app/webview/lib/x86:/system/product/app/webview/webview.apk!/lib/x86:/product/lib:/system/product/lib ; 01-01 09:40:13.856 I/cr_WVCFactoryProvider( 2505): version=125.0.6422.113 (642211307) minSdkVersion=26 isBundle=false multiprocess=true packageId=2 ; 01-01 09:40:13.858 D/CompatibilityChangeReporter( 2505): Compat change id reported: 147798919; UID 10077; state: ENABLED ; 01-01 09:40:13.865 I/cr_LibraryLoader( 2505): Successfully loaded native library ; 01-01 09:40:13.865 I/cr_CachingUmaRecorder( 2505): Flushed 6 samples from 6 histograms, 0 samples were dropped. ; 01-01 09:40:13.915 I/cr_CombinedPProvider( 2505): #registerProvider() provider:WV.G6@34d445e isPolicyCacheEnabled:false policyProvidersSize:0 ; 01-01 09:40:13.915 I/cr_PolicyProvider( 2505): #setManagerAndSource() 0 ; 01-01 09:40:13.922 I/cr_CombinedPProvider( 2505): #linkNativeInternal() 1 ; 01-01 09:40:13.922 D/CompatibilityChangeReporter( 2505): Compat change id reported: 183155436; UID 10077; state: DISABLED ; 01-01 09:40:13.922 I/cr_AppResProvider( 2505): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL] ; 01-01 09:40:13.922 I/cr_PolicyProvider( 2505): #notifySettingsAvailable() 0 ; 01-01 09:40:13.922 I/cr_CombinedPProvider( 2505): #onSettingsAvailable() 0 ; 01-01 09:40:13.922 I/cr_CombinedPProvider( 2505): #flushPolicies() ; 01-01 09:40:13.945 E/chromium( 2505): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/top.niunaijun.blackboxa32.v2/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2) ; 01-01 09:40:13.945 E/chromium( 2505): [ERROR:simple_index_file.cc(
+MEDIA-IMAGES Row: 0 _id=1000000022, _data=/storage/emulated/0/s.png, date_added=1798796341 ; Row: 1 _id=1000000020, _data=/storage/emulated/0/Pictures/seed3.png, date_added=1798796322 ; Row: 2 _id=1000000019, _data=/storage/emulated/0/Pictures/seed2.png, date_added=1798796321
+P-NEWEST /storage/emulated/0/s.png ts=1798796341 start=1798796336
+P-SAVED /storage/emulated/0/s.png (added 1798796341)
+BRIGHT /storage/emulated/0/s.png = 230
+P-SIZE -rw-rw---- 1 u0_a73 media_rw 53506 2027-01-01 09:41 /storage/emulated/0/s.png
+P-LS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 09:38 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 36 ; -rw-rw---- 1 u0_a73 media_rw 36864 2027-01-01 09:40 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 0 ;  ; /sdcard/Pictures: ; total 1920 ; -rw-rw---- 1 u0_a73 media_rw 653309 2027-01-01 09:38 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 654682 2027-01-01 09:38 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 654682 2027-01-01 09:38 seed3.png
+DUMP P2-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
+TAP[P2-key0] 445,918 :: 3
+TAP[P2-key1] 275,918 :: 2
+TAP[P2-key2] 275,918 :: 2
+TAP[P2-key3] 445,918 :: 3
+TAP[P2-key4] 445,918 :: 3
+TAP[P2-key5] 275,1082 :: 0
+TAP[P2-eq] 615,1082 :: =
+P2-VAULT-OPEN YES
+DUMP P2-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+===== VIDEO via تحميل من رابط
+===== LINK V http://127.0.0.1:8080/vid
+DUMP V-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+TAP[V-more] 680,104 :: More options
+DUMP V-menu :: Search | Refresh Processes | ترتيب المساحات | تحميل من رابط
+TAP[V-openlink] 516,408 :: تحميل من رابط
+DUMP V-paste :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | https://www.facebook.com/reel/... | افتح في المتصفح | إلغاء | تحميل
+TAP[V-field] 360,625 :: https://www.facebook.com/reel/...
+DUMP V-typed :: تحميل من رابط | الصق رابط الفيديو هنا (فيسبوك أو أي تطبيق تاني) | http://127.0.0.1:8080/vid | افتح في المتصفح | إلغاء | تحميل
+V-PID 2505
+TAP[V-go] 582,485 :: تحميل
+V-TAPPED
+V-P0 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+V-P1 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+V-P2 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+V-P3 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+V-P4 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+V-P5 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+V-P6 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+V-P7 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+V-P8 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+V-P9 :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+SHOT V-after
+V-TAGS(vaultx-screensave/vaultx-player) >>>
+(empty)
+V-TAGS <<<
+V-GREP 01-01 09:42:12.780 D/vaultx-link( 2505): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid ; 01-01 09:42:12.780 D/vaultx-link( 2505): page: http://127.0.0.1:8080/vid body=571 ; 01-01 09:42:12.783 D/vaultx-page( 2505): page media: test video page ; 01-01 09:42:12.783 D/vaultx-link( 2505): title: test video page ; 01-01 09:42:12.783 D/vaultx-link( 2505): candidates: 1 (videos 1, others 1) ; 01-01 09:42:12.800 D/vaultx-save( 2505): downloaded 27318 bytes to /storage/emulated/0/Android/data/top.niunaijun.blackboxa32.v2/files/vaultx-1798796532798.part ; 01-01 09:42:12.807 D/vaultx-save( 2505): saved via MediaStore: test video page - 01-01.mp4 (27318) ; 01-01 09:42:12.807 D/vaultx-save( 2505): saved: اتحفظ في Download/test video page - 01-01.mp4 (27 كيلو) ; 01-01 09:42:12.817 W/MediaProvider( 1261): java.io.IOException: Failed to update quota type for /storage/emulated/0/Download/test video page - 01-01.mp4 ; 01-01 09:42:17.826 D/PickerDbFacade( 1261): android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: media.local_id, media.is_visible (code 2067 SQLITE_CONSTRAINT_UNIQUE) ; 01-01 09:43:14.324 W/MediaProvider( 1261): java.io.IOException: Failed to update quota type for /storage/emulated/0/s.png
+V-PIDLOG --------- beginning of main ; 01-01 09:42:12.778 D/TrafficStats( 2505): tagSocket(83) with statsTag=0xffffffff, statsUid=-1 ; 01-01 09:42:12.779 D/OpenGLRenderer( 2505): endAllActiveAnimators on 0xbf800870 (RippleDrawable) with handle 0xbe1ffdf0 ; 01-01 09:42:12.780 D/vaultx-link( 2505): http 200 ua=Mozilla/5.0  -> http://127.0.0.1:8080/vid ; 01-01 09:42:12.780 D/vaultx-link( 2505): page: http://127.0.0.1:8080/vid body=571 ; 01-01 09:42:12.780 D/TrafficStats( 2505): tagSocket(83) with statsTag=0xffffffff, statsUid=-1 ; 01-01 09:42:12.783 D/vaultx-page( 2505): page media: test video page ; 01-01 09:42:12.783 D/vaultx-link( 2505): title: test video page ; 01-01 09:42:12.783 D/vaultx-link( 2505): candidates: 1 (videos 1, others 1) ; 01-01 09:42:12.783 D/TrafficStats( 2505): tagSocket(83) with statsTag=0xffffffff, statsUid=-1 ; 01-01 09:42:12.787 D/TrafficStats( 2505): tagSocket(83) with statsTag=0xffffffff, statsUid=-1 ; 01-01 09:42:12.797 D/TrafficStats( 2505): tagSocket(83) with statsTag=0xffffffff, statsUid=-1 ; 01-01 09:42:12.800 D/vaultx-save( 2505): downloaded 27318 bytes to /storage/emulated/0/Android/data/top.niunaijun.blackboxa32.v2/files/vaultx-1798796532798.part ; 01-01 09:42:12.807 D/vaultx-save( 2505): saved via MediaStore: test video page - 01-01.mp4 (27318) ; 01-01 09:42:12.807 D/vaultx-save( 2505): saved: اتحفظ في Download/test video page - 01-01.mp4 (27 كيلو) ; 01-01 09:42:12.909 E/ImeBackDispatcher( 2505): Ime callback not found. Ignoring unregisterReceivedCallback. callbackId: 77080356
+MEDIA-VIDEO Row: 0 _id=1000000024, _data=/storage/emulated/0/Download/test video page - 01-01.mp4, date_added=1798796532
+V-NEWEST /storage/emulated/0/Download/test video page - 01-01.mp4 ts=1798796532 start=1798796336
+V-SAVED /storage/emulated/0/Download/test video page - 01-01.mp4 (added 1798796532)
+V-SIZE -rwxrwx--- 1 u0_a73 media_rw 27318 2027-01-01 09:42 /storage/emulated/0/Download/test video page - 01-01.mp4
+V-LS /sdcard/DCIM: ; total 4 ; drwxrws--- 2 u0_a73 media_rw 4096 2027-01-01 09:38 Camera ;  ; /sdcard/DCIM/Camera: ; total 0 ;  ; /sdcard/Download: ; total 68 ; -rwxrwx--- 1 u0_a73 media_rw 27318 2027-01-01 09:42 test video page - 01-01.mp4 ; -rw-rw---- 1 u0_a73 media_rw 40960 2027-01-01 09:41 top.niunaijun.blackboxa32.v2_logcat.txt ;  ; /sdcard/Movies: ; total 0 ;  ; /sdcard/Pictures: ; total 1920 ; -rw-rw---- 1 u0_a73 media_rw 653309 2027-01-01 09:38 seed1.png ; -rw-rw---- 1 u0_a73 media_rw 654682 2027-01-01 09:38 seed2.png ; -rw-rw---- 1 u0_a73 media_rw 654682 2027-01-01 09:38 seed3.png
+--- TAGS FULL DUMP
+TAGS-ALL >>>
+--------- beginning of main
+01-01 09:42:12.800  2505  3557 D vaultx-save: downloaded 27318 bytes to /storage/emulated/0/Android/data/top.niunaijun.blackboxa32.v2/files/vaultx-1798796532798.part
+01-01 09:42:12.807  2505  3557 D vaultx-save: saved via MediaStore: test video page - 01-01.mp4 (27318)
+01-01 09:42:12.807  2505  3557 D vaultx-save: saved: اتحفظ في Download/test video page - 01-01.mp4 (27 كيلو)
+TAGS-ALL <<<
+--- EXIT INFO
+EXIT-INFO ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+CRASH: none
+SHOT 99-final
+--- FAILS: none
+### END 2027-01-01T09:43:15Z
