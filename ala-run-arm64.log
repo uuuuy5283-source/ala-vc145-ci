@@ -1,1 +1,84 @@
-python3: can't open file '/home/runner/work/ala-vc145-ci/ala-vc145-ci/ala_test_v156.py': [Errno 2] No such file or directory
+### ALA vc154 GUEST-DIAG2 2027-01-02T00:57:55Z
+ABILIST arm64-v8a,armeabi-v7a,armeabi
+BRIDGE 0
+--- INSTALL vc154 --abi armeabi-v7a
+Performing Streamed Install
+Success
+pkg versionCode=154 minSdk=21 targetSdk=30
+ABI primaryCpuAbi=armeabi-v7a ;     secondaryCpuAbi=null
+Starting: Intent { cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity }
+Status: ok
+LaunchState: COLD
+Activity: top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity
+TotalTime: 872
+WaitTime: 874
+Complete
+SHOT 01-launch
+DUMP A-first :: Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
+A-SCREEN Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
+DUMP B-first :: Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
+TAP[B-pin1] 360,539 :: PIN (4-8 digits)
+DUMP B-p1 :: Set vault PIN | •••••• | Confirm PIN | SAVE
+TAP[B-pin2] 360,654 :: Confirm PIN
+DUMP B-filled :: Set vault PIN | •••••• | •••••• | SAVE
+TAP[B-save] 360,796 :: SAVE
+DUMP C0-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
+TAP[C0-key0] 105,754 :: 4
+TAP[C0-key1] 105,754 :: 4
+TAP[C0-key2] 275,590 :: 8
+TAP[C0-key3] 105,754 :: 4
+TAP[C0-key4] 445,918 :: 3
+TAP[C0-key5] 445,918 :: 3
+TAP[C0-eq] 615,1082 :: =
+C0-VAULT-OPEN YES
+DUMP C0-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+SHOT 02-vault
+C-VAULT Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+PROCS-BEFORE u0_a77        2368   158 1503192 204448 0                   0 S top.niunaijun.blackboxa32.v2 ; u0_a77        2389   158 1336560  97304 0                   0 S top.niunaijun.blackboxa32.v2:black
+--- import guest
+DUMP I-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
+TAP[I-fab] 616,1080 :: TODO
+DUMP I-picker :: Navigate up | Installed App | CHOOSE | Filter | الآلة ٢ | top.niunaijun.blackboxa32.v2
+SHOT I-picker
+I-ROWS الآلة ٢ | top.niunaijun.blackboxa32
+TAP[I-row] 416,204 :: الآلة ٢
+DUMP I-afterrow :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
+SHOT I-imported
+DUMP I-list :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
+I-LIST Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
+--- launch guest
+DUMP G-vault :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
+TAP[G-tap] 90,308 :: الآلة ٢
+G+3s focus=mCurrentFocus=Window{dadae53 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
+G+3s PROCS u0_a77        2368   158 1484484 187608 0                   0 S top.niunaijun.blackboxa32.v2 ; u0_a77        2389   158 1345656 111620 0                   0 S top.niunaijun.blackboxa32.v2:black ; u0_a77        2921   158 1488720 184884 0                   0 S top.niunaijun.blackboxa32.v2
+G+3s ACT topResumedActivity=ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;     * Hist  #0: ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;       Intent { flg=0x18080000 cmp=top.niunaijun.b
+SHOT G+3
+BRIGHT-LOCAL shots/G+3.png = 34
+G+6s focus=mCurrentFocus=Window{dadae53 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
+G+6s PROCS u0_a77        2368   158 1484484 187608 0                   0 S top.niunaijun.blackboxa32.v2 ; u0_a77        2389   158 1345656 111620 0                   0 S top.niunaijun.blackboxa32.v2:black ; u0_a77        2921   158 1488432 185060 0                   0 S top.niunaijun.blackboxa32.v2
+G+6s ACT topResumedActivity=ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;     * Hist  #0: ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;       Intent { flg=0x18080000 cmp=top.niunaijun.b
+SHOT G+6
+BRIGHT-LOCAL shots/G+6.png = 34
+G+10s focus=mCurrentFocus=Window{dadae53 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
+G+10s PROCS u0_a77        2368   158 1484484 187608 0                   0 S top.niunaijun.blackboxa32.v2 ; u0_a77        2389   158 1345656 111620 0                   0 S top.niunaijun.blackboxa32.v2:black ; u0_a77        2921   158 1488432 185060 0                   0 S top.niunaijun.blackboxa32.v2
+G+10s ACT topResumedActivity=ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;     * Hist  #0: ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;       Intent { flg=0x18080000 cmp=top.niunaijun.b
+SHOT G+10
+BRIGHT-LOCAL shots/G+10.png = 34
+G+15s focus=mCurrentFocus=Window{dadae53 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
+G+15s PROCS u0_a77        2368   158 1484484 187608 0                   0 S top.niunaijun.blackboxa32.v2 ; u0_a77        2389   158 1345656 111620 0                   0 S top.niunaijun.blackboxa32.v2:black ; u0_a77        2921   158 1488432 185060 0                   0 S top.niunaijun.blackboxa32.v2
+G+15s ACT topResumedActivity=ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;     * Hist  #0: ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;       Intent { flg=0x18080000 cmp=top.niunaijun.b
+SHOT G+15
+BRIGHT-LOCAL shots/G+15.png = 34
+G+22s focus=mCurrentFocus=Window{dadae53 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
+G+22s PROCS u0_a77        2368   158 1484484 187608 0                   0 S top.niunaijun.blackboxa32.v2 ; u0_a77        2389   158 1345656 111620 0                   0 S top.niunaijun.blackboxa32.v2:black ; u0_a77        2921   158 1488432 185060 0                   0 S top.niunaijun.blackboxa32.v2
+G+22s ACT topResumedActivity=ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;     * Hist  #0: ActivityRecord{1dfd48c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0} t9} ;       Intent { flg=0x18080000 cmp=top.niunaijun.b
+SHOT G+22
+BRIGHT-LOCAL shots/G+22.png = 34
+G-LOGCAT 01-02 00:59:25.882 D/HookManager( 2921): hook: top.niunaijun.blackbox.fake.service.IWindowManagerProxy@f5d7adc ; 01-02 00:59:25.883 D/HookManager( 2921): hook: top.niunaijun.blackbox.fake.service.libcore.OsStub@de21d47 ; 01-02 00:59:25.883 D/HookManager( 2921): hook: top.niunaijun.blackbox.fake.service.IUserManagerProxy@10dff12 ; 01-02 00:59:25.884 D/HookManager( 2921): hook: top.niunaijun.blackbox.fake.service.IJobServiceProxy@e0f6e3f ; 01-02 00:59:25.884 D/HookManager( 2921): hook: top.niunaijun.blackbox.fake.service.HCallbackProxy@8f893f8 ; 01-02 00:59:25.884 D/HookManager( 2921): hook: top.niunaijun.blackbox.fake.service.IWifiManagerProxy@81ef7a4 ; 01-02 00:59:25.885 D/HookManager( 2921): hook: top.niunaijun.blackbox.fake.service.IStorageStatsManagerProxy@17b990d ; 01-02 00:59:25.886 D/HookManager( 2921): hook: top.niunaijun.blackbox.fake.service.IPermissionManagerProxy@b56b70e ; 01-02 00:59:25.887 D/HookManager( 2921): hook: top.niunaijun.blackbox.fake.service.ILocaleManagerProxy@e9e254b ; 01-02 00:59:25.892 D/BlackBoxCore( 2921): getService: activity_manager, android.os.BinderProxy@c2f351e ; 01-02 00:59:25.892 D/ActivityStack( 2389): ActivityInfo{7584171 top.niunaijun.blackboxa.view.vault.CalculatorActivity}, windowIsTranslucent: false ; 01-02 00:59:25.892 D/BlackBoxCore( 2921): getService: job_manager, android.os.BinderProxy@57cf1ff ; 01-02 00:59:25.892 D/BlackBoxCore( 2921): getService: package_manager, android.os.BinderProxy@228ebcc ; 01-02 00:59:25.893 I/ActivityTaskManager(  232): START u0 {flg=0x18080000 cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyActivity$P0 (has extras)} from uid 10077 ; 01-02 00:59:25.893 D/BlackBoxCore( 2921): getService: storage_manager, android.os.BinderProxy@f0cbe15 ; 01-02 00:59:25.893 D/BlackBoxCore( 2921): getService: user_manager, android.os.BinderProxy@395852a ; 01-02 00:59:25.893 D/BlackBoxCore( 2921): getService: xposed_manager, android.os.BinderProxy@db8af1b ; 01-02 00:59:25.893 D/BlackBoxCore( 2921): getService: account_manager, android.os.BinderProxy@6def8b8 ; 01-02 00:59:25.893 D/BlackBoxCore( 2921): getService: location_manager, android.os.BinderProxy@3082691 ; 01-02 00:59:25.894 D/BlackBoxCore( 2921): getService: notification_manager, android.os.BinderProxy@b5ec9f6 ; 01-02 00:59:25.894 D/PackageManagerStub( 2921): BBX-HIDE: system-app flag for top.niunaijun.blackboxa32.v2 ; 01-02 00:59:25.895 V/SplashScreenExceptionList(  232): SplashScreen checking exception for package top.niunaijun.blackboxa32.v2 (target sdk:30) -> false ; 01-02 00:59:25.901 D/ProxyActivityRecord( 2921): create: token=7a7ea588-1530-4e21-a719-04e7d22a7f04 stashHit=true target=ComponentInfo{top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity} ; 01-02 00:59:25.907 D/IStorageManagerProxy( 2921): getVolumeList args=[0, top.niunaijun.blackboxa32.v2, 256] proxied=1 real=1 ; 01-02 00:59:25.908 E/vold    (   32): Failed to set project id on /data/media/0/Android/data/top.niunaijun.blackboxa32.v2/: Operation not supported on transport endpoint ; 01-02 00:59:25.908 E/vold    (   32): Failed to set project id on /data/media/0/Android/data/top.niunaijun.blackboxa32.v2/cache/: Operation not supported on transport endpoint ; 01-02 00:59:25.909 E/vold    (   32): Failed to set project id on /data/media/0/Android/data/top.niunaijun.blackboxa32.v2/: Operation not supported on transport endpoint ; 01-02 00:59:25.909 E/vold    (   32): Failed to set project id on /data/media/0/Android/
+G-CRASH none
+--- EXIT INFO
+EXIT-INFO ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+CRASH: none
+SHOT 99-final
+--- FAILS: none
+### END 2027-01-02T00:59:50Z

@@ -1,0 +1,47 @@
+01-02 00:59:25.775 D/vaultx-launch( 2368): launchApk pkg=top.niunaijun.blackboxa32.v2
+01-02 00:59:25.777 D/vaultx-codec( 2389): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-02 00:59:25.777 D/vaultx-codec( 2389): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-02 00:59:25.777 D/vaultx-launch( 2368): launch intent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=top.niunaijun.blackboxa32.v2 cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity } component=ComponentInfo{top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity} pkg=top.niunaijun.blackboxa32.v2
+01-02 00:59:25.789 D/vaultx-codec( 2389): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-02 00:59:25.790 D/vaultx-codec( 2389): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-02 00:59:25.822 D/vaultx-codec( 2921): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-02 00:59:25.822 D/vaultx-codec( 2921): prepare: ready at /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex (196000 bytes)
+01-02 00:59:25.822 D/vaultx-crash( 2921): crash handler installed
+01-02 00:59:25.825 D/vaultx-media( 2921): pine ready
+01-02 00:59:25.826 D/vaultx-media( 2921): hooked android.media.MediaPlayer.setDataSource/1
+01-02 00:59:25.826 D/vaultx-media( 2921): hooked android.media.MediaPlayer.setDataSource/2
+01-02 00:59:25.826 D/vaultx-media( 2921): hooked android.media.MediaPlayer.setDataSource/3
+01-02 00:59:25.826 D/vaultx-media( 2921): hooked android.media.MediaPlayer.start/0
+01-02 00:59:25.826 D/vaultx-media( 2921): hooked android.media.MediaPlayer.stop/0
+01-02 00:59:25.826 D/vaultx-media( 2921): hooked android.media.MediaPlayer.reset/0
+01-02 00:59:25.826 D/vaultx-media( 2921): hooked android.media.MediaPlayer.release/0
+01-02 00:59:25.827 D/vaultx-media( 2921): hooked java.net.URL.openConnection/0
+01-02 00:59:25.827 D/vaultx-media( 2921): okhttp not hooked: java.lang.ClassNotFoundException: okhttp3.Request$Builder
+01-02 00:59:25.827 D/vaultx-media( 2921): okhttp url hook skipped: java.lang.ClassNotFoundException: okhttp3.Request$Builder
+01-02 00:59:25.827 D/vaultx-media( 2921): mediaitem hook skipped: com.google.android.exoplayer2.MediaItem java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem
+01-02 00:59:25.827 D/vaultx-media( 2921): mediaitem hook skipped: androidx.media3.common.MediaItem java.lang.ClassNotFoundException: androidx.media3.common.MediaItem
+01-02 00:59:25.827 D/vaultx-media( 2921): builder hook skipped: com.google.android.exoplayer2.MediaItem$Builder java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem$Builder
+01-02 00:59:25.827 D/vaultx-media( 2921): builder hook skipped: androidx.media3.common.MediaItem$Builder java.lang.ClassNotFoundException: androidx.media3.common.MediaItem$Builder
+01-02 00:59:25.827 D/vaultx-media( 2921): datasource hook skipped: com.google.android.exoplayer2.upstream.DefaultHttpDataSource java.lang.ClassNotFoundException: com.google.android.exoplayer2.upstream.DefaultHttpDataSource
+01-02 00:59:25.827 D/vaultx-media( 2921): datasource hook skipped: androidx.media3.datasource.DefaultHttpDataSource java.lang.ClassNotFoundException: androidx.media3.datasource.DefaultHttpDataSource
+01-02 00:59:25.827 D/vaultx-media( 2921): hooked android.media.MediaExtractor.setDataSource/1
+01-02 00:59:25.827 D/vaultx-media( 2921): hooked android.webkit.WebView.setWebViewClient/1
+01-02 00:59:25.828 D/vaultx-media( 2921): hooked android.webkit.WebView.setWebChromeClient/1
+01-02 00:59:25.828 D/vaultx-media( 2921): hooked android.app.Activity.onResume/0
+01-02 00:59:25.828 D/vaultx-media( 2921): hooked android.app.Activity.onRequestPermissionsResult/3
+01-02 00:59:25.828 D/vaultx-media( 2921): hooked android.app.Activity.onStop/0
+01-02 00:59:25.828 D/vaultx-media( 2921): hooked android.app.Activity.onPause/0
+01-02 00:59:25.828 D/vaultx-media( 2921): hooked android.app.Activity.onDestroy/0
+01-02 00:59:25.828 D/vaultx-media( 2921): installed
+01-02 00:59:25.915 D/vaultx-codec( 2921): install pkg=top.niunaijun.blackboxa32.v2 user=0 loader=dalvik.system.PathClassLoader@133530802 parent=java.lang.BootClassLoader@14547612
+01-02 00:59:25.915 D/vaultx-codec( 2921): already visible to top.niunaijun.blackboxa32.v2, nothing to do
+01-02 00:59:25.915 D/vaultx-codec( 2921): appLoader=dalvik.system.PathClassLoader@133530802 injected=null same=false hexLoadable=true
+01-02 00:59:25.920 D/vaultx-codec( 2389): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-02 00:59:25.920 D/vaultx-codec( 2389): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-02 00:59:25.942 D/vaultx-codec( 2389): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-02 00:59:25.942 D/vaultx-codec( 2389): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-02 00:59:25.945 D/vaultx-codec( 2389): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-02 00:59:25.945 D/vaultx-codec( 2389): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-02 00:59:25.947 D/vaultx-codec( 2389): dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex
+01-02 00:59:25.947 D/vaultx-codec( 2389): codec apk for top.niunaijun.blackboxa32.v2 -> /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.apk | sharedLibraryFiles 1->2 | splitSourceDirs=null splitNames=null
+01-02 00:59:30.102 D/vaultx-exit( 2368): stop check superseded — not closing

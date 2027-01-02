@@ -1,0 +1,103 @@
+UNAME Linux runnervm0bzw9 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:19:17 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+ARCH aarch64
+ls: cannot access '/dev/binder*': No such file or directory
+ls: cannot access '/dev/hwbinder*': No such file or directory
+ls: cannot access '/dev/vndbinder*': No such file or directory
+nodev	binder
+binder_linux          249856  0
+=== TRY redroid/redroid:13.0.0-latest extra=[androidboot.use_memfd=1] ===
+PLATFORM linux/arm64
+edeb24d4a82fed0054970017d9dda509257ef16e37c852c38978f64bce361805
+run_rc=0
+  t=5s boot=
+  t=10s boot=
+  t=15s boot=
+  t=20s boot=
+  t=25s boot=
+  t=30s boot=
+  t=35s boot=
+  t=40s boot=
+  t=45s boot=
+  t=50s boot=
+  t=55s boot=
+  t=60s boot=
+INSPECT exit=0 err= started=2027-01-02T00:51:41.326818605Z finished=0001-01-01T00:00:00Z
+--- docker logs begin ---
+--- docker logs end ---
+=== TRY redroid/redroid:14.0.0-latest extra=[androidboot.use_memfd=1] ===
+PLATFORM linux/arm64
+ebecf66b5d339e10f739270caede65c089dc3ce687be9f76163ec7974b7c6da6
+run_rc=0
+  t=5s boot=
+  t=10s boot=
+  t=15s boot=
+  t=20s boot=
+  t=25s boot=
+  t=30s boot=
+  t=35s boot=
+  t=40s boot=
+  t=45s boot=
+  t=50s boot=
+  t=55s boot=
+  t=60s boot=
+INSPECT exit=0 err= started=2027-01-02T00:52:54.39015434Z finished=0001-01-01T00:00:00Z
+--- docker logs begin ---
+--- docker logs end ---
+=== TRY redroid/redroid:15.0.0-latest extra=[androidboot.use_memfd=1] ===
+PLATFORM linux/arm64
+2aefb10146d609c810a7395b288b9d657044a19afd9f3e388a8a1070b6f83f4d
+run_rc=0
+  t=5s boot=
+  t=10s boot=
+  t=15s boot=
+  t=20s boot=
+  t=25s boot=
+  t=30s boot=
+  t=35s boot=
+  t=40s boot=
+  t=45s boot=
+  t=50s boot=
+  t=55s boot=
+  t=60s boot=
+INSPECT exit=0 err= started=2027-01-02T00:54:07.578031325Z finished=0001-01-01T00:00:00Z
+--- docker logs begin ---
+--- docker logs end ---
+=== TRY redroid/redroid:11.0.0-latest extra=[androidboot.use_memfd=1] ===
+PLATFORM linux/arm64
+aa6f09a9bfedf9f891d101fcbbf4a149008615d5fc3970cbc07b71af904fd16f
+run_rc=0
+  t=5s boot=
+  t=10s boot=
+  t=15s boot=
+  t=20s boot=
+  t=25s boot=
+  t=30s boot=
+  t=35s boot=
+  t=40s boot=
+  t=45s boot=
+  t=50s boot=
+  t=55s boot=
+  t=60s boot=
+INSPECT exit=0 err= started=2027-01-02T00:55:20.79466572Z finished=0001-01-01T00:00:00Z
+--- docker logs begin ---
+--- docker logs end ---
+=== TRY redroid/redroid:13.0.0-latest extra=[androidboot.use_memfd=1 --device /dev/binder:/dev/binder] ===
+PLATFORM linux/arm64
+3dd7b8275791a1c16eb516f82f0368b469c892176ce02a6742988c84d2f66322
+run_rc=0
+  t=5s boot=
+  t=10s boot=
+  t=15s boot=
+  t=20s boot=
+  t=25s boot=
+  t=30s boot=
+  t=35s boot=
+  t=40s boot=
+  t=45s boot=
+  t=50s boot=
+  t=55s boot=
+  t=60s boot=
+INSPECT exit=0 err= started=2027-01-02T00:56:21.941246916Z finished=0001-01-01T00:00:00Z
+--- docker logs begin ---
+--- docker logs end ---
+ALL-CONFIGS-FAILED
