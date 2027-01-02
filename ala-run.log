@@ -1,31 +1,17 @@
-### ALA vc152 STARTUP TEST 2027-01-01T12:59:53Z
+### ALA vc153 UPDATE+GUEST TEST 2027-01-02T00:04:47Z
 abilist: x86_64,arm64-v8a,x86,armeabi-v7a,armeabi
---- INSTALL
-Failure [DELETE_FAILED_INTERNAL_ERROR]
+--- PHASE 1: install vc152 base
 Performing Streamed Install
 Success
-pkg: versionCode=152 minSdk=21 targetSdk=30
---- PROVIDERS
-PROVIDERS Registered ContentProviders: ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P10: ;     Provider{33ee801 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P10} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P11: ;     Provider{d5bec94 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P11} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P12: ;     Provider{b1033d top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P12} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P13: ;     Provider{8892732 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P13} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P14: ;     Provider{f031c83 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P14} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P15: ;     Provider{7553e00 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P15} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P16: ;     Provider{c2f9639 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P16} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P17: ;     Provider{91e847e top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P17} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P18: ;     Provider{5d0fddf top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P18} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P19: ;     Provider{d03a2c top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P19} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P20: ;     Provider{46a5cf5 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P20} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P21: ;     Provider{41a6a8a top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P21} ;   top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyContentProvider$P22: ;     Provider{c7198fb top.niunaijun.blackbox
-UPLOAD-PROVIDER top.niunaijun.blackboxa32.v2/vaultx.UploadProvider: ;     Provider{98c3e8c top.niunaijun.blackboxa32.v2/vaultx.UploadProvider} ;   [top.niunaijun.blackboxa32.v2.upload]: ;     Provider{98c3e8c top.niunaijun.blackboxa32.v2/vaultx.UploadProvider}
-COMPONENTS Activity Resolver Table: ;   Full MIME Types: ;       text/html: ;         7bf9024 top.niunaijun.blackboxa32.v2/vaultx.ShareReceiver filter cebdd42 ;           Action: "android.intent.action.SEND" ;           Category: "android.intent.category.DEFAULT" ;           StaticType: "text/html" ; -- ; Receiver Resolver Table: ;   Non-Data Actions: ;       top.niunaijun.blackboxa32.v2.stub_receiver: ;         90115a7 top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyBroadcastReceiver filter 394a54 ;           Action: "top.niunaijun.blackboxa32.v2.stub_receiver" ;       android.intent.action.BOOT_COMPLETED: ;         62b26c1 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.vault.BootReceiver filter 747e66 ; -- ; Service Resolver Table: ;   Non-Data Actions: ;       android.net.VpnService: ;         e026dfd top.niunaijun.blackboxa32.v2/top.niunaijun.blackbox.proxy.ProxyVpnService filter 33a1af2 permission android.permission.BIND_VPN_SERVICE ;           Action: "android.net.VpnService" ;  ; Domain verification status:
---- LAUNCH
+pkg152: versionCode=152 minSdk=21 targetSdk=30
 Starting: Intent { cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity }
 Status: ok
 LaunchState: COLD
 Activity: top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity
-TotalTime: 589
-WaitTime: 592
+TotalTime: 668
+WaitTime: 671
 Complete
-L-T00 focus=mCurrentFocus=Window{2be3cdd u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity}
-L-T02 focus=mCurrentFocus=Window{2be3cdd u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity}
-L-T04 focus=mCurrentFocus=Window{2be3cdd u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity}
-L-T06 focus=mCurrentFocus=Window{2be3cdd u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity}
-L-T08 focus=mCurrentFocus=Window{2be3cdd u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity}
-L-T10 focus=mCurrentFocus=Window{2be3cdd u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity}
 SHOT 01-launch
-DUMP A-launch :: Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
-A-SCREEN Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
 DUMP B-first :: Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
 TAP[B-pin1] 360,539 :: PIN (4-8 digits)
 DUMP B-p1 :: Set vault PIN | •••••• | Confirm PIN | SAVE
@@ -33,18 +19,19 @@ TAP[B-pin2] 360,654 :: Confirm PIN
 DUMP B-filled :: Set vault PIN | •••••• | •••••• | SAVE
 TAP[B-save] 360,796 :: SAVE
 DUMP C-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-TAP[C-key0] 105,918 :: 1
-TAP[C-key1] 105,590 :: 7
-TAP[C-key2] 445,754 :: 6
-TAP[C-key3] 275,754 :: 5
-TAP[C-key4] 445,754 :: 6
-TAP[C-key5] 275,918 :: 2
+TAP[C-key0] 445,918 :: 3
+TAP[C-key1] 445,918 :: 3
+TAP[C-key2] 445,590 :: 9
+TAP[C-key3] 275,590 :: 8
+TAP[C-key4] 275,918 :: 2
+TAP[C-key5] 445,918 :: 3
 TAP[C-eq] 615,1082 :: =
 C-VAULT-OPEN YES
 DUMP C-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 SHOT 02-vault
 C-VAULT Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
---- IMPORT GUEST
+PIN-USED 339823
+--- import guest on vc152
 DUMP I-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
 TAP[I-fab] 616,1080 :: TODO
 DUMP I-picker :: Navigate up | Installed App | CHOOSE | Filter | الآلة ٢ | top.niunaijun.blackboxa32.v2
@@ -53,14 +40,68 @@ TAP[I-approw] 416,204 :: الآلة ٢
 DUMP I-afterrow :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
 SHOT I-imported
 DUMP I-list :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
-I-VAULTLIST Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
---- STARTUP EXCEPTIONS
-MAIN-PID 2505
-EXC 01-01 12:59:54.097 V/SplashScreenExceptionList(  232): SplashScreen checking exception for package top.niunaijun.blackboxa32.v2 (target sdk:30) -> false ; 01-01 12:59:54.171 W/BootstrapClass( 2527): java.lang.reflect.InvocationTargetException ; 01-01 12:59:54.171 W/BootstrapClass( 2527): Caused by: java.lang.NoSuchMethodException: dalvik.system.VMRuntime.setHiddenApiExemptions [class [Ljava.lang.String;] ; 01-01 12:59:54.173 D/Pine    ( 2527): Hooking method public void android.media.MediaPlayer.setDataSource(java.lang.String) throws java.io.IOException,java.lang.IllegalArgumentException,java.lang.SecurityException,java.lang.IllegalStateException with callback vaultx.MediaWatcher$8@c913f82 ; 01-01 12:59:54.173 D/Pine    ( 2527): Hooking method public void android.media.MediaPlayer.setDataSource(android.content.Context,android.net.Uri) throws java.io.IOException,java.lang.IllegalArgumentException,java.lang.SecurityException,java.lang.IllegalStateException with callback vaultx.MediaWatcher$9@bbdd693 ; 01-01 12:59:54.173 D/Pine    ( 2527): Hooking method public void android.media.MediaPlayer.setDataSource(android.content.Context,android.net.Uri,java.util.Map) throws java.io.IOException,java.lang.IllegalArgumentException,java.lang.SecurityException,java.lang.IllegalStateException with callback vaultx.MediaWatcher$10@fe756d0 ; 01-01 12:59:54.174 D/Pine    ( 2527): Hooking method public void android.media.MediaPlayer.start() throws java.lang.IllegalStateException with callback vaultx.MediaWatcher$11@6d386c9 ; 01-01 12:59:54.174 D/Pine    ( 2527): Hooking method public void android.media.MediaPlayer.stop() throws java.lang.IllegalStateException with callback vaultx.MediaWatcher$12@397d1ce ; 01-01 12:59:54.174 D/Pine    ( 2527): Hooking method public java.net.URLConnection java.net.URL.openConnection() throws java.io.IOException with callback vaultx.MediaWatcher$27@104c685 ; 01-01 12:59:54.174 D/vaultx-media( 2527): okhttp not hooked: java.lang.ClassNotFoundException: okhttp3.Request$Builder ; 01-01 12:59:54.174 D/vaultx-media( 2527): okhttp url hook skipped: java.lang.ClassNotFoundException: okhttp3.Request$Builder ; 01-01 12:59:54.174 D/vaultx-media( 2527): mediaitem hook skipped: com.google.android.exoplayer2.MediaItem java.lang.ClassNotFoundException: com.google.android.exoplayer2.MediaItem ; 01-01 12:59:54.174 D/vaultx-media( 2527): mediaitem hook skipped: androidx.media3.common.MediaItem java.lang.ClassNotFoundException: androidx.media3.common.MediaItem ; 01
-VAULTX-TAGS --------- beginning of main ; 01-01 12:59:54.172  2527  2527 D vaultx-codec: dex check: ok /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex ; 01-01 12:59:54.172  2527  2527 D vaultx-codec: prepare: ready at /data/user/0/top.niunaijun.blackboxa32.v2/files/vaultx/codec.dex (196000 bytes) ; 01-01 12:59:54.172  2527  2527 D vaultx-crash: crash handler installed ; 01-01 12:59:54.173  2527  2527 D vaultx-media: pine init failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~fYnxrqfJLIxEBE9J1RqpDA==/top.niunaijun.blackboxa32.v2-M4yhFx6xOXRUa3JyEwdHOA==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3) ; 01-01 12:59:54.173  2527  2527 D vaultx-media: hook setDataSource/1 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~fYnxrqfJLIxEBE9J1RqpDA==/top.niunaijun.blackboxa32.v2-M4yhFx6xOXRUa3JyEwdHOA==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3) ; 01-01 12:59:54.173  2527  2527 D vaultx-media: hook setDataSource/2 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~fYnxrqfJLIxEBE9J1RqpDA==/top.niunaijun.blackboxa32.v2-M4yhFx6xOXRUa3JyEwdHOA==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3) ; 01-01 12:59:54.174  2527  2527 D vaultx-media: hook setDataSource/3 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~fYnxrqfJLIxEBE9J1RqpDA==/top.niunaijun.blackboxa32.v2-M4yhFx6xOXRUa3JyEwdHOA==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3) ; 01-01 12:59:54.174  2527  2527 D vaultx-media: hook start/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~fYnxrqfJLIxEBE9J1RqpDA==/top.niunaijun.blackboxa32.v2-M4yhFx6xOXRUa3JyEwdHOA==/lib/arm/libpine.so" is for EM_ARM (40) instead of EM_386 (3) ; 01-01 12:59:54.174  2527  2527 D vaultx-media: hook stop/0 failed: java.lang.UnsatisfiedLinkError: dlopen failed: "/data/app/~~fYnxrqfJLIxEBE9J1RqpDA==/top.niunaijun.blackboxa32.v2-M4yhFx6xOXRUa3JyEwdHOA==/lib/arm/libpine.so" is for EM_ARM (40) instea
+V152-VAULTLIST Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
+V152-DATADIR run-as: package not debuggable: top.niunaijun.blackboxa32.v2
+--- PHASE 2: UPDATE install vc153 over vc152 (no uninstall, keep data)
+Performing Streamed Install
+Success
+pkg153: versionCode=153 minSdk=21 targetSdk=30 ;     lastUpdateTime=2027-01-02 00:06:08
+UPLOAD-PROVIDER top.niunaijun.blackboxa32.v2/vaultx.UploadProvider: ;     Provider{ee76fb7 top.niunaijun.blackboxa32.v2/vaultx.UploadProvider} ;   [top.niunaijun.blackboxa32.v2.upload]: ;     Provider{ee76fb7 top.niunaijun.blackboxa32.v2/vaultx.UploadProvider}
+Starting: Intent { cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity }
+Status: ok
+LaunchState: COLD
+Activity: top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity
+TotalTime: 534
+WaitTime: 535
+Complete
+U-FOCUS mCurrentFocus=Window{3e89ce8 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
+DUMP U-first :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
+U-SCREEN 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
+SHOT 03-after-update
+DUMP U3-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
+TAP[U3-key0] 445,918 :: 3
+TAP[U3-key1] 445,918 :: 3
+TAP[U3-key2] 445,590 :: 9
+TAP[U3-key3] 275,590 :: 8
+TAP[U3-key4] 275,918 :: 2
+TAP[U3-key5] 445,918 :: 3
+TAP[U3-eq] 615,1082 :: =
+U3-VAULT-OPEN YES
+DUMP U3-vault :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
+SHOT 03-vault-after-update
+U3-VAULT Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
+--- PHASE 3: launch guest app inside vault
+DUMP G-vault :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
+G-GUEST الآلة ٢
+TAP[G-tap] 90,308 :: الآلة ٢
+G-T00 focus=mCurrentFocus=Window{d05086 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
+G-T02 focus=mCurrentFocus=Window{d05086 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
+G-T04 focus=mCurrentFocus=Window{d05086 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
+G-T06 focus=mCurrentFocus=Window{d05086 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
+G-T08 focus=mCurrentFocus=Window{d05086 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
+G-T10 focus=mCurrentFocus=Window{d05086 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
+G-T12 focus=mCurrentFocus=Window{d05086 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
+G-T14 focus=mCurrentFocus=Window{d05086 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
+SHOT G-guest
+DUMP G-final :: 
+G-SCREEN 
+GUEST-WINDOW (no guest window line)
+TRACE run-as: package not debuggable: top.niunaijun.blackboxa32.v2
+TRACE-LS run-as: package not debuggable: top.niunaijun.blackboxa32.v2
+G-EXIT ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000 ;   package: top.niunaijun.blackboxa32.v2 ;     Historical Process Exit for uid=10077 ;         ApplicationExitInfo #0: ;           timestamp=2027-01-02 00:06:08.532 pid=2517 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top.niunaijun.blackboxa32.v2:black reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0 ;           importance=400 pss=26MB rss=100MB description=stop top.niunaijun.blackboxa32.v2 due to installPackageLI state=empty trace=null ;         ApplicationExitInfo #1: ;           timestamp=2027-01-02 00:06:08.519 pid=2496 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top.niunaijun.blackboxa32.v2 reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0 ;           
+G-CRASH none
+--- PHASE 4: vaultx.UploadProvider direct test
+P-PROVIDER-LINES top.niunaijun.blackboxa32.v2/vaultx.UploadProvider: ;     Provider{ee76fb7 top.niunaijun.blackboxa32.v2/vaultx.UploadProvider} ;   [top.niunaijun.blackboxa32.v2.upload]: ;     Provider{ee76fb7 top.niunaijun.blackboxa32.v2/vaultx.UploadProvider}
+P-QUERY-ROOT Error while accessing provider:top.niunaijun.blackboxa32.v2.upload ; java.lang.SecurityException: Permission Denial: opening provider vaultx.UploadProvider from (null) (pid=3373, uid=2000) that is not exported from UID 10077 ; 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3011) ; 	at android.os.Parcel.createException(Parcel.java:2995) ; 	at android.os.Parcel.readException(Parcel.java:2978)
+P-QUERY-PROJ Error while accessing provider:top.niunaijun.blackboxa32.v2.upload ; java.lang.SecurityException: Permission Denial: opening provider vaultx.UploadProvider from (null) (pid=3390, uid=2000) that is not exported from UID 10077 ; 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3011) ; 	at android.os.Parcel.createException(Parcel.java:2995) ; 	at android.os.Parcel.readException(Parcel.java:2978)
+P-RUNAS-LS run-as: package not debuggable: top.niunaijun.blackboxa32.v2
+P-UPLOAD-DIR run-as: package not debuggable: top.niunaijun.blackboxa32.v2
+P-CACHE-DIR run-as: package not debuggable: top.niunaijun.blackboxa32.v2
+P-UPLOAD-LOG (no vaultx-upload line)
+SHOT 04-provider
 --- EXIT INFO
-EXIT-INFO ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+EXIT-INFO ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000 ;   package: top.niunaijun.blackboxa32.v2 ;     Historical Process Exit for uid=10077 ;         ApplicationExitInfo #0: ;           timestamp=2027-01-02 00:06:08.532 pid=2517 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top.niunaijun.blackboxa32.v2:black reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0 ;           importance=400 pss=26MB rss=100MB description=stop top.niunaijun.blackboxa32.v2 due to installPackageLI state=empty trace=null ;         ApplicationExitInfo #1: ;           timestamp=2027-01-02 00:06:08.519 pid=2496 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top.niunaijun.blackboxa32.v2 reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0 ;           importance=100 pss=110MB rss=196MB description=stop top.niunaijun.blackboxa32.v2 due to installPackageLI state=empty trace=null
 CRASH: none
 SHOT 99-final
 --- FAILS: none
-### END 2027-01-01T13:01:55Z
+### END 2027-01-02T00:07:04Z
