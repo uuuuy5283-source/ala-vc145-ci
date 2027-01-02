@@ -1,1 +1,1 @@
-temp CI ala diag
+temp CI ala arm64
