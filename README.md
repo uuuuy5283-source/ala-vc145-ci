@@ -1,1 +1,1 @@
-temp CI arm64 try
+temp CI arm64 diag
