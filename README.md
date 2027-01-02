@@ -1,1 +1,1 @@
-temp CI binderfs
+temp CI gpu try
