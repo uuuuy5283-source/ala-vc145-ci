@@ -42,45 +42,36 @@ jobs:
         run: |
           set +e
           exec > >(tee boot-diag.txt 2>&1)
-          echo "UNAME $(uname -a)"
           sudo mkdir -p /dev/binderfs
           sudo mount -t binder binder /dev/binderfs 2>&1; echo "mount_rc=$?"
-          ls -l /dev/binderfs 2>&1 | head -10
           adb start-server
           adb connect localhost:5555 >/dev/null 2>&1
           rm -f /tmp/redroid_choice
           try() {
-            TAG="$1"; EXTRA="$2"; WAITN="$3"
-            echo "=== TRY $TAG extra=[$EXTRA] wait=${WAITN}x5s ==="
+            TAG="$1"; BOOTARGS="$2"; WAITN="$3"
+            echo "=== TRY $TAG args=[$BOOTARGS] ==="
             sudo docker rm -f redroid >/dev/null 2>&1
             sudo rm -rf /home/runner/redroid-data; mkdir -p /home/runner/redroid-data
             sudo docker pull -q "$TAG" >/dev/null 2>&1
-            echo "PLATFORM $(sudo docker image inspect --format '{{.Os}}/{{.Architecture}}' "$TAG" 2>&1)"
-            sudo docker run -d --privileged --name redroid -p 5555:5555 -v /home/runner/redroid-data:/data -m 4096m --memory-swap 6144m $TAG androidboot.redroid_gpu_mode=guest $EXTRA
+            sudo docker run -d --privileged --name redroid -p 5555:5555 -v /home/runner/redroid-data:/data -m 6144m --memory-swap 8192m --shm-size 2g --device /dev/binderfs/binder:/dev/binder --device /dev/binderfs/hwbinder:/dev/hwbinder --device /dev/binderfs/vndbinder:/dev/vndbinder $TAG $BOOTARGS
             echo "run_rc=$?"
             for i in $(seq 1 $WAITN); do
               sleep 5
               st=$(adb -s localhost:5555 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
               echo "  t=$((i*5))s boot=$st"
-              if [ "$st" = "1" ]; then echo "BOOTED $TAG"; echo "$TAG|$EXTRA" > /tmp/redroid_choice; return 0; fi
+              if [ "$st" = "1" ]; then echo "BOOTED $TAG [$BOOTARGS]"; echo "$TAG|$BOOTARGS" > /tmp/redroid_choice; return 0; fi
               if ! sudo docker ps --format '{{.Names}}' | grep -q '^redroid$'; then echo "  container exited early"; break; fi
             done
             echo "INSPECT $(sudo docker inspect --format 'exit={{.State.ExitCode}} err={{.State.Error}}' redroid 2>&1)"
-            echo "--- docker logs begin ---"
-            sudo docker logs redroid 2>&1 | tail -30
-            echo "--- docker logs end ---"
-            echo "--- dmesg tail ---"
-            sudo dmesg 2>/dev/null | tail -15
-            echo "--- adb devices ---"
-            adb devices
+            echo "--- docker logs ---"; sudo docker logs redroid 2>&1 | tail -25
+            echo "--- dmesg ---"; sudo dmesg 2>/dev/null | tail -20
             return 1
           }
-          BINDER_DEV="--device /dev/binderfs/binder:/dev/binder --device /dev/binderfs/hwbinder:/dev/hwbinder --device /dev/binderfs/vndbinder:/dev/vndbinder"
-          try redroid/redroid:13.0.0-latest "androidboot.use_memfd=1 $BINDER_DEV" 36 && exit 0
-          try redroid/redroid:14.0.0-latest "androidboot.use_memfd=1 $BINDER_DEV" 24 && exit 0
-          try redroid/redroid:13.0.0-latest "androidboot.use_memfd=1 -v /dev/binderfs:/dev/binderfs" 24 && exit 0
-          echo "ALL-CONFIGS-FAILED"
-          echo "all_failed" > /tmp/redroid_choice
+          try redroid/redroid:13.0.0-latest "androidboot.redroid_gpu_mode=guest androidboot.use_memfd=1" 24 && exit 0
+          try redroid/redroid:13.0.0-latest "androidboot.redroid_gpu_mode=swiftshader_indirect androidboot.use_memfd=1" 24 && exit 0
+          try redroid/redroid:13.0.0-latest "androidboot.redroid_gpu_mode=host androidboot.use_memfd=1" 24 && exit 0
+          try redroid/redroid:14.0.0-latest "androidboot.redroid_gpu_mode=swiftshader_indirect androidboot.use_memfd=1" 24 && exit 0
+          echo "ALL-CONFIGS-FAILED"; echo "all_failed" > /tmp/redroid_choice
 
       - name: boot
         run: |
