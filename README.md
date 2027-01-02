@@ -1,1 +1,1 @@
-temp CI arm64 diag
+temp CI binderfs
