@@ -1,2 +1,1 @@
-total 28
--rw-rw---- 1 u0_a73 media_rw 28672 2027-01-02 00:21 top.niunaijun.blackboxa32.v2_logcat.txt
+total 0
