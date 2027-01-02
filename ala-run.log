@@ -1,15 +1,23 @@
-### ALA vc154 GUEST+MEDIA TEST 2027-01-02T00:10:11Z
-abilist: x86_64,arm64-v8a,x86,armeabi-v7a,armeabi
---- PHASE A: base vc152
+### ALA vc154 GUEST-DIAG 2027-01-02T00:20:53Z
+--- IMAGE FACTS
+ABILIST x86_64,arm64-v8a,x86,armeabi-v7a,armeabi
+ABILIST32 x86,armeabi-v7a,armeabi
+BRIDGE [ro.dalvik.vm.native.bridge]: [libnb.so] ; [ro.enable.native.bridge.exec]: [1]
+BRIDGE-PROPS libnb.so ;  ; 1
+BRIDGE-FILES -rw-r--r-- 1 root      root        13736 2024-05-27 13:38 libalarm_jni.so ; lrwxrwxrwx 1 bluetooth bluetooth      21 2023-03-30 11:24 libnb.so -> libndk_translation.so ; -rw-r--r-- 1 root      root       250644 2024-05-27 13:38 libnblog.so ; drwxr-xr-x 2 root      root          4096 2023-01-27 20:02 arm64 ; -rw-r--r-- 1 root      root         15576 2024-05-27 13:38 libalarm_jni.so ; lrwxrwxrwx 1 bluetooth bluetooth       21 2023-03-30 11:24 libnb.so -> libndk_translation.so ; -rw-r--r-- 1 root      root         40096 2024-05-27 13:38 libnbaio.so ; -rw-r--r-- 1 root      root        262248 2024-05-27 13:38 libnblog.so ; -rw-r--r-- 1 root      root       2467648 2023-01-27 20:02 libndk_translation.so ; -rw-r--r-- 1 root      root        476344 2023-01-27 20:02 libndk_translation_proxy_libEGL
+LIB64-ARM android.hardware.renderscript@1.0.so ; ld-android.so ; libEGL.so ; libGLESv1_CM.so ; libGLESv2.so
+PKGS 
+--- INSTALL vc154 with --abi armeabi-v7a
 Performing Streamed Install
 Success
-pkg152: versionCode=152 minSdk=21 targetSdk=30
+pkg versionCode=154 minSdk=21 targetSdk=30
+ABI primaryCpuAbi=armeabi-v7a ;     secondaryCpuAbi=null
 Starting: Intent { cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity }
 Status: ok
 LaunchState: COLD
 Activity: top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.PinSetupActivity
-TotalTime: 675
-WaitTime: 676
+TotalTime: 569
+WaitTime: 570
 Complete
 SHOT 01-launch
 DUMP B-first :: Set vault PIN | PIN (4-8 digits) | Confirm PIN | SAVE
@@ -19,135 +27,19 @@ TAP[B-pin2] 360,654 :: Confirm PIN
 DUMP B-filled :: Set vault PIN | •••••• | •••••• | SAVE
 TAP[B-save] 360,796 :: SAVE
 DUMP C-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-TAP[C-key0] 105,918 :: 1
-TAP[C-key1] 105,590 :: 7
-TAP[C-key2] 275,754 :: 5
-TAP[C-key3] 445,918 :: 3
-TAP[C-key4] 275,918 :: 2
-TAP[C-key5] 445,590 :: 9
+TAP[C-key0] 275,1082 :: 0
+TAP[C-key1] 275,1082 :: 0
+TAP[C-key2] 105,918 :: 1
+TAP[C-key3] 105,590 :: 7
+TAP[C-key4] 275,590 :: 8
+TAP[C-key5] 105,590 :: 7
 TAP[C-eq] 615,1082 :: =
-C-VAULT-OPEN YES
-DUMP C-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
-SHOT 02-vault
-C-VAULT Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
-PIN-USED 175329
-DUMP I-vault :: Vault | User 0 | Delete space | SETTING | More options | TODO | Empty | TODO
-TAP[I-fab] 616,1080 :: TODO
-DUMP I-picker :: Navigate up | Installed App | CHOOSE | Filter | الآلة ٢ | top.niunaijun.blackboxa32.v2
-SHOT I-picker
-I-PICKER-ROWS الآلة ٢ | top.niunaijun.blackboxa32
-I-CHOSEN الآلة ٢
-TAP[I-row] 416,204 :: الآلة ٢
-DUMP I-afterrow :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
-SHOT I-imported
-DUMP I-list :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
-A-VAULTLIST Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO
---- PHASE B: update to vc154 over vc152
-Performing Streamed Install
-Success
-pkg154: versionCode=154 minSdk=21 targetSdk=30 ;     lastUpdateTime=2027-01-02 00:11:35
-Starting: Intent { cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity }
-Status: ok
-LaunchState: COLD
-Activity: top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity
-TotalTime: 614
-WaitTime: 615
-Complete
-U-FOCUS mCurrentFocus=Window{c68a5ac u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
-DUMP U-first :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-U-SCREEN 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-SHOT 03-after-update
-DUMP U3-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-TAP[U3-key0] 105,918 :: 1
-TAP[U3-key1] 105,590 :: 7
-TAP[U3-key2] 275,754 :: 5
-TAP[U3-key3] 445,918 :: 3
-TAP[U3-key4] 275,918 :: 2
-TAP[U3-key5] 445,590 :: 9
-TAP[U3-eq] 615,1082 :: =
-U3-VAULT-OPEN YES
-DUMP U3-vault :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
-SHOT 03-vault-after-update
-U3-VAULT Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
---- PHASE C: launch guest (vc154)
-DUMP G-vault :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
-G-GUEST الآلة ٢
-TAP[G-tap] 90,308 :: الآلة ٢
-G-T00 focus=mCurrentFocus=Window{6d05b8c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-G-T02 focus=mCurrentFocus=Window{6d05b8c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-G-T04 focus=mCurrentFocus=Window{6d05b8c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-SHOT G-t2
-BRIGHT-LOCAL shots/G-t2.png = 83
-G-T06 focus=mCurrentFocus=Window{6d05b8c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-G-T08 focus=mCurrentFocus=Window{6d05b8c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-G-T10 focus=mCurrentFocus=Window{6d05b8c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-SHOT G-t5
-BRIGHT-LOCAL shots/G-t5.png = 83
-G-T12 focus=mCurrentFocus=Window{6d05b8c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-G-T14 focus=mCurrentFocus=Window{6d05b8c u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-SHOT G-final
-BRIGHT-LOCAL shots/G-final.png = 82
-DUMP G-dump :: 
-G-SCREEN 
-G-GUESTWINDOW (no guest window line)
-G-EXIT ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000 ;   package: top.niunaijun.blackboxa32.v2 ;     Historical Process Exit for uid=10077 ;         ApplicationExitInfo #0: ;           timestamp=2027-01-02 00:11:35.091 pid=2507 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top.niunaijun.blackboxa32.v2:black reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0 ;           importance=400 pss=26MB rss=101MB description=stop top.niunaijun.blackboxa32.v2 due to installPackageLI state=empty trace=null ;         ApplicationExitInfo #1: ;           timestamp=2027-01-02 00:11:35.077 pid=2484 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top
-G-CRASH none
-G-TRACE run-as: package not debuggable: top.niunaijun.blackboxa32.v2
---- PHASE C2: retry with --abi armeabi-v7a
-Performing Streamed Install
-Success
-ABI-AFTER primaryCpuAbi=armeabi-v7a ;     secondaryCpuAbi=null
-Starting: Intent { cmp=top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity }
-Status: ok
-LaunchState: COLD
-Activity: top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity
-TotalTime: 591
-WaitTime: 593
-Complete
-DUMP R1-calc :: 0 | C | ⌫ | % | ÷ | 7 | 8 | 9 | × | 4 | 5 | 6 | − | 1 | 2 | 3 | + | ± | 0 | . | =
-TAP[R1-key0] 105,918 :: 1
-TAP[R1-key1] 105,590 :: 7
-TAP[R1-key2] 275,754 :: 5
-TAP[R1-key3] 445,918 :: 3
-TAP[R1-key4] 275,918 :: 2
-TAP[R1-key5] 445,590 :: 9
-TAP[R1-eq] 615,1082 :: =
-R1-VAULT-OPEN YES
-DUMP R1-vault :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
-SHOT 05-vault-abi
-R1-VAULT Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
-DUMP R-vault :: Vault | User 0 | Delete space | SETTING | More options | الآلة ٢ | TODO | ١ من ١
-R-GUEST الآلة ٢
-TAP[R-tap] 90,308 :: الآلة ٢
-R-T00 focus=mCurrentFocus=Window{bcaab1d u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-R-T02 focus=mCurrentFocus=Window{bcaab1d u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-R-T04 focus=mCurrentFocus=Window{bcaab1d u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-SHOT R-t2
-BRIGHT-LOCAL shots/R-t2.png = 83
-R-T06 focus=mCurrentFocus=Window{bcaab1d u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-R-T08 focus=mCurrentFocus=Window{bcaab1d u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-R-T10 focus=mCurrentFocus=Window{bcaab1d u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-SHOT R-t5
-BRIGHT-LOCAL shots/R-t5.png = 83
-R-T12 focus=mCurrentFocus=Window{bcaab1d u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-R-T14 focus=mCurrentFocus=Window{bcaab1d u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.main.MainActivity}
-SHOT R-final
-BRIGHT-LOCAL shots/R-final.png = 82
-DUMP R-dump :: 
-R-SCREEN 
-R-GUESTWINDOW (no guest window line)
-R-EXIT ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000 ;   package: top.niunaijun.blackboxa32.v2 ;     Historical Process Exit for uid=10077 ;         ApplicationExitInfo #0: ;           timestamp=2027-01-02 00:12:29.141 pid=3034 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top.niunaijun.blackboxa32.v2:black reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0 ;           importance=400 pss=30MB rss=109MB description=stop top.niunaijun.blackboxa32.v2 due to installPackageLI state=empty trace=null ;         ApplicationExitInfo #1: ;           timestamp=2027-01-02 00:12:29.127 pid=3016 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top
-R-CRASH none
-R-TRACE run-as: package not debuggable: top.niunaijun.blackboxa32.v2
---- PHASE D: provider + upload logs
-P-PROVIDER top.niunaijun.blackboxa32.v2/vaultx.UploadProvider: ;     Provider{87b5cf5 top.niunaijun.blackboxa32.v2/vaultx.UploadProvider} ;   [top.niunaijun.blackboxa32.v2.upload]: ;     Provider{87b5cf5 top.niunaijun.blackboxa32.v2/vaultx.UploadProvider}
-P-QUERY Error while accessing provider:top.niunaijun.blackboxa32.v2.upload ; java.lang.SecurityException: Permission Denial: opening provider vaultx.UploadProvider from (null) (pid=3744, uid=2000) that is not exported from UID 10077 ; 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3011) ; 	at android.os.Parcel.createException(Parcel.java:2995) ; 	at android.os.Parcel.readException(Parcel.java:2978) ; 	at android.os.Parcel.readException(Parcel.java:2920)
-P-FILES run-as: package not debuggable: top.niunaijun.blackboxa32.v2
-P-UPLOADLOG (no vaultx-upload line)
-MEDIA-LOCAL ls: /sdcard/Pictures/الآلة: No such file or directory ; total 32 ; -rw-rw---- 1 u0_a73 media_rw 32768 2027-01-02 00:13 top.niunaijun.blackboxa32.v2_logcat.txt
+C-VAULT-OPEN NO focus=mCurrentFocus=Window{6fe8d07 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
+SHOT 02-vault-failed
+C-FAILED mCurrentFocus=Window{6fe8d07 u0 top.niunaijun.blackboxa32.v2/top.niunaijun.blackboxa.view.vault.CalculatorActivity}
 --- EXIT INFO
-EXIT-INFO ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000 ;   package: top.niunaijun.blackboxa32.v2 ;     Historical Process Exit for uid=10077 ;         ApplicationExitInfo #0: ;           timestamp=2027-01-02 00:12:29.141 pid=3034 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top.niunaijun.blackboxa32.v2:black reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0 ;           importance=400 pss=30MB rss=109MB description=stop top.niunaijun.blackboxa32.v2 due to installPackageLI state=empty trace=null ;         ApplicationExitInfo #1: ;           timestamp=2027-01-02 00:12:29.127 pid=3016 realUid=10077 packageUid=10077 definingUid=10077 user=0 ;           process=top.niunaijun.blackboxa32.v2 reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0 ;           importance=100 pss=116MB rss=201MB description=stop top.niunaijun.blackboxa32.v2 due to installPacka
+EXIT-INFO ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info) ; Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
 CRASH: none
 SHOT 99-final
 --- FAILS: none
-### END 2027-01-02T00:13:24Z
+### END 2027-01-02T00:22:03Z
