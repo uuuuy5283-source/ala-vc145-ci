@@ -49,28 +49,27 @@ jobs:
           rm -f /tmp/redroid_choice
           try() {
             TAG="$1"; BOOTARGS="$2"; WAITN="$3"
-            echo "=== TRY $TAG args=[$BOOTARGS] ==="
+            echo "=== TRY $TAG args=[$BOOTARGS] restart=always ==="
             sudo docker rm -f redroid >/dev/null 2>&1
             sudo rm -rf /home/runner/redroid-data; mkdir -p /home/runner/redroid-data
             sudo docker pull -q "$TAG" >/dev/null 2>&1
-            sudo docker run -d --privileged --name redroid -p 5555:5555 -v /home/runner/redroid-data:/data -m 6144m --memory-swap 8192m --shm-size 2g --device /dev/binderfs/binder:/dev/binder --device /dev/binderfs/hwbinder:/dev/hwbinder --device /dev/binderfs/vndbinder:/dev/vndbinder $TAG $BOOTARGS
+            sudo docker run -d --restart always --privileged --name redroid -p 5555:5555 -v /home/runner/redroid-data:/data -m 6144m --memory-swap 8192m --shm-size 2g --device /dev/binderfs/binder:/dev/binder --device /dev/binderfs/hwbinder:/dev/hwbinder --device /dev/binderfs/vndbinder:/dev/vndbinder $TAG $BOOTARGS
             echo "run_rc=$?"
             for i in $(seq 1 $WAITN); do
               sleep 5
+              adb connect localhost:5555 >/dev/null 2>&1
               st=$(adb -s localhost:5555 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
-              echo "  t=$((i*5))s boot=$st"
+              runst=$(sudo docker inspect --format '{{.State.Status}} restarts={{.RestartCount}}' redroid 2>/dev/null)
+              echo "  t=$((i*5))s boot=$st [$runst]"
               if [ "$st" = "1" ]; then echo "BOOTED $TAG [$BOOTARGS]"; echo "$TAG|$BOOTARGS" > /tmp/redroid_choice; return 0; fi
-              if ! sudo docker ps --format '{{.Names}}' | grep -q '^redroid$'; then echo "  container exited early"; break; fi
             done
-            echo "INSPECT $(sudo docker inspect --format 'exit={{.State.ExitCode}} err={{.State.Error}}' redroid 2>&1)"
+            echo "INSPECT $(sudo docker inspect --format 'exit={{.State.ExitCode}} restarts={{.RestartCount}}' redroid 2>&1)"
             echo "--- docker logs ---"; sudo docker logs redroid 2>&1 | tail -25
-            echo "--- dmesg ---"; sudo dmesg 2>/dev/null | tail -20
+            echo "--- dmesg ---"; sudo dmesg 2>/dev/null | tail -12
             return 1
           }
-          try redroid/redroid:13.0.0-latest "androidboot.redroid_gpu_mode=guest androidboot.use_memfd=1" 24 && exit 0
-          try redroid/redroid:13.0.0-latest "androidboot.redroid_gpu_mode=swiftshader_indirect androidboot.use_memfd=1" 24 && exit 0
-          try redroid/redroid:13.0.0-latest "androidboot.redroid_gpu_mode=host androidboot.use_memfd=1" 24 && exit 0
-          try redroid/redroid:14.0.0-latest "androidboot.redroid_gpu_mode=swiftshader_indirect androidboot.use_memfd=1" 24 && exit 0
+          try redroid/redroid:13.0.0-latest "androidboot.redroid_gpu_mode=guest androidboot.use_memfd=1" 40 && exit 0
+          try redroid/redroid:14.0.0-latest "androidboot.redroid_gpu_mode=guest androidboot.use_memfd=1" 40 && exit 0
           echo "ALL-CONFIGS-FAILED"; echo "all_failed" > /tmp/redroid_choice
 
       - name: boot
