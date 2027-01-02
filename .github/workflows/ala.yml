@@ -32,38 +32,57 @@ jobs:
           set +e
           mkdir -p /tmp/apk
           mkdir -p /tmp/apk
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -in ala152.enc -out /tmp/apk/ala152.apk -pass env:APK_PASS
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 10000 -in ala154.enc -out /tmp/apk/ala.apk -pass env:APK_PASS
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in ala152.enc -out /tmp/apk/ala152.apk -pass env:APK_PASS
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in ala154b.enc -out /tmp/apk/ala.apk -pass env:APK_PASS
           ls -l /tmp/apk
           echo decrypt_rc=$?
           md5sum /tmp/apk/ala.apk
 
-      - name: redroid
+      - name: redroid-boot-try
         run: |
           set +e
-          mkdir -p /home/runner/redroid-data
-          sudo docker rm -f redroid >/dev/null 2>&1
-          sudo docker run -d --privileged --name redroid -p 5555:5555 -v /home/runner/redroid-data:/data -m 4096m --memory-swap 6144m redroid/redroid:13.0.0-latest androidboot.redroid_gpu_mode=guest
-          echo run_rc=$?
-          sleep 20
-          sudo docker ps -a
-          sudo docker logs redroid 2>&1 | tail -10
+          adb start-server
+          adb connect localhost:5555 >/dev/null 2>&1
+          rm -f /tmp/redroid_choice
+          try() {
+            TAG="$1"; EXTRA="$2"
+            echo "=== TRY $TAG extra=[$EXTRA] ==="
+            sudo docker rm -f redroid >/dev/null 2>&1
+            sudo rm -rf /home/runner/redroid-data; mkdir -p /home/runner/redroid-data
+            sudo docker run -d --privileged --name redroid -p 5555:5555 -v /home/runner/redroid-data:/data -m 4096m --memory-swap 6144m $TAG androidboot.redroid_gpu_mode=guest $EXTRA
+            echo "run_rc=$?"
+            for i in $(seq 1 16); do
+              sleep 5
+              st=$(adb -s localhost:5555 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+              echo "  t=$((i*5))s boot=$st"
+              if [ "$st" = "1" ]; then echo "BOOTED $TAG"; echo "$TAG|$EXTRA" > /tmp/redroid_choice; return 0; fi
+              if ! sudo docker ps --format '{{.Names}}' | grep -q '^redroid$'; then echo "  container exited early"; break; fi
+            done
+            sudo docker ps -a --format '{{.Names}} {{.Status}}'
+            sudo docker inspect --format 'exit={{.State.ExitCode}} err={{.State.Error}}' redroid 2>&1 | head -3
+            sudo docker logs redroid 2>&1 | tail -25
+            return 1
+          }
+          try redroid/redroid:13.0.0-latest "androidboot.use_memfd=1" && exit 0
+          try redroid/redroid:12.0.0-latest "androidboot.use_memfd=1" && exit 0
+          try redroid/redroid:14.0.0-latest "androidboot.use_memfd=1" && exit 0
+          try redroid/redroid:13.0.0-latest "" && exit 0
+          echo "ALL-CONFIGS-FAILED"
+          echo "all_failed" > /tmp/redroid_choice
 
       - name: boot
         run: |
           set +e
-          adb start-server
-          for i in $(seq 1 40); do
-            adb connect localhost:5555 >/dev/null 2>&1
+          echo "CHOSEN: $(cat /tmp/redroid_choice 2>/dev/null)"
+          adb connect localhost:5555 >/dev/null 2>&1
+          for i in $(seq 1 24); do
             st=$(adb -s localhost:5555 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
             echo "t=$((i*10))s boot=$st"
             [ "$st" = "1" ] && break
             sleep 10
           done
           adb devices
-          adb -s localhost:5555 shell getprop ro.build.version.release
           adb -s localhost:5555 shell getprop ro.product.cpu.abilist
-          adb -s localhost:5555 shell 'dumpsys webviewupdate | grep -E "Current WebView package" ' 
 
       - name: seed media
         run: |
